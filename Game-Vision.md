@@ -1,3 +1,10 @@
+### Game Pillars
+* Spaceship Vertical Shooter
+* Time manipulation
+* 1 replayable mission and Boss
+* Starcraft style and feel
+  
+
 **Vertical scroll Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
 
 **Main Influences:**
