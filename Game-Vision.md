@@ -1,14 +1,10 @@
-### Game Pillars
-* Spaceship Vertical Shooter
-* Time manipulation
-* 1 replayable mission and Boss
-* Starcraft style and feel
-* Classic Arcade Game Style
+* Game Concept
+* Game Pillars
+* Game Avoids
 
-### Game Avoids
-* Avoid heavy simulation or realistic physics
-* Avoid story heavy content or long intros
+***
   
+### Game Concept
 
 **Vertical scroll Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
 
@@ -44,3 +40,13 @@ Superhot is an independent first-person shooter video game with the player attem
 ***
 
 
+### Game Pillars
+* Spaceship Vertical Shooter
+* Time manipulation
+* 1 replayable mission and Boss
+* Starcraft style and feel
+* Classic Arcade Game Style
+
+### Game Avoids
+* Avoid heavy simulation or realistic physics
+* Avoid story heavy content or long intros
