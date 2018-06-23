@@ -55,14 +55,14 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 ### Menu
 * Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
 * Target Feelings: Void, Alien, Unknown, Challenge
-* Duration:
-* Loop: 
+* Duration: 20 sec or more
+* Loop: Yes 
 
 ### Briefing
 * Ref: [Binary Code - High Tech Interface Sound Effects](https://www.youtube.com/watch?v=Y8w-2lzM-C4)
 * Feeling Keywords: 
-* Duration:
-* Loop: 
+* Duration: 20 sec or more
+* Loop: Yes
 
 ### inGame
 
