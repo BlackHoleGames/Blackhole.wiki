@@ -61,13 +61,13 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 ***
 
-### Menu
+## Menu
 * Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
 * Target Feelings: Void, Alien, Unknown, Challenge
 * Duration:
 * Loop: 
 
-### Briefing
+## Briefing
 * Ref: [Binary Code - High Tech Interface Sound Effects](https://www.youtube.com/watch?v=Y8w-2lzM-C4)
 * Feeling Keywords: 
 * Duration:
@@ -91,19 +91,19 @@ When the 3 tracks are running they could create a "Shepard Tone" to create a nev
 * Ref: [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
 * Feeling Keywords: Action, Speed, Rising
 
-### Boss
+## Boss
 * Ref: [Gradius V: Battleship Stage](https://www.youtube.com/watch?v=J3FzdBOUlTA&t=60s) (1:48 to 4:30)
 * Feeling Keywords: Alien, Danger, Epic
 * Duration:
 * Loop: 
 
-### Game Over
+## Game Over
 * Ref: 
 * Feeling Keywords:  
 * Duration:
 * Loop: 
 
-### Victory
+## Victory
 * Ref: 
 * Feeling Keywords:  
 * Duration:
