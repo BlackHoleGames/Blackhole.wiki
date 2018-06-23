@@ -1,6 +1,14 @@
 ### Music
 
-Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyEpA4B9_o&t=230s) **Must watch!** 
+* Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyEpA4B9_o&t=230s) **Must watch!** 
+* Noise Sounds: 
+   * 
+   * [Hyper Distorted Sound](https://www.youtube.com/watch?v=e4XjT62arXc)
+   * [DistortionEffect](https://www.youtube.com/watch?v=7n1t7kzakyM)
+* Leitmotiv Sample: [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6)  
+
+ 
+**Tracks:**
 
 * Menu 
 * Briefing
@@ -22,7 +30,7 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 
 ### Briefing
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords: 
 * Duration:
 * Loop: 
 
@@ -30,36 +38,36 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 
 ### Phase 1
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords: 
 * Duration:
 * Loop: 
 
 ### Phase 2
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords: 
 * Duration:
 * Loop: 
 
 ### Phase 3
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords: 
 * Duration:
 * Loop: 
 
 ### Boss
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords: 
 * Duration:
 * Loop: 
 
 ### Game Over
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords:  
 * Duration:
 * Loop: 
 
 ### Victory
 * Ref: 
-* Target Feelings: 
+* Feeling Keywords:  
 * Duration:
 * Loop: 
