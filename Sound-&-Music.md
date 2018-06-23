@@ -1,6 +1,6 @@
 ### Music
 
-* Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyEpA4B9_o&t=230s) **Must watch!** 
+* **Must watch this before continue:** [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyEpA4B9_o&t=230s) 
 * Noise Sounds: 
    * [Signal Communication Sound Effects - Sound Library Download](https://www.youtube.com/watch?v=-G07CgejHDI)
    * [Hyper Distorted Sound](https://www.youtube.com/watch?v=e4XjT62arXc)
