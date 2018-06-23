@@ -75,15 +75,12 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 ## inGame
 
-**Phase 1**
+Duration: 20 sec
+Loop: Yes
 
-* Ref: 
-* Feeling Keywords: Void, Alien, Unknown
+**Phase 1** Feeling Keywords: Void, Alien, Unknown
 
-**Phase 2**
-
-* Ref: 
-* Feeling Keywords: 
+**Phase 2** Feeling Keywords: 
 
 **Phase 3**
 
@@ -92,10 +89,12 @@ When the 3 tracks are running they could create a "Shepard Tone" to create a nev
 * Feeling Keywords: Action, Speed, Rising
 
 ## Boss
+
+During the boss fight there's also 3 stages of speed. this song should replace the track 3 (Leitmotiv) and change completely the feeling
 * Ref: [Gradius V: Battleship Stage](https://www.youtube.com/watch?v=J3FzdBOUlTA&t=60s) (1:48 to 4:30)
 * Feeling Keywords: Alien, Danger, Epic
-* Duration:
-* Loop: 
+* Duration: Same as track 3
+* Loop: Yes
 
 ## Game Over
 * Ref: 
