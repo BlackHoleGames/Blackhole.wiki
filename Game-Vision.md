@@ -1,9 +1,9 @@
-Puzzle-Adventure game, where Limbo meets 3D. The player solves puzzles through an emotional journey in a mysterious world between life and death.
+**Spaceship Vertical Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
 
 **Main Influences:**
-* Limbo
-* Inside
-* Rain
+* 1942
+* Super Hot
+
 
 ***
 
