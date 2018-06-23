@@ -21,6 +21,7 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 **The music should be able to be faster with increasing stages and still sounds well**
 
+(Example: 120bpm / 135bpm / 150bpm)
 
 ***
 
