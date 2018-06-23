@@ -15,7 +15,51 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 ***
 
 ### Menu
-* Target Feelings: 
 * Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+### Briefing
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+### Game
+
+## Phase 1
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+## Phase 2
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+## Phase 3
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+### Boss
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+### Game Over
+* Ref: 
+* Target Feelings: 
+* Duration:
+* Loop: 
+
+### Victory
+* Ref: 
+* Target Feelings: 
 * Duration:
 * Loop: 
