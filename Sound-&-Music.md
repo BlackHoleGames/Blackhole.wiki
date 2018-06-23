@@ -1,4 +1,4 @@
-### Music
+### Music Pillars
 
 * **Inspiration video:** [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyEpA4B9_o&t=230s) **must watch!**
 * Noise Sounds: 
