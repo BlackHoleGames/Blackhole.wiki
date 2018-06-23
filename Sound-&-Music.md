@@ -10,9 +10,9 @@
 * Menu 
 * Briefing
 * inGame (Dynamic)
-   * Phase 1
-   * Phase 2
-   * Phase 3
+   * Track 1
+   * Track 2
+   * Track 3
 * Boss
 * Game Over
 * Victory
