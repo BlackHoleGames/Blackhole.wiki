@@ -99,10 +99,13 @@ During the boss fight there's also 3 stages of speed. this song should replace t
 * Loop: Yes
 
 ### Game Over
-* Ref: 
-* Feeling Keywords:  
-* Duration: 5 to 10 sec
-* Loop: No
+
+Could include a Leitmotiv variation
+* Ref: [Game Over (8-Bit Music)](https://www.youtube.com/watch?v=br3OzOrARh4)
+* Ref: [Mortal Kombat Soundtrack (Arcade) - Game Over](https://www.youtube.com/watch?v=n4TsYAvssvk)
+* Feeling Keywords: Defeat, Lost Hope, End 
+* Duration: 20 sec or more
+* Loop: Yes
 
 ### Victory
 * Ref: 
