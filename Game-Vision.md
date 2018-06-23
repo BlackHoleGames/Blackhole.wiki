@@ -24,7 +24,7 @@
 
 Superhot is an independent first-person shooter video game with the player attempting to take out enemy targets using guns and other weapons, time within the game only progresses when the player moves; this creates the opportunity for the player to assess their situation and respond appropriately.
 
-![](https://www.licente-jocuri.ro/image/data/in_game/superhot/cover/cover_3.jpg)
+![](https://images-eds-ssl.xboxlive.com/image?url=8Oaj9Ryq1G1_p3lLnXlsaZgGzAie6Mnu24_PawYuDYIoH77pJ.X5Z.MqQPibUVTcOrESyQr6Shih9EdFPEc6jAOsyrHiNAI79OBFQkJmg39mzc0jyBIU7EV7pfoOuizocu0DfeK37ls5IZ5ffo3da0GYXp24Bb8Fk7Oqp0ivhoceH7rnYqeA7cc8LPkSO9KQ4GMNyR.y8XvuEnCUKGhQL9eC6lScfNZNMaCaNW0kD3s-&w=200&h=300&format=jpg)
 
 * [Gameplay video](https://www.youtube.com/watch?v=vrS86l_CtAY)
 
