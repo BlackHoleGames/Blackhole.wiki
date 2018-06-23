@@ -26,21 +26,21 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 * Duration:
 * Loop: 
 
-### Game
+## Game
 
-## Phase 1
+### Phase 1
 * Ref: 
 * Target Feelings: 
 * Duration:
 * Loop: 
 
-## Phase 2
+### Phase 2
 * Ref: 
 * Target Feelings: 
 * Duration:
 * Loop: 
 
-## Phase 3
+### Phase 3
 * Ref: 
 * Target Feelings: 
 * Duration:
