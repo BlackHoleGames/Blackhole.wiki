@@ -2,7 +2,7 @@
 
 ### Music Pillars
 * Dynamic inGame music
-* Noise Sounds elsewhere
+* Distortion & Noise Sounds
 * Epic Leitmotiv
 
 
