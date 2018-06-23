@@ -86,8 +86,8 @@ Sometimes during the game, an event multiplies x2 the current game speed. This w
 This track must be the faster. Could include a Leitmotiv variation
 * Ref: [Evolution of Super Star Theme in Super Mario Games (1985 - 2017)](https://www.youtube.com/watch?v=v1Vxi3IpmuE)
 * Feeling Keywords: Speed, Power, Epic
-* Duration: 5 to 10 sec
-* Loop: Yes
+* Duration: 15 sec
+* Loop: No
  
 
 ### Boss
