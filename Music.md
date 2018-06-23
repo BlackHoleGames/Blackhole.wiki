@@ -83,7 +83,7 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 ### Light Speed 
 Sometimes during the game, an event multiplies x2 the current game speed. This works as a crazy time with tons of enemies, bullets and lights making the player very powerful. This should be the most intense part of the game besides the boss
 
-This track must be the faster. Could include a Leitmotiv variation
+This track must be the faster. Could include a Leitmotiv variation. It could have a metal touch
 * Ref: [Evolution of Super Star Theme in Super Mario Games (1985 - 2017)](https://www.youtube.com/watch?v=v1Vxi3IpmuE)
 * Feeling Keywords: Speed, Power, Epic
 * Duration: 15 sec
