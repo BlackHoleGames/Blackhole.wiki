@@ -17,7 +17,8 @@ The game consist in 3 stages of gameplay speed. Three tracks must run at the sam
 
 Track 1 could be a distorted melody ("rhythm guitar"), track 2 could be percussion sounds ("drums") and track 3 could the Leitmotiv ("solo"). This way will reward the player with the complete song while he holds the stage 3.
 
-**The music should be notably faster with increasing stages**
+**The music should be able to be faster with increasing stages and still sounds well**
+
 
 ***
 
