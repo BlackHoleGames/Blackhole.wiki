@@ -4,7 +4,7 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 
 * Menu 
 * Briefing
-* Game (Dynamic)
+* inGame (Dynamic)
    * Phase 1
    * Phase 2
    * Phase 3
@@ -26,7 +26,7 @@ Main influence: [Interstellar: Hans Zimmer](https://www.youtube.com/watch?v=2LyE
 * Duration:
 * Loop: 
 
-## Game
+## inGame
 
 ### Phase 1
 * Ref: 
