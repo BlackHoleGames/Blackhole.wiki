@@ -109,3 +109,4 @@ Could not include Noise or Distortion effects. Could include a clean Leitmotiv
 
 * All durations are indicative
 * The bpm variation between stages is indicative, but should be 10 to 20
+* All tracks can revolve around a Leitmotiv
