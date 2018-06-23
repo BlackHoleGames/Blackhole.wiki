@@ -13,6 +13,7 @@
    * Track 1
    * Track 2
    * Track 3
+   * Light Speed
 * Boss
 * Game Over
 * Victory
@@ -69,15 +70,24 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 * Duration: 20 sec
 * Loop: Yes
 
-**Phase 1** Feeling Keywords: Void, Alien, Unknown
+**Track 1** Feeling Keywords: Void, Alien, Unknown
 
-**Phase 2** Feeling Keywords: Mixed between 1 and 3
+**Track 2** Feeling Keywords: Mixed between 1 and 3
 
-**Phase 3** Feeling Keywords: Action, Speed, Rising
+**Track 3** Feeling Keywords: Action, Speed, Rising
 
 **When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling** 
 * [Shepard Tone](https://www.youtube.com/watch?v=BzNzgsAE4F0)
 * [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
+
+### Light Speed 
+Sometimes during the game, an event multiplies x2 the current game speed. This works as a crazy time with tons of enemies, bullets and lights making the player very powerful. This should be the most intense part of the game besides the boss
+
+This track must be the faster. Could include a Leitmotiv variation
+* Ref: [Evolution of Super Star Theme in Super Mario Games (1985 - 2017)](https://www.youtube.com/watch?v=v1Vxi3IpmuE)
+* Feeling Keywords: Speed, Power, Epic
+* Duration: 5 to 10 sec
+* Loop: Yes
  
 
 ### Boss
