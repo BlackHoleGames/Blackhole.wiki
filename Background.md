@@ -9,7 +9,7 @@ We're counting on you!!
 
 The game sets the player inside a black hole fighting waves of alien ships. The goal is to reach the final boss and defeat him. As the player kills the game goes faster, but the player can use his powers to slow it down or be faster. 
 
-###Scarlett
+### Scarlett
 
 ![](https://image.ibb.co/fM2qUo/e4928ca40e1703ad00c50a752517b4e9.jpg)
 
