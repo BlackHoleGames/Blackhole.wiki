@@ -47,7 +47,7 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 
 ### Epic Leitmotiv
-* [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6)  
+* [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6) only as inspiration 
 
 ***
 
