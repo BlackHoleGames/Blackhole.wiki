@@ -71,7 +71,7 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 **Phase 1** Feeling Keywords: Void, Alien, Unknown
 
-**Phase 2** Feeling Keywords: 
+**Phase 2** Feeling Keywords: Mixed between 1 and 3
 
 **Phase 3** Feeling Keywords: Action, Speed, Rising
 
