@@ -1,4 +1,4 @@
-**Spaceship Vertical Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
+**Vertical scroll Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
 
 **Main Influences:**
 * 1942
@@ -8,15 +8,13 @@
 ***
 
 
-### Limbo, Playdead 2010 ([wiki](https://en.wikipedia.org/wiki/Limbo_(video_game)))
+### 1942, Capcom 1984 ([wiki](https://en.wikipedia.org/wiki/1942_(video_game))
 
-Limbo is a puzzle-platform video game 2D side-scroller, incorporating a physics system that governs environmental objects and the player character. 
+1942 is a vertically scrolling shoot 'em up made set in the Pacific theater of World War II. The goal is to reach Tokyo and destroy the entire Japanese air fleet. There were few enemies: Kawasaki Ki-61s, Mitsubishi A6M Zeros and Kawasaki Ki-48s. The boss plane is a Nakajima G8N.
 
-The player guides an unnamed boy through dangerous environments and traps as he searches for his sister.
+![](https://upload.wikimedia.org/wikipedia/en/thumb/5/52/1942_arcade_flyer.png/220px-1942_arcade_flyer.png)
 
-![](https://images.g2a.com/newlayout/323x433/1x1x0/fd8154fc9615/590dfefaae653a57331b9b18)
-
-* [Gameplay video](https://www.youtube.com/watch?v=wUc7hQvBdNs&t=88s)
+* [Gameplay video](https://www.youtube.com/watch?v=WRnn-bhv-AE)
 
 
 ***
