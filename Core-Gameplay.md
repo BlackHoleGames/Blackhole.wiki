@@ -20,7 +20,7 @@
  
 * Aliens
    * Types
-   * Spawn
+   * Spawn method
    * Behavior 
    * Skills
 
