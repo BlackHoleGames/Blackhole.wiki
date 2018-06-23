@@ -75,18 +75,18 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 ## inGame
 
-Duration: 20 sec
-Loop: Yes
+* Duration: 20 sec
+* Loop: Yes
 
 **Phase 1** Feeling Keywords: Void, Alien, Unknown
 
 **Phase 2** Feeling Keywords: 
 
-**Phase 3**
+**Phase 3** Feeling Keywords: Action, Speed, Rising
 
 When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling 
 * Ref: [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
-* Feeling Keywords: Action, Speed, Rising
+ 
 
 ## Boss
 
