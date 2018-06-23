@@ -108,10 +108,12 @@ Could include a Leitmotiv variation
 * Loop: Yes
 
 ### Victory
-* Ref: 
-* Feeling Keywords:  
-* Duration:
-* Loop: 
+
+Could not include Noise or Distortion effects. Could include a clean Leitmotiv
+* Ref: [Top ten victory themes](https://www.youtube.com/watch?v=a4hceqqDDos)
+* Feeling Keywords: Victory, Epic, Hope  
+* Duration: 20 sec or more
+* Loop: Yes 
 
 ***
 
