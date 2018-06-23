@@ -86,7 +86,8 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 **Phase 3** Feeling Keywords: Action, Speed, Rising
 
 **When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling** 
-* Ref: [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
+* [Shepard Tone](https://www.youtube.com/watch?v=BzNzgsAE4F0)
+* [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
  
 
 ### Boss
@@ -100,8 +101,8 @@ During the boss fight there's also 3 stages of speed. this song should replace t
 ### Game Over
 * Ref: 
 * Feeling Keywords:  
-* Duration:
-* Loop: 
+* Duration: 5 to 10 sec
+* Loop: No
 
 ### Victory
 * Ref: 
