@@ -2,4 +2,3 @@
 
 ![](https://image.ibb.co/kPm0Uo/black_hole_jpgfdb3eefb_53bb_46d2_8896_b0c73f0e9010_Larger.jpg)
 
-![](https://image.ibb.co/mhf5vT/blender_scene_space_pack_3d_model_blend.jpg)
