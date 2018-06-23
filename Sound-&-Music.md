@@ -61,19 +61,19 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 ***
 
-## Menu
+### Menu
 * Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
 * Target Feelings: Void, Alien, Unknown, Challenge
 * Duration:
 * Loop: 
 
-## Briefing
+### Briefing
 * Ref: [Binary Code - High Tech Interface Sound Effects](https://www.youtube.com/watch?v=Y8w-2lzM-C4)
 * Feeling Keywords: 
 * Duration:
 * Loop: 
 
-## inGame
+### inGame
 
 * Duration: 20 sec
 * Loop: Yes
@@ -84,11 +84,11 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 **Phase 3** Feeling Keywords: Action, Speed, Rising
 
-When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling 
+**When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling** 
 * Ref: [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
  
 
-## Boss
+### Boss
 
 During the boss fight there's also 3 stages of speed. this song should replace the track 3 (Leitmotiv) and change completely the feeling
 * Ref: [Gradius V: Battleship Stage](https://www.youtube.com/watch?v=J3FzdBOUlTA&t=60s) (1:48 to 4:30)
@@ -96,13 +96,13 @@ During the boss fight there's also 3 stages of speed. this song should replace t
 * Duration: Same as track 3
 * Loop: Yes
 
-## Game Over
+### Game Over
 * Ref: 
 * Feeling Keywords:  
 * Duration:
 * Loop: 
 
-## Victory
+### Victory
 * Ref: 
 * Feeling Keywords:  
 * Duration:
