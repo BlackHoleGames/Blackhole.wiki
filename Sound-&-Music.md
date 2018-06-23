@@ -62,8 +62,8 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 ***
 
 ### Menu
-* Ref: 
-* Target Feelings: 
+* Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
+* Target Feelings: Void, Alien, Unknown, Challenge
 * Duration:
 * Loop: 
 
@@ -75,27 +75,25 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 
 ## inGame
 
-### Phase 1
-* Ref: 
-* Feeling Keywords: 
-* Duration:
-* Loop: 
+**Phase 1**
 
-### Phase 2
 * Ref: 
-* Feeling Keywords: 
-* Duration:
-* Loop: 
+* Feeling Keywords: Void, Alien, Unknown
 
-### Phase 3
+**Phase 2**
+
 * Ref: 
 * Feeling Keywords: 
-* Duration:
-* Loop: 
+
+**Phase 3**
+
+When the 3 tracks are running they could create a "Shepard Tone" to create a never ending rising feeling 
+* Ref: [The sound illusion that makes Dunkirk so intense](https://www.youtube.com/watch?v=LVWTQcZbLgY)
+* Feeling Keywords: Action, Speed, Rising
 
 ### Boss
 * Ref: [Gradius V: Battleship Stage](https://www.youtube.com/watch?v=J3FzdBOUlTA&t=60s) (1:48 to 4:30)
-* Feeling Keywords: 
+* Feeling Keywords: Alien, Danger, Epic
 * Duration:
 * Loop: 
 
