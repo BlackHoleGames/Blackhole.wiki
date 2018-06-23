@@ -15,7 +15,7 @@ The game consist in 3 stages of gameplay speed. The better the player does, the 
 * Stage 2: track 1 & 2
 * Stage 3: track 1 & 2 & 3
 
-Track 1 could be a distorted melody ("rhythm guitar"), track 2 could be percussion sounds ("drums") and track 3 could the Leitmotiv ("solo"). This way will reward the player with the complete song while he holds the stage 3.
+Track 1 could be a distorted melody ("rhythm guitar"), track 2 could be percussion sounds ("drums") and track 3 could be the Leitmotiv ("solo"). This way will reward the player with the complete song while he holds the stage 3.
 
 **The music should be able to be faster with increasing stages and still sounds well**
 
@@ -33,7 +33,7 @@ Track 1 could be a distorted melody ("rhythm guitar"), track 2 could be percussi
 
 
 ### Epic Leitmotiv
-* Ref: [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6)  
+* [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6)  
 
 ***
 
@@ -92,7 +92,7 @@ Track 1 could be a distorted melody ("rhythm guitar"), track 2 could be percussi
 * Loop: 
 
 ### Boss
-* Ref: 
+* Ref: [Gradius V: Battleship Stage](https://www.youtube.com/watch?v=J3FzdBOUlTA&t=60s) (1:48 to 4:30)
 * Feeling Keywords: 
 * Duration:
 * Loop: 
