@@ -10,7 +10,7 @@
 
 ### Dynamic inGame music
 
-The game consist in 3 stages of gameplay speed. Three tracks must run at the same time. They should run this way:
+The game consist in 3 stages of gameplay speed. The better the player does, the stages will increase. Three tracks must run at the same time in this way:
 * Stage 1: track 1
 * Stage 2: track 1 & 2
 * Stage 3: track 1 & 2 & 3
