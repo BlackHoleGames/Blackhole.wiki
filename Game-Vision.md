@@ -12,9 +12,7 @@
 * 1942
 * SuperHOT
 
-**1942, Capcom (1984)** [wiki](https://en.wikipedia.org/wiki/1942_(video_game))
-
-1942 is a vertically scrolling shoot 'em up made set in the Pacific theater of World War II. The goal is to reach Tokyo and destroy the entire Japanese air fleet. There were few enemies: Kawasaki Ki-61s, Mitsubishi A6M Zeros and Kawasaki Ki-48s. The boss plane is a Nakajima G8N.
+**1942, Capcom (1984)** [wiki](https://en.wikipedia.org/wiki/1942_(video_game)) is a vertically scrolling shoot 'em up made set in the Pacific theater of World War II. The goal is to reach Tokyo and destroy the entire Japanese air fleet. There were few enemies: Kawasaki Ki-61s, Mitsubishi A6M Zeros and Kawasaki Ki-48s. The boss plane is a Nakajima G8N.
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/52/1942_arcade_flyer.png/220px-1942_arcade_flyer.png)
 
