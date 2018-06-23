@@ -5,6 +5,17 @@
 * Distortion & Noise Sounds
 * Epic Leitmotiv
 
+### Tracks
+
+* Menu 
+* Briefing
+* inGame (Dynamic)
+   * Phase 1
+   * Phase 2
+   * Phase 3
+* Boss
+* Game Over
+* Victory
 
 ***
 
@@ -47,20 +58,6 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
  
 ***
 
-
-### Tracks
-
-* Menu 
-* Briefing
-* inGame (Dynamic)
-   * Phase 1
-   * Phase 2
-   * Phase 3
-* Boss
-* Game Over
-* Victory
-
-***
 
 ### Menu
 * Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
