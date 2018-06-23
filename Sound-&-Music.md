@@ -111,5 +111,5 @@ During the boss fight there's also 3 stages of speed. this song should replace t
 
 ***
 
--All durations are indicative
--The bpm variation between stages is indicative, but should be 10 to 20
+* All durations are indicative
+* The bpm variation between stages is indicative, but should be 10 to 20
