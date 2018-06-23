@@ -1,6 +1,8 @@
-* UI
-   * Menu
-   * In-Game UI
+* Game Script
+
+* Menu Flow
+
+* Camera
 
 * Timelines
    * Game Timeline
@@ -14,8 +16,8 @@
    * Time Dash
    * Time Bomb
    * Energy Bar
-   * Health Bar
-   
+   * Health Bar  
+ 
 * Aliens
    * Types
    * Spawn
@@ -25,6 +27,8 @@
 * Boss
    * Phases
    * Skills
+
+* Map
 
 * Score
 
