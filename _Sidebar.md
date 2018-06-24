@@ -9,6 +9,7 @@
 * [Game vision](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Vision)
 * [Core gameplay](https://github.com/BlackHoleGames/Blackhole/wiki/Core-Gameplay) 
    * [Game Script](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Script)
+   * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
 * [Mood board](https://github.com/BlackHoleGames/Blackhole/wiki/Moodboard)
 * [Background](https://github.com/BlackHoleGames/Blackhole/wiki/Background)
 * [Sound](https://github.com/BlackHoleGames/Blackhole/wiki/Sound)
