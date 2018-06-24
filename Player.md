@@ -21,4 +21,4 @@ In-Menu
 * **Left Analog:** Free direction movement
 * **A:** Select/Confirm
 * **B:** Back/Cancel
-* **Start:** Play(in Title Screen Menu)/Back(in in-Game Options Screen)
+* **Start:** Select(in Title Screen Menu)/Back(in in-Game Options Screen)
