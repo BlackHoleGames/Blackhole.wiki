@@ -4,7 +4,7 @@
 * Time Dash
 * Time Bomb
 * Energy Bar
-* Health Bar  
+* Shield Bar  
 
 ***
 
