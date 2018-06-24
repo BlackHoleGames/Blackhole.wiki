@@ -1,4 +1,4 @@
-* Game Script
+* [Game Script](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Script)
 
 * Menu Flow
 
