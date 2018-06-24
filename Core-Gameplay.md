@@ -12,7 +12,7 @@
 * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
    * Inputs
    * Movement
-   * Weapon
+   * Main Weapon
    * Time Dash
    * Time Bomb
    * Energy Bar
