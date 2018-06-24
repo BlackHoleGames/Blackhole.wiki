@@ -4,7 +4,7 @@
 
 * Camera
 
-* Timelines
+* [Timelines](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines)
    * Game Timeline
    * Player Timeline
    * Alien Timeline
