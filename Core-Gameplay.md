@@ -23,7 +23,7 @@
    * Behavior 
    * Skills
 
-* Boss
+* [Boss](https://github.com/BlackHoleGames/Blackhole/wiki/Boss)
    * Phases
    * Skills
 
