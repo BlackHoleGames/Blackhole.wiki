@@ -9,7 +9,7 @@
    * Player Timeline
    * Alien Timeline
    
-* Player
+* [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
    * Inputs
    * Movement
    * Weapon
