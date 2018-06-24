@@ -25,6 +25,6 @@ In-Menu
 
 ***
 
-Time Bomb
+### Time Bomb
 
 Ref: [Diablo 3 Wizard Slow Time Skill](https://www.youtube.com/watch?v=dFpG7ApIWdE)
