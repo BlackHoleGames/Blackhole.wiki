@@ -7,7 +7,7 @@
 
 ### Tracks
 
-* Menu 
+* Title Screen/Menu 
 * Briefing
 * inGame (Dynamic)
    * Track 1
@@ -45,16 +45,10 @@ Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) 
 ### Epic Leitmotiv
 * [U N Squadron (SNES) Soundtrack 6 Forest Fortress 1](https://www.youtube.com/watch?v=03lZDCq9QfY&list=PL0EkJuJpa_Z_3oefRu5mxI5sm1qX5QQAz&index=6) only as inspiration 
 
-
-
-### Other references:
-   * [Lift Off - Europa Report OST](https://www.youtube.com/watch?v=6ZJmckcVyKY)
-   * [Dark Space Music - Black Hole](https://www.youtube.com/watch?v=bR_TenG3RJk)
-
-
-
-### Menu
+### Title Screen/Menu
 * Ref: [Metroid II: Return Of Samus Music - Title Theme](https://www.youtube.com/watch?v=453temu5BIg&list=PLF2101F8A7650A7A9)
+* Ref: [Lift Off - Europa Report OST](https://www.youtube.com/watch?v=6ZJmckcVyKY)
+* Ref: [Dark Space Music - Black Hole](https://www.youtube.com/watch?v=bR_TenG3RJk)
 * Target Feelings: Void, Alien, Unknown, Challenge
 * Duration: 20 sec or more
 * Loop: Yes 
