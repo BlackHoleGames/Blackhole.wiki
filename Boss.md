@@ -1,0 +1,1 @@
+En la ultima fase esta distorsionado y es invulnerable. Necesitas tirar un Time Bomb para poder darle
