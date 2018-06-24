@@ -28,3 +28,9 @@ In-Menu
 ### Time Bomb
 
 Ref: [Diablo 3 Wizard Slow Time Skill](https://www.youtube.com/watch?v=dFpG7ApIWdE)
+
+***
+
+### Shield Bar
+
+Ref: [U.N. Squadron - SNES Gameplay (1:50)](https://www.youtube.com/watch?v=yHZm4YD-xzA&t=112s)
