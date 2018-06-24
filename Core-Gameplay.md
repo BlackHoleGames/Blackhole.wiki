@@ -15,7 +15,6 @@
    * Main Weapon
    * Time Dash
    * Time Bomb
-   * Energy Bar
    * Shield Bar  
  
 * Aliens
