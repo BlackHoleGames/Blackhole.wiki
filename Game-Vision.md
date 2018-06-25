@@ -33,9 +33,9 @@
 * Spaceship Vertical Shooter
 * Time manipulation
 * 1 replayable mission and Boss
-* Starcraft style and feel
 * Classic Arcade Game Style
 
 ### Game Avoids
 * Avoid heavy simulation or realistic physics
+* Avoid heavy or realistic art
 * Avoid story heavy content or long intros
