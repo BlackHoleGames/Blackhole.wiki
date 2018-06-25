@@ -12,7 +12,7 @@ This is the game speed affecting Waves, Enemies, Enemy Bullets, (Asteroids)
    * 2 Speed Points needed to rise from Normal to Fast
    * 3 Speed Points needed to rise from Fast to Faster
    * 4 Speed Points needed to rise from Faster to Speed Light
-   * Light Speed lasts 15 seconds
+* Light Speed lasts 15 seconds
 * During Light Speed the Enemy Bullets can't hit the players (passes through), but can collision with enemies (or asteroids)
 * Scoring 4 Speed Points during Light Speed resets its duration
 * The main weapon is affected by GTL levels (explained in Main Weapon section)
