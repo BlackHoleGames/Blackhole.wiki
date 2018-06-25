@@ -5,9 +5,9 @@
 * Camera
 
 * [Timelines](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines)
-   * Game Timeline
-   * Player Timeline
-   * Alien Timeline
+   * [Game Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl)
+   * [Player Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#player-timeline)
+   * [Alien Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#alien-timeline)
    
 * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
    * Inputs
