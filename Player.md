@@ -9,6 +9,8 @@
 
 ### Inputs
 
+![](https://image.ibb.co/fg6bs8/Inputs.jpg)
+
 In-Game
 * **Left Analog:** Free direction movement
 * **A:** Time Dash
