@@ -27,8 +27,13 @@ This is the player speed affecting player's ship movement speed and player's wea
 * During the x2 second can be used again, giving the player the player x3 during 1 sec (resets the 1 second duration) and falls to x1 in 2 seconds
 _(Example: The player uses Time Dash, after 0,6 seconds uses it again, Total = 0,6 sec x2, 1 sec x3 and 2 sec of falling speed from x3 to x1)_
 * Consume Energy. **Explained Energy Bar section**
+* The Player Speed can be slowed by some enemy weapons (provisional, after build, maybe boss)
 
 
 ***
 
 ### Alien Timeline
+This is the enemy speed affecting each enemy's ship movement speed and each Enemy Bullets
+* All enemies and enemy bullets are normally affected by the GTL (x1x2x3)
+* Time Bomb slows down the enemy speed and bullets. **Explained in Time Bomb section** 
+* Time Bomb does **NOT** affects waves spawning speed
