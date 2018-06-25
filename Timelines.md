@@ -1,4 +1,4 @@
-* Game Timeline
+* [Game Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl)
 * Player Timeline
 * Alien Timeline
 
@@ -34,6 +34,6 @@ _(Example: The player uses Time Dash, after 0,6 seconds uses it again, Total = 0
 
 ### Alien Timeline
 This is the enemy speed affecting each enemy's ship movement speed and each Enemy Bullets
-* All enemies and enemy bullets are normally affected by the GTL (x1x2x3)
+* All enemies and enemy bullets are normally affected by the [GTL](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl) (x1x2x3)
 * Time Bomb slows down the enemy speed and bullets. **Explained in Time Bomb section** 
 * Time Bomb does **NOT** affects waves spawning speed
