@@ -8,12 +8,12 @@
    * [Alien Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#alien-timeline)
    
 * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
-   * Inputs
-   * Movement
-   * Main Weapon
-   * Time Dash
-   * Time Bomb
-   * Shield Bar  
+   * [Inputs](https://github.com/BlackHoleGames/Blackhole/wiki/Player#inputs)
+   * [Movement](https://github.com/BlackHoleGames/Blackhole/wiki/Player#movement)
+   * [Main Weapon](https://github.com/BlackHoleGames/Blackhole/wiki/Player#main-weapon)
+   * [Time Dash](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-dash)
+   * [Time Bomb](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)
+   * [Shield Bar](https://github.com/BlackHoleGames/Blackhole/wiki/Player#shield-bar)   
  
 * Aliens
    * Types
