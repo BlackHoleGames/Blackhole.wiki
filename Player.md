@@ -1,5 +1,5 @@
 * [Inputs](https://github.com/BlackHoleGames/Blackhole/wiki/Player#inputs)
-* Movement
+* [Movement](https://github.com/BlackHoleGames/Blackhole/wiki/Player#movement)
 * Main Weapon
 * Time Dash
 * Time Bomb
