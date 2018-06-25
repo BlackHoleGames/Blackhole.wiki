@@ -1,5 +1,5 @@
 * [Game Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl)
-* Player Timeline
+* [Player Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#player-timeline)
 * Alien Timeline
 
 ***
