@@ -18,6 +18,8 @@ This is the game speed affecting Waves, Enemies, Enemy Bullets, (Asteroids)
 * The main weapon is affected by GTL levels (explained in Main Weapon section)
 * Being hit slows the game to x0,2 instantly and returns to Normal (x1) in 2 seconds (Speed Points resets to 0). **Explained in Shield Bar section**
 
+![](https://camo.githubusercontent.com/c92cf626aa0f19acb9f8016fc37b086c4eee3ba8/68747470733a2f2f696d6167652e6962622e636f2f64444c55304a2f78317832783378342e6a7067)
+
 ***
 
 ### Player Timeline
