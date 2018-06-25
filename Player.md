@@ -1,4 +1,4 @@
-* Inputs
+* [Inputs](https://github.com/BlackHoleGames/Blackhole/wiki/Player#inputs)
 * Movement
 * Main Weapon
 * Time Dash
