@@ -3,7 +3,7 @@
 * [Main Weapon](https://github.com/BlackHoleGames/Blackhole/wiki/Player#main-weapon)
 * [Time Dash](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-dash)
 * [Time Bomb](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)
-* Shield Bar  
+* [Shield Bar](https://github.com/BlackHoleGames/Blackhole/wiki/Player#shield-bar)  
 
 ***
 
