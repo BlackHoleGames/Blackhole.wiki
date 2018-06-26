@@ -41,10 +41,14 @@
 ***
 
 ### Skills
-
+* **Light:** Killing the full squadron or the single ship gives 1 Speed Point for the GTL
+* -
 * **Random firing:** Has a chance when spawning to firing to the player after 1 to 2 seconds
 * **Squadron firing:** The entire group fire together splitted 
 * **Short Burst:** Fires 4 bullets in 0,5 sec in cone form
 * **Circle Firing:** Fires 12 bullets over 2 seconds following a circle (360º / 12 = 30º)
+* **High Explosive:** Leaves a radius explosion when die
+* **Shield:** Has a protective shield (10hp)
+
 
  
