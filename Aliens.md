@@ -12,7 +12,7 @@
     * Group of 5 ships
     * 1-hit life
   
-* **Singles**
+* **Singles** _**(Eyed, can only be hit in the eye)**_
     * Spawns alone
     * Hard to kill (15 HP)
 
