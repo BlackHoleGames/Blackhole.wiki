@@ -5,3 +5,4 @@ HUD Elements:
 * Map Timeline
 * GTL multiplier
 
+![](https://image.ibb.co/hTegs8/HUD.jpg)
