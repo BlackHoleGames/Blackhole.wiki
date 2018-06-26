@@ -17,7 +17,7 @@
    * [Shield Bar](https://github.com/BlackHoleGames/Blackhole/wiki/Player#shield-bar)   
  
 * [Aliens](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens)
-   * Types
+   * [Types](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#types)
    * Spawn method
    * Behavior 
    * Skills
