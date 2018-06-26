@@ -38,6 +38,7 @@
 * Kamikaze (Fly to the player)
 * Fly in, Shoot, Kamikaze
 * Fly in, Shoot, Stay
+* Surround kamikaze (Squadron attacks from everywhere, must Time Bomb to avoid)
 
 ***
 
