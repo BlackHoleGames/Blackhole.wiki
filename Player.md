@@ -85,7 +85,8 @@ The player can use this skill to create an area that slows every enemy or enemy 
 * Once reached the max radius lasts 1 sec
 * Enemies or bullets hit by Time Bomb slow down to x0,2 (To check if affected by GTL) 
 * When Time Bomb ends, everything affected returns to current GTL speed over 1 sec
-* Time Bomb has 10 sec cooldown (provisional)
+* Has 3 charges
+* Recovers 1 charge each 10 sec (provisional)
 
 ![](https://vignette.wikia.nocookie.net/diablo/images/f/f2/Slow_Time.png/revision/latest?cb=20081011055810)
 
