@@ -1,6 +1,6 @@
 * [Game Script](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Script)
 
-* HUD & Camera
+* [HUD & Camera](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera)
 
 * [Timelines](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines)
    * [Game Timeline](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl)
