@@ -37,6 +37,7 @@
 * Fly in, Shoot, Fly out
 * Kamikaze (Fly to the player)
 * Fly in, Shoot, Kamikaze
+* Fly in, Shoot, Stay
 
 ***
 
