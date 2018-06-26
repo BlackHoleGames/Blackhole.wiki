@@ -16,7 +16,7 @@ This is the game speed affecting Waves, Enemies, Enemy Bullets, (Asteroids)
 * During Light Speed the Enemy Bullets can't hit the players (passes through), but can collision with enemies (or asteroids)
 * Scoring 4 Speed Points during Light Speed resets its duration
 * The main weapon is affected by GTL levels (explained in Main Weapon section)
-* Being hit slows the game to x0,2 instantly and returns to Normal (x1) in 2 seconds (Speed Points resets to 0). **Explained in Shield Bar section**
+* Being hit slows the game to x0,2 instantly for 1 sec and returns to Normal (x1) in 2 seconds (Speed Points resets to 0). 
 
 Ref: [Guitar Hero (Scoring Multiplier system)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
 
