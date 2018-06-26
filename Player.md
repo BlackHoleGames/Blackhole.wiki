@@ -93,4 +93,10 @@ Ref: [Diablo 3 Wizard Slow Time Skill](https://www.youtube.com/watch?v=dFpG7ApIW
 
 ### Shield Bar
 
+* Once hit the player enters an alarm state
+* The player becomes inmune the first sec
+* If the player is hit during the next 2 seconds he dies
+* Otherwise, he recovers from alarm state and lose 1/2 of his Shield Bar
+* Shield bar recovers slowly in time
+
 Ref: [U.N. Squadron - SNES Gameplay (1:50)](https://www.youtube.com/watch?v=yHZm4YD-xzA&t=112s)
