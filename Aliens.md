@@ -41,7 +41,7 @@
 ***
 
 ### Skills
-* **Light:** Killing the full squadron or the single ship gives 1 Speed Point for the GTL
+* **Light:** Killing the full squadron or the single ship gives 1 Speed Point for the [GTL](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl)
 * a
 * **Random firing:** Has a chance when spawning to firing to the player after 1 to 2 seconds
 * **Squadron firing:** The entire group fire together splitted 
