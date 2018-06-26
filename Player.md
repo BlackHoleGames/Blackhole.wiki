@@ -53,6 +53,10 @@ With each GTL level, a player's ghost appears due to the time anomalies inside t
 * In GTL Faster(x2) the player has 2 ghosts
 * In GTL Speed Light(x4) the player has 3 ghosts
 
+![](https://videochums.com/review/arcade-archives-gradius-2.jpg)
+
+Ref: [Gradius (Option bar skill)](https://www.youtube.com/watch?v=bUPWWuI2EY4)
+
 * Time Ghost acts exactly as the player with 0,5 sec delay (moving and firing)
 * Every additional Time Ghost has 0,5 delay between them
 * Time Ghosts are inmunes
