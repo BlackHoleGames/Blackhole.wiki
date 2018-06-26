@@ -1,3 +1,4 @@
+### Alien points
 Each Squadron or Single follows the next formula:
 
 (TYPE + SKILL) * TGLmultiplier = Total Score 
