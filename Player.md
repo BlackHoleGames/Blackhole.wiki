@@ -10,13 +10,12 @@
 
 ### Inputs
 
-![](https://image.ibb.co/fg6bs8/Inputs.jpg)
+![](https://image.ibb.co/iNDSzo/Inputs2.jpg)
 
 In-Game
 * **Left Analog:** Free direction movement
-* **A:** Time Dash
-* **L Trigger:** Time Bomb
-* **R Trigger:** Main Weapon
+* **A:** Main Weapon
+* **B:** Time Bomb
 * **Start:** Pause Menu
 
 In-Menu
