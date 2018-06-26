@@ -53,7 +53,7 @@ With each GTL level, a player's ghost appears due to the time anomalies inside t
 * In GTL Normal(x1) the player has no ghosts
 * In GTL Fast(x1,5) the player has 1 ghost
 * In GTL Faster(x2) the player has 2 ghosts
-* In GTL Speed Light(x4) the player has 3 ghosts
+* In GTL Speed Light(x4) the player has 3 ghosts (lose 1 when finished)
 
 ![](https://videochums.com/review/arcade-archives-gradius-2.jpg)
 
