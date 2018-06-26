@@ -16,7 +16,7 @@
    * [Time Bomb](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)
    * [Shield Bar](https://github.com/BlackHoleGames/Blackhole/wiki/Player#shield-bar)   
  
-* Aliens
+* [Aliens](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens)
    * Types
    * Spawn method
    * Behavior 
