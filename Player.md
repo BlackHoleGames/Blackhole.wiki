@@ -42,6 +42,9 @@ This weapon works as a machine gun
 
 * This weapon is affected by Time Dash accelerating its fire rate and travel speed
 * The player can spam this weapon at will
+* Fires 5 proyectiles per second
+* Proyectiles travels at xx speed
+* Each proyectil does 1 damage
 
 ***
 
@@ -70,6 +73,17 @@ Ref: [Gradius (Option bar skill)](https://www.youtube.com/watch?v=bUPWWuI2EY4)
 ***
 
 ### Time Bomb
+
+The player can use this skill to create an area that slows every enemy or enemy bullet
+
+* Create a circle area from the player
+* This area grows from 0 to X radius in 0,4 sec
+* Once reached the max radius lasts 1 sec
+* Enemies or bullets hit by Time Bomb slow down to x0,2 (To check if affected by GTL) 
+* When Time Bomb ends, everything affected returns to current GTL speed over 1 sec
+* Time Bomb has 10 sec cooldown (provisional)
+
+![](https://vignette.wikia.nocookie.net/diablo/images/f/f2/Slow_Time.png/revision/latest?cb=20081011055810)
 
 Ref: [Diablo 3 Wizard Slow Time Skill](https://www.youtube.com/watch?v=dFpG7ApIWdE)
 
