@@ -28,6 +28,6 @@
 
 * Map
 
-* Score
+* [Score](https://github.com/BlackHoleGames/Blackhole/wiki/Score)
 
 
