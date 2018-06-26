@@ -46,7 +46,10 @@
 * **Random firing:** Has a chance when spawning to firing to the player after 1 to 2 seconds
 * **Squadron firing:** The entire group fire together splitted 
 * **Short Burst:** Fires 4 bullets in 0,5 sec in cone form
-* **Circle Firing:** Fires 12 bullets over 2 seconds following a circle (360º / 12 = 30º)
+* **Wave Firing:** Fires 4 bullets in a straight line
+* **Big bullets:** Fires bigger bullets at half speed
+* **Destroyable Bullets:** Fires bigger destroyable bullets (5hp)
+* **Circle Firing:** Fires 12 bullets over 2 seconds following a circle (360º / 12 = 30º) 
 * **High Explosive:** Leaves a radius explosion when die
 * **Frag:** Leaves flying remains (5hp each)
 * **Shield:** Has a protective shield (10hp)
