@@ -12,6 +12,7 @@
    * [HUD & Camera*](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera)
    * [Timelines*](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines)
    * [Player*](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
+   * [Aliens*](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens)
    * [Boss](https://github.com/BlackHoleGames/Blackhole/wiki/Boss)
 * [Mood board](https://github.com/BlackHoleGames/Blackhole/wiki/Moodboard)
 * [Background](https://github.com/BlackHoleGames/Blackhole/wiki/Background)
