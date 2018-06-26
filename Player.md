@@ -1,6 +1,7 @@
 * [Inputs](https://github.com/BlackHoleGames/Blackhole/wiki/Player#inputs)
 * [Movement](https://github.com/BlackHoleGames/Blackhole/wiki/Player#movement)
 * [Main Weapon](https://github.com/BlackHoleGames/Blackhole/wiki/Player#main-weapon)
+* Time Ghosts
 * [Time Dash](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-dash)
 * [Time Bomb](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)
 * [Shield Bar](https://github.com/BlackHoleGames/Blackhole/wiki/Player#shield-bar)  
@@ -37,6 +38,25 @@ In-Menu
 ***
 
 ### Main Weapon
+This weapon works as a machine gun
+
+* This weapon is affected by Time Dash accelerating its fire rate and travel speed
+* The player can spam this weapon at will
+
+***
+
+### Time Ghosts
+With each GTL level, a player's ghost appears due to the time anomalies inside the black hole, following the player and firing at the same time
+
+* In GTL Normal(x1) the player has no ghosts
+* In GTL Fast(x1,5) the player has 1 ghost
+* In GTL Faster(x2) the player has 2 ghosts
+* In GTL Speed Light(x4) the player has 3 ghosts
+
+* Time Ghost acts exactly as the player with 0,5 sec delay (moving and firing)
+* Every additional Time Ghost has 0,5 delay between them
+* Time Ghosts are inmunes
+* Falling to GTL Normal makes Time Ghosts disappear
 
 ***
 
