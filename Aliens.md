@@ -48,6 +48,7 @@
 * **Short Burst:** Fires 4 bullets in 0,5 sec in cone form
 * **Circle Firing:** Fires 12 bullets over 2 seconds following a circle (360º / 12 = 30º)
 * **High Explosive:** Leaves a radius explosion when die
+* **Frag:** Leaves flying remains (5hp each)
 * **Shield:** Has a protective shield (10hp)
 
 
