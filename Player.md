@@ -76,6 +76,8 @@ Ref: [Gradius (Option bar skill)](https://www.youtube.com/watch?v=bUPWWuI2EY4)
 
 The player can use this skill to create an area that slows every enemy or enemy bullet
 
+![](https://image.ibb.co/ecSRaT/Time_Bomb.jpg)
+
 * Create a circle area from the player
 * This area grows from 0 to X radius in 0,4 sec
 * Once reached the max radius lasts 1 sec
