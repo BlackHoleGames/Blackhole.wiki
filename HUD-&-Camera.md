@@ -13,5 +13,6 @@ HUD Elements:
 * Top view with perspective
 * Slowly follows the player in X-axis
 * The player cannot overlap the Hud elements
+* There is a Camera Shake when player is hit
 
 ![](https://image.ibb.co/iOCZC8/Camera.jpg)
