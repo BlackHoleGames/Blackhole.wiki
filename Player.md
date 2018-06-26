@@ -28,6 +28,8 @@ In-Menu
 
 ### Movement
 
+![](https://image.ibb.co/hbp0kT/8_Directions.jpg)
+
 * The player can move in any direction over the Y-axis and X-Axis
 * The player speed is slightly affected by GTL (provisional, after build)
 * The player speed if affected by Time Dash
