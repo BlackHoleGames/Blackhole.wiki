@@ -91,6 +91,8 @@ The player can use this skill to create an area that slows every enemy or enemy 
 
 Ref: [Diablo 3 Wizard Slow Time Skill](https://www.youtube.com/watch?v=dFpG7ApIWdE)
 
+_**(Option: Maybe the Time Bomb could be a Time Ghost Sacrifice)**_
+
 ***
 
 ### Shield Bar
