@@ -18,7 +18,7 @@
  
 * [Aliens](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens)
    * [Types](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#types)
-   * Spawn method
+   * [Spawn method](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#spawn-method)
    * Behavior 
    * Skills
 
