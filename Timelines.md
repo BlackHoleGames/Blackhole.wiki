@@ -8,7 +8,7 @@
 
 This is the game speed affecting Waves, Enemies, Enemy Bullets, (Asteroids) 
 * **4 levels:** Normal (x1), Fast (x1.5), Faster (x2) and Light Speed (x4)
-* Killing a full group of light enemies gives the player 1 Speed Point
+* Killing a full squadron of [light](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#skills) enemies or a big [light](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#skills) enemy, gives the player 1 Speed Point
    * 2 Speed Points needed to rise from Normal to Fast
    * 3 Speed Points needed to rise from Fast to Faster
    * 4 Speed Points needed to rise from Faster to Speed Light
