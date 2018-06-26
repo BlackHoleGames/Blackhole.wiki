@@ -23,5 +23,12 @@ Each Squadron or Single follows the next formula:
    * Normal = x2
    * Normal = x4
 
+***
 
+### Boss points
+
+***
+
+### Time points
+There will be extra point for finishing fast the map
 
