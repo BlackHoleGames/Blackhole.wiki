@@ -60,6 +60,7 @@ Ref: [Gradius (Option bar skill)](https://www.youtube.com/watch?v=bUPWWuI2EY4)
 * Time Ghost acts exactly as the player with 0,5 sec delay (moving and firing)
 * Every additional Time Ghost has 0,5 delay between them
 * Time Ghosts are inmunes
+* All enemies and bullets passes through Time Ghosts
 * Falling to GTL Normal makes Time Ghosts disappear
 
 ***
