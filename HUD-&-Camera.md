@@ -12,5 +12,6 @@ HUD Elements:
 ### Camera
 * Top view with perspective
 * Slowly follows the player in X-axis
+* The player cannot overlap the Hud elements
 
 ![](https://image.ibb.co/iOCZC8/Camera.jpg)
