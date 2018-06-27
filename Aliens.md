@@ -55,6 +55,7 @@
 * **High Explosive:** Leaves a radius explosion when die
 * **Frag:** Leaves flying remains (5hp each)
 * **Shield:** Has a protective shield (10hp)
+* **MotherShip:** 1 ship has 25hp, the rest is inmune while the mothership is alive 
 
 
  
