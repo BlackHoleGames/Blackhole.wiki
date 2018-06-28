@@ -30,10 +30,10 @@
 
 
 ### Game Pillars
-* Spaceship Vertical Shooter
-* Time manipulation
-* 1 replayable mission and Boss
 * Classic Arcade Game Style
+* Time manipulation
+* Frenetic Game Speed
+
 
 ### Game Avoids
 * Avoid heavy simulation or realistic physics
