@@ -59,18 +59,13 @@ With each GTL level, a player's ghost appears due to the time anomalies inside t
 
 Ref: [Gradius (Option bar skill)](https://www.youtube.com/watch?v=bUPWWuI2EY4)
 
-* Time Ghost acts exactly as the player with 0,5 sec delay (moving and firing)
-* Every additional Time Ghost has 0,5 delay between them
+* Each Time Ghost spawns exactly in the player's position 
+* All Time Ghosts fire exactly as the player does
+* Time Ghost moves exactly as the player does with 0,5s (public) delay 
+* Every new Time Ghost has an additonal 0,5 delay additonal
 * Time Ghosts are inmunes
 * All enemies and bullets passes through Time Ghosts
-* Falling to GTL Normal makes Time Ghosts disappear
-
-***
-
-### Time Dash
-
-_**Not included for build**_
-
+* Being Hit makes Time Ghosts disappear
 
 ***
 
@@ -83,7 +78,7 @@ The player can use this skill to create an area that slows every enemy or enemy 
 * Create a circle area from the player
 * This area grows from 0 to X radius in 0,4 sec
 * Once reached the max radius lasts 1 sec
-* Enemies or bullets hit by Time Bomb slow down to x0,2 (To check if affected by GTL) 
+* Enemies or bullets hit by Time Bomb slow down to x0,2 (To check if affected by GTL) over 0,5 sec 
 * When Time Bomb ends, everything affected returns to current GTL speed over 1 sec
 * Has 3 charges
 * Recovers 1 charge each 10 sec (provisional)
