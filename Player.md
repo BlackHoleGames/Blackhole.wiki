@@ -14,8 +14,8 @@
 
 In-Game
 * **Left Analog:** Free direction movement
-* **A:** Main Weapon
-* **B:** Time Bomb
+* **R:** Main Weapon
+* **A:** Time Bomb
 * **Start:** Pause Menu
 
 In-Menu
@@ -32,7 +32,6 @@ In-Menu
 
 * The player can move in any direction over the Y-axis and X-Axis
 * The player speed is slightly affected by GTL (provisional, after build)
-* The player speed if affected by Time Dash
 
 ***
 
