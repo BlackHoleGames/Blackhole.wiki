@@ -10,7 +10,7 @@
 
 ### Inputs
 
-![](https://image.ibb.co/iNDSzo/Inputs2.jpg)
+![](https://image.ibb.co/bAk2zy/Inputs3.jpg)
 
 In-Game
 * **Left Analog:** Free direction movement
