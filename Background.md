@@ -14,8 +14,7 @@ The game sets the player inside a black hole fighting waves of alien ships. The 
 ![art from https://www.wallpaperup.com/member/profile/1115](https://image.ibb.co/fM2qUo/e4928ca40e1703ad00c50a752517b4e9.jpg)
 
 
-***
 
 
-![](https://image.ibb.co/kPm0Uo/black_hole_jpgfdb3eefb_53bb_46d2_8896_b0c73f0e9010_Larger.jpg)
+
 
