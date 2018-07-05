@@ -2,6 +2,8 @@
 * Las balas q hacen target al player desaparecen antes q las otras o incluso me ha parecido q chocan entre ellas 
 * Las cosas q ralentiza la TimeBomb se quedan ralentizadas  para siempre. Las balas (y los enemigos) tienen q volver a su velocidad normal cuando se termina la Timebomb, no por duracion
 * Parece q tiene algo de aceleracion el player, y deberia ser velocidad constante , q para esquivar en estos juegos se necesita input input instant
+* Si estabas manteniendo el disparo al spawnear un ghost , este no dispara hasta q lo sueltas y le vuelves a dar
+
 
 ### Various Links:
 
