@@ -10,6 +10,10 @@
 ***
 
 ### Camera
+3 States: Normal (x1), Fast (x1.5) and Faster (x2)
+
+
+**Normal**
 * Top view with perspective
 * Slowly follows the player in X-axis
 * The player cannot overlap the Hud elements
