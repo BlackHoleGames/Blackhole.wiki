@@ -11,7 +11,7 @@
 
 ### Camera
 3 States: Normal (x1), Fast (x1.5) and Faster (x2)
-* * There is a Camera Shake when player is hit
+* There is a Camera Shake when player is hit
 
 **Normal (x1)**
 * Top view with perspective
