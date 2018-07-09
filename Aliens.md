@@ -12,8 +12,8 @@
     * 1-hit life
   
 * **Heavy** 
-    * Hard to kill 
-    * Has a weak point (eye)
+    * Hard to kill (30HP)
+    * Has a weak point (x3 damage)(eye)
 
 ***
 
