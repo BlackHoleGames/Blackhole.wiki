@@ -19,10 +19,7 @@ This is the game speed affecting **Camera**, Waves, Enemies, Enemy Bullets, (Ast
 ### Player Timeline
 
 This is the player speed affecting player's ship movement speed and player's weapon speed
-* Player can boost himself using Time Dash button multiplying his action speed by x2 during 1 sec and falls to x1 in 1 seconds
-* During the x2 second can be used again, giving the player the player x3 during 1 sec (resets the 1 second duration) and falls to x1 in 2 seconds
-_(Example: The player uses Time Dash, after 0,6 seconds uses it again, Total = 0,6 sec x2, 1 sec x3 and 2 sec of falling speed from x3 to x1)_
-* Consume Energy. **Explained Energy Bar section**
+* Always runs x1
 * The Player Speed can be slowed by some enemy weapons (provisional, after build, maybe boss)
 
 
