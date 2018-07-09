@@ -12,9 +12,7 @@
 ### Camera
 3 States: Normal (x1), Fast (x1.5) and Faster (x2)
 * There is a Camera Shake when player is hit
-* When changing from Fast(x1.5) to Faster(x2) or around, the player must be set to the same YZ_axis coords 
-
-(to avoid camera-changing bugs because player can not move on the Y_axis when is in faster(x2) or in the Z_axis when is in Fast(x1.5))
+* When changing from Fast(x1.5) to Faster(x2) or around, the player must be set to the same YZ_axis coords (to avoid camera-changing bugs because player can not move on the Y_axis when is in faster(x2) or in the Z_axis when is in Fast(x1.5))
 
 **Normal (x1)**
 * Top view with perspective
