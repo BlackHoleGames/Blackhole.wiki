@@ -35,6 +35,7 @@ The enemies spawn from void portals all around
 ![](https://image.ibb.co/dmRX98/Alien_Light_Flyers.jpg)
 
 * **Inmortals:** 4 Lights,invulnerable, fire randomly / 1 Heavy (Once destroyed Lights loses invulnerable)
+![](https://ibb.co/b9wX98)
 
 * **Rolling Balls:** Heavy, continuously roll and fire, weak point: eye (Timing Time Bomb)
 ![](https://image.ibb.co/fOrFU8/Alien_Heavy_Rolling.jpg)
