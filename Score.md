@@ -4,12 +4,8 @@ Each Squadron or Single follows the next formula:
 (TYPE + SKILL) * TGLmultiplier = Total Score 
 
 
-* if Light type:
-   * killing the first: 100 points
-   * killing the second: 200 points
-   * killing the third: 300 points
-   * killing the fourth: 400 points
-   * killing the fifth: 1000 points
+* if Light type: 100 points
+   * Killing full group +500 points
 
 * if Heavy type: 1500 points 
 
