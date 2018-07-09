@@ -25,12 +25,12 @@
 * Slowly follows the player in X-axis
 * The player cannot overlap the Hud elements
 
-![](https://image.ibb.co/iOCZC8/Camera.jpg)
+![](https://image.ibb.co/hpjkU8/Camera2.jpg)
 
 **Faster (x2)**
 * Third person view from back with perspective
 * Slowly follows the player in X and Y-axis
 * The player **can** overlap the Hud elements
 
-![](https://image.ibb.co/iOCZC8/Camera.jpg)
+![](https://image.ibb.co/dWeVwo/Camera3.jpg)
 
