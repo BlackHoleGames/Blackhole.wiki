@@ -88,10 +88,11 @@ The player can use this skill to create an area that slows every enemy or enemy 
 
 ![](https://image.ibb.co/ecSRaT/Time_Bomb.jpg)
 
-* Create a circle area from the player
-* This area grows from 0 to X radius in 0,4 sec
-* Once reached the max radius lasts 1 sec
-* Enemies or bullets hit by Time Bomb slow down to x0,2 (To check if affected by GTL) over 0,5 sec 
+* Create a sphere from the player
+* In Normal(x1) and Fast(x1.5) the sphere grows from 0 to X radius in 0,4 sec 
+* In Faster(x2) the sphere grows from 0 to 3X radius in 0,4 sec 
+* Once reached the max radius lasts 1.5 sec
+* Enemies or bullets hit by Time Bomb slow down to x0,2 over 0,5 sec 
 * When Time Bomb ends, everything affected returns to current GTL speed over 1 sec
 * Has 3 charges
 * Recovers 1 charge each 8 sec (provisional)
