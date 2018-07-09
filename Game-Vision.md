@@ -6,7 +6,7 @@
   
 ### Game Concept
 
-**Vertical scroll Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies
+**Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies from Vertical scroll to third person camera
 
 **Main Influences:**
 * 1942 [wiki](https://en.wikipedia.org/wiki/1942_(video_game))
@@ -30,7 +30,7 @@
 
 
 ### Game Pillars
-* Classic Arcade Game Style
+* Gameplay variations in-game
 * Time manipulation
 * Frenetic Game Speed
 
