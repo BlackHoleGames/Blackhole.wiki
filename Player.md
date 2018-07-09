@@ -16,6 +16,7 @@ In-Game
 * **Left Analog:** Free direction movement
 * **R:** Main Weapon
 * **A:** Time Bomb
+* **B:** Time Warp
 * **Start:** Pause Menu
 
 In-Menu
@@ -43,6 +44,13 @@ This weapon works as a machine gun
 * Fires 5 proyectiles per second
 * Proyectiles travels at xx speed
 * Each proyectil does 1 damage
+
+***
+
+### Time Warp
+After a charge time the player can press "B" to enter the Faster mode (GTL x3 Third Person Cam from back)
+* Charge time is 20s
+* Lasts for 10s
 
 ***
 
