@@ -11,12 +11,26 @@
 
 ### Camera
 3 States: Normal (x1), Fast (x1.5) and Faster (x2)
+* * There is a Camera Shake when player is hit
 
-
-**Normal**
+**Normal (x1)**
 * Top view with perspective
 * Slowly follows the player in X-axis
 * The player cannot overlap the Hud elements
-* There is a Camera Shake when player is hit
 
 ![](https://image.ibb.co/iOCZC8/Camera.jpg)
+
+**Fast (x1.5)**
+* Iclined view with perspective
+* Slowly follows the player in X-axis
+* The player cannot overlap the Hud elements
+
+![](https://image.ibb.co/iOCZC8/Camera.jpg)
+
+**Faster (x2)**
+* Third person view from back with perspective
+* Slowly follows the player in X and Y-axis
+* The player **can** overlap the Hud elements
+
+![](https://image.ibb.co/iOCZC8/Camera.jpg)
+
