@@ -6,19 +6,11 @@
 
 ### Game Timeline (GTL)
 
-This is the game speed affecting Waves, Enemies, Enemy Bullets, (Asteroids) 
-* **4 levels:** Normal (x1), Fast (x1.5), Faster (x2) and Light Speed (x4)
-* Killing a full squadron of [light](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#skills) enemies or a big [light](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#skills) enemy, gives the player 1 Speed Point
-   * 2 Speed Points needed to rise from Normal to Fast
-   * 3 Speed Points needed to rise from Fast to Faster
-   * 4 Speed Points needed to rise from Faster to Speed Light
-* Light Speed lasts 15 seconds
-* During Light Speed the Enemy Bullets can't hit the players (passes through), but can collision with enemies (or asteroids)
-* Scoring 4 Speed Points during Light Speed resets its duration
-* The main weapon is affected by GTL levels (explained in Main Weapon section)
-* Being hit slows the game to x0,2 instantly for 1 sec and returns to Normal (x1) in 2 seconds (Speed Points resets to 0). 
-
-Ref: [Guitar Hero (Scoring Multiplier system)](https://www.youtube.com/watch?v=A6iPN5YbYtg)
+This is the game speed affecting **Camera**, Waves, Enemies, Enemy Bullets, (Asteroids) 
+**3 levels:** 
+* Normal (x1)
+* Fast (x1.5)
+* Faster (x2)
 
 ![](https://camo.githubusercontent.com/c92cf626aa0f19acb9f8016fc37b086c4eee3ba8/68747470733a2f2f696d6167652e6962622e636f2f64444c55304a2f78317832783378342e6a7067)
 
