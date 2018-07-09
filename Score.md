@@ -11,8 +11,8 @@ Each Squadron or Single follows the next formula:
 
 * **GTL MULTIPLIER:** 
    * Normal = x1
-   * Fast = x1,5
-   * Faster = x2
+   * Fast = x1
+   * Faster = x3
 
 ***
 
