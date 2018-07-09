@@ -31,7 +31,13 @@ In-Menu
 
 ![](https://image.ibb.co/hbp0kT/8_Directions.jpg)
 
+
+**GTL(x1) and GTL(x1.5)**
 * The player can move in any direction over the Y-axis and X-Axis
+* The player speed is slightly affected by GTL (provisional, after build)
+
+**GTL(x2)**
+* The player can move in any direction over the Z-axis and X-Axis
 * The player speed is slightly affected by GTL (provisional, after build)
 
 ***
