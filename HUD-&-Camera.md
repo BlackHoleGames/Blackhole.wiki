@@ -14,7 +14,7 @@
 * There is a Camera Shake when player is hit
 * When changing from Fast(x1.5) to Faster(x2) or around, the player must be set to the same Y_axis coords 
 
-(to avoid camera-changing problems because the player can not move on the Y_axis when is in faster ( x2))
+(to avoid camera-changing bugs because the player can not move on the Y_axis when is in faster ( x2))
 
 **Normal (x1)**
 * Top view with perspective
