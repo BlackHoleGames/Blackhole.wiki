@@ -108,10 +108,11 @@ _**(Option: Maybe the Time Bomb could be a Time Ghost Sacrifice)**_
 ### Shield Bar
 
 * Once hit, the player enters an alarm state
-* Being hit slows the game to x0,2 instantly for 1 sec and returns to [GTL](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl) Normal (x1) in 2 seconds (Speed Points resets to 0).
+* Being hit slows the game to x0,2 instantly for 2 sec
 * The player becomes inmune the first sec
-* If the player is hit during the next 2 seconds he dies
-* Otherwise, he recovers from alarm state and lose 1/2 of his Shield Bar
+* If the player is hit during the next 2 seconds slows the game to x0,2 instantly for 2 sec, then the game returns to [GTL](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines#game-timeline-gtl) Normal (x1) in 2 seconds 
+* Loses 1/2 of his Shield Bar
 * Shield bar recovers slowly in time
+* If the player shield bar is under 0 at any time he dies
 
 Ref: [U.N. Squadron - SNES Gameplay (1:50)](https://www.youtube.com/watch?v=yHZm4YD-xzA&t=112s)
