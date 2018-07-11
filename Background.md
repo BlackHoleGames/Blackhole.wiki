@@ -1,3 +1,4 @@
+![](https://image.ibb.co/byi6ro/maxresdefault_1.jpg)
 ![](https://image.ibb.co/ci2Vj8/18789_destroyed_planet_1920x1200_fantasy_wallpaper.jpg)
 
 _Humanity is almost extinct, the craving for knowledge opened a black hole from which emerged an alien race that has destroyed the earth. 
