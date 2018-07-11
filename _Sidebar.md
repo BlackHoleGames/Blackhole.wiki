@@ -14,6 +14,7 @@
    * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
    * [Aliens](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens)
    * [Boss](https://github.com/BlackHoleGames/Blackhole/wiki/Boss)
+   * [Map](https://github.com/BlackHoleGames/Blackhole/wiki/Map)
    * [Score](https://github.com/BlackHoleGames/Blackhole/wiki/Score)
 * [Mood board](https://github.com/BlackHoleGames/Blackhole/wiki/Moodboard)
 * [Background](https://github.com/BlackHoleGames/Blackhole/wiki/Background)
