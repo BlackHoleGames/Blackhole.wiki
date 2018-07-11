@@ -49,7 +49,6 @@ The enemies spawn from void portals all around
 
 ### Firing Types
 
-* **Straight burst:** Fires 5 bullets in a straight line
 * **Aimed shot:** Fires 1 bullet to the player's position
 * **Aimed burst:** Fires 3 bullets to the player's position (each bullet has his own aiming)
 * **Aimed charge:** After a charge (visual feedback) fires a fast bullet to the player's position
