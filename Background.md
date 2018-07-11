@@ -1,5 +1,4 @@
 ![](https://image.ibb.co/byi6ro/maxresdefault_1.jpg)
-![](https://image.ibb.co/ci2Vj8/18789_destroyed_planet_1920x1200_fantasy_wallpaper.jpg)
 
 _Humanity is almost extinct, the craving for knowledge opened a black hole from which emerged an alien race that has destroyed the earth. 
 Scarlett, you are the last hope of the human race. Cross the enemy line, enter the hole and go back in time to warn humanity. Carefull, the Time could be a double-edged sword. We're counting on you!!_
