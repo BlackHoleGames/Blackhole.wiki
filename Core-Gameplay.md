@@ -26,7 +26,7 @@
    * Phases
    * Skills
 
-* Map
+* [Map](https://github.com/BlackHoleGames/Blackhole/wiki/Map)
 
 * [Score](https://github.com/BlackHoleGames/Blackhole/wiki/Score)
 
