@@ -2,6 +2,7 @@
 * Types
 * Spawn method
 * Aliens
+* Firing Types
 
 ***
 
@@ -44,6 +45,16 @@ The enemies spawn from void portals all around
 ![](https://image.ibb.co/czXB2T/Alien_Heavy_Tower.jpg)
  
 
+***
+
+### Firing Types
+
+* **Straight burst:** Fires 5 bullets in a straight line
+* **Straight aimed:** Fires 3 bullets directly to the player (each bullet has his own aiming)
+* **Aimed shot:** 
+* **Aimed burst:**
+* **Aimed charge:**
+* **Random burst:**
 
 
 
