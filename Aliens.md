@@ -54,7 +54,7 @@ The enemies spawn from void portals all around
 * **Aimed burst:** Fires 3 bullets to the player's position (each bullet has his own aiming)
 * **Aimed charge:** After a charge (visual feedback) fires a fast bullet to the player's position
 * **Random burst:** Fires 3 bullets around the player's position
-* **Spiral Burst:** Fires 13 bullets in spiral (1 each 20 degrees)
+* **Spiral Burst:** Fires 12 bullets in spiral (1 each 30 degrees)
 
 
 
