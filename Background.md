@@ -1,9 +1,7 @@
 ![](https://image.ibb.co/fKWOh8/Blackholeone_jpgb349bf09_cc1b_4d02_990e_edb6a1e5d035_Original.jpg)
 
-_Humanity is on the verge of extinction. An alien fleet is about to destroy the earth's defenses. The last hope is to enter Sagittarius A-star, the closest black hole...
-Scarlett, the Time could be a double-edged sword. 
-You've been chosen for this mission. Enter the darkest, locate the alien source and destroy it.
-We're counting on you!!_
+_Humanity is almost extinct, the craving for knowledge opened a black hole from which emerged an alien race that has destroyed the earth. 
+Scarlett, you are the last hope of the human race. Cross the enemy line, enter the hole and go back in time to warn humanity. Carefull, the Time could be a double-edged sword. We're counting on you!!_
 
 *** 
 
