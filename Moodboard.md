@@ -1,4 +1,4 @@
-### Spaceship
+### Spacecraft
 
 ![](https://image.ibb.co/mgad6o/0_Moodboard_Player.jpg)
 
