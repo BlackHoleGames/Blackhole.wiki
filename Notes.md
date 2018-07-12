@@ -4,7 +4,7 @@
 * Si estabas manteniendo el disparo al spawnear un ghost , este no dispara hasta q lo sueltas y le vuelves a dar (arreglado)
 * si solo haces click en el disparo no dispara (arreglado)
 * de las naves invulnerables cuando las puedes matar la ultima no hace ruido de explosion (arreglado)
-* Las naves han de estar sincronizadas con el disparo del jugador.
+* Las naves han de estar sincronizadas con el disparo del jugador (arreglado)
 
 ### Various Links:
 
