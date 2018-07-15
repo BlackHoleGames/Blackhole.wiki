@@ -1,4 +1,6 @@
 ### Issues
+* Los escuadrones enemigos tienen que caber en pantalla en todas las camaras (alejar la 1 se es necesario)
+
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables?)
 
 * Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales
