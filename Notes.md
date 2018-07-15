@@ -1,10 +1,31 @@
+### Issues
+* El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables?)
 
+* Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales
+
+* Las balas alienigenas mas grandes (alrededor de un 50-75% más)
+
+* 
+
+
+
+
+***
+
+### Arreglado (Grande Max)
 * Las balas que han sido ralentizadas por la timebomb ya no pueden volver a serlo (y deberian) (arreglado)
-* Parece q tiene algo de aceleracion el player, y deberia ser velocidad constante , q para esquivar en estos juegos se necesita input input instant
 * Si estabas manteniendo el disparo al spawnear un ghost , este no dispara hasta q lo sueltas y le vuelves a dar (arreglado)
 * si solo haces click en el disparo no dispara (arreglado)
 * de las naves invulnerables cuando las puedes matar la ultima no hace ruido de explosion (arreglado)
 * Las naves han de estar sincronizadas con el disparo del jugador (arreglado)
+
+***
+
+### Por concretar
+* Parece q tiene algo de aceleracion el player, y deberia ser velocidad constante , q para esquivar en estos juegos se necesita input input instant
+
+
+***
 
 ### Various Links:
 
