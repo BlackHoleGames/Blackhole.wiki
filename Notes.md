@@ -5,7 +5,7 @@
 
 * Las balas alienigenas mas grandes (alrededor de un 50-75% más)
 
-* 
+* Las burst de balas (las primeras q son 5 en linea recta) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado si son 5 y cierran demasiados espacios
 
 
 
