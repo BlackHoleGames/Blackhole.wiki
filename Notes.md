@@ -10,7 +10,7 @@
 
 * Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales (Arreglado)
 
-* Las balas alienigenas mas grandes (alrededor de un 50-75% más)
+* Las balas alienigenas mas grandes (alrededor de un 50-75% más) (Arreglado)
 
 * Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen, pos si quereis hacer pruebas y balancing)
 
