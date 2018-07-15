@@ -1,4 +1,7 @@
 ### Issues
+
+* Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2
+
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables?)
