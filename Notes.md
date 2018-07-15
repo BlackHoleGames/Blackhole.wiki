@@ -1,5 +1,7 @@
 ### Issues
 
+* Los aliens que vuelan dando vueltas que vuelen mucho mas lentos (entre el 40-50% de lo q van ahora)
+
 * Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2
 
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
