@@ -2,7 +2,7 @@
 
 * Los aliens que vuelan dando vueltas que vuelen mucho mas lentos (entre el 40-50% de lo q van ahora)
 
-* Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2
+* Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2 (arreglado)
 
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
@@ -12,7 +12,7 @@
 
 * Las balas alienigenas mas grandes (alrededor de un 50-75% más) (Arreglado)
 
-* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen, pos si quereis hacer pruebas y balancing)
+* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen y la frecuencia, pos si quereis hacer pruebas y balancing)
 
 
 
