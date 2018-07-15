@@ -8,7 +8,7 @@
 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables?)
 
-* Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales
+* Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales (Arreglado)
 
 * Las balas alienigenas mas grandes (alrededor de un 50-75% más)
 
