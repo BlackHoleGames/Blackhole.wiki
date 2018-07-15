@@ -6,13 +6,13 @@
 
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
-* El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables?)
+* El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
 
 * Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales (Arreglado)
 
 * Las balas alienigenas mas grandes (alrededor de un 50-75% más)
 
-* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo)
+* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen, pos si quereis hacer pruebas y balancing)
 
 
 
