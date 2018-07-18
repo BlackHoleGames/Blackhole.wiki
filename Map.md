@@ -7,10 +7,11 @@
 Sometimes in the game the player will enter in a section of the map within somekind of structure, dodging walls and more
 
 **How it works:**
+* The first section spawns in 0,400,0
 * The sections come faster to the player over the Y-axis 
 * There will be always 4 or more sections in front of the player
-* when a section reaches the 0,-100,0, spawns a new section in 0,400,0 
-* the passed section will be deleted in 0,-200,0
+* When a section reaches the 0,-100,0, spawns a new section in 0,400,0 
+* The sections will be deleted in 0,-200,0
 
 
 The tube map is composed by 4 types of sections:
