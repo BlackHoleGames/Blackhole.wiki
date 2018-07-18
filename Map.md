@@ -12,7 +12,7 @@ The tube map is composed by 4 types of sections:
 
 _Can be found in Assets/Map_
 
-Properties (Unity u):
+**Properties (Unity u):**
 * 100 units long in Y-axis
 * Can rotate each 45 degrees in Z-axis
 
