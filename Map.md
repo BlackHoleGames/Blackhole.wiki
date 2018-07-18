@@ -6,6 +6,8 @@
 
 Sometimes in the game the player will enter in a section of the map within somekind of structure, dodging walls and more
 
+![](https://image.ibb.co/ecjSTd/TubeMap.jpg)
+
 **How it works:**
 * The first section spawns in 0,400,0
 * The sections come faster to the player over the Y-axis 
@@ -13,8 +15,7 @@ Sometimes in the game the player will enter in a section of the map within somek
 * When a section reaches the 0,-100,0, spawns a new section in 0,400,0 
 * The sections will be deleted in 0,-200,0
 
-![](https://image.ibb.co/ecjSTd/TubeMap.jpg)
-
+![](https://image.ibb.co/dQqgMy/TubeMap2.jpg)
 
 The tube map is composed by 4 types of sections:
 * **Clean:** Just the structure
