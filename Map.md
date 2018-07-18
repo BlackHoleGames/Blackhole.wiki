@@ -10,7 +10,7 @@ Sometimes in the game the player will enter in a section of the map within somek
 
 **How it works:**
 * The first section spawns in 0,400,0
-* The sections come faster to the player over the Y-axis 
+* The sections come faster to the player over the Z-axis 
 * There will be always 4 or more sections in front of the player
 * When a section reaches the 0,-100,0, spawns a new section in 0,400,0 
 * The sections will be deleted in 0,-200,0
@@ -26,7 +26,7 @@ The tube map is composed by 4 types of sections:
 _Can be found in Assets/Map_
 
 ### Properties (Unity u):
-* 100 units long in Y-axis
+* 100 units long in Z-axis
 * Can rotate each 45 degrees in Z-axis
 
 ![](https://image.ibb.co/cpf3ZJ/TubeMapY.jpg)
