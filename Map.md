@@ -20,4 +20,4 @@ _Can be found in Assets/Map_
 
 
 
-**Note:** There will be more Clean section (variety)
+**Note:** There will be more Clean sections (variety)
