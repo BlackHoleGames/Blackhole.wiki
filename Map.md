@@ -5,10 +5,10 @@
 ### Inner: Tube Sections
 
 The tube map is composed by 4 types of sections:
-* Clean: Just the structure
-* Wall: Half way blocked by a wall
-* Bridge: Small structure crosses through the middle
-* Hole: All the section closes to a small hole
+* **Clean:** Just the structure
+* **Wall:** Half way blocked by a wall
+* **Bridge:** Small structure crosses through the middle
+* **Hole:** All the section closes to a small hole
 
 _Can be found in Assets/Map_
 
