@@ -13,6 +13,8 @@ Sometimes in the game the player will enter in a section of the map within somek
 * When a section reaches the 0,-100,0, spawns a new section in 0,400,0 
 * The sections will be deleted in 0,-200,0
 
+![](https://image.ibb.co/ecjSTd/TubeMap.jpg)
+
 
 The tube map is composed by 4 types of sections:
 * **Clean:** Just the structure
