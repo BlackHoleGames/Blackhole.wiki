@@ -4,6 +4,15 @@
 
 ### Inner: Tube Sections
 
+Sometimes in the game the player will enter in a section of the map within somekind of structure, dodging walls and more
+
+**How it works:**
+* The sections come faster to the player over the Y-axis 
+* There will be always 4 or more sections in front of the player
+* when a section passes completely the 0,0,0, spawns a new section in 0,400,0
+* the passed section will be deleted in 0,-100,0
+
+
 The tube map is composed by 4 types of sections:
 * **Clean:** Just the structure
 * **Wall:** Half way blocked by a wall
