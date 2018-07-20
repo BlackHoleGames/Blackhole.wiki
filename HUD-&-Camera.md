@@ -1,4 +1,5 @@
-Download font: [PROMETHEUS font — Created in 2011 by SpideRaYsfoNtS](http://www.fontspace.com/spideraysfonts/prometheus)
+Fonts: 
+* Main title: [PROMETHEUS font — Created in 2011 by SpideRaYsfoNtS](http://www.fontspace.com/spideraysfonts/prometheus)
 
 ### HUD Elements:
 * Score Points
