@@ -1,3 +1,5 @@
+Inside the black hole there is a giant armored spaceship that we call "Boss". The Boss has 5 phases. It appears from the bottom of the screen rising until the player can see its reactors in the upper screen. Then the phase 1 begins 
+
 ### Phases:
 1. [Reactors](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#1---reactors) (TimeWarp Locked)
 1. [Nest of eggs](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#2---nest-of-eggs)
