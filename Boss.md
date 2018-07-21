@@ -24,6 +24,7 @@ A nest of eggs are revealed:
 Each broken egg:
 * Spawns one light enemy that flyes towards the player 
 * Leaves acid clouds dangerous to the player (flies over the Z-axis)
+* Acid clouds cannot be hit
 
 _Once all eggs are destroyed the boss enters in phase 3_
 
