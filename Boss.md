@@ -1,3 +1,5 @@
+Nave gigante
+
 * 4 cañones. Cada cañón dispara o cambia a laser vertical (max 2 a la vez) que accorralan al jugador. El boss se mueve continuamente de lado a lado
 * spawnea enemigos
 * Está muerto pero no
