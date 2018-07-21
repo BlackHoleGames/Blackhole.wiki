@@ -1,6 +1,6 @@
 ### Phases:
 1. Reactors (TimeWarp Locked)
-1. Break the eggs
+1. Nest of eggs
 1. Breach defenses
 1. The four eyes (TimeWarp Locked)
 1. Escape the black hole (PermaTimeWarp)
@@ -17,7 +17,7 @@ _Once all reactors are destroyed the boss enters in phase 2_
 
 ***
 
-### 2 - Break the eggs
+### 2 - Nest of eggs
 A nest of eggs are revealed:
 * Each destroyed egg respaws over 3 seconds 10 times
 
