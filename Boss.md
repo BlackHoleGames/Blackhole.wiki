@@ -2,7 +2,7 @@
 1. [Reactors](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#1---reactors) (TimeWarp Locked)
 1. [Nest of eggs](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#2---nest-of-eggs)
 1. [Breach defenses](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#3---breach-defenses)
-1. The four eyes (TimeWarp Locked)
+1. [The four eyes](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#4---the-four-eyes) (TimeWarp Locked)
 1. Escape the black hole (PermaTimeWarp)
 
 ***
