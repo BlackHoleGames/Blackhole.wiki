@@ -43,6 +43,8 @@ The enemies spawn from void portals all around
 
 * **Tower:** Heavy, continuously fire, weak point: eye (can only be hit during Faster(x2))
 ![](https://image.ibb.co/czXB2T/Alien_Heavy_Tower.jpg)
+
+* **Kamikazes:** Heavy, comes from left or right slowly. If reaches the player's vertical comes down very quickly to the player. Has to be killed with the ghosts before  
  
 
 ***
