@@ -2,7 +2,8 @@
 1. Reactors (TimeWarp Locked)
 1. Break the eggs
 1. Breach defenses
-1. The four eyes
+1. The four eyes (TimeWarp Locked)
+1. Escape the black hole (PermaTimeWarp)
 
 ***
 
@@ -26,6 +27,10 @@
 
 ***
 
+### 5 - Escape the black hole
+
+
+***
  
 * 4 cañones. Cada cañón dispara o cambia a laser vertical (max 2 a la vez) que accorralan al jugador. El boss se mueve continuamente de lado a lado
 * spawnea enemigos
