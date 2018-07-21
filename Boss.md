@@ -1,10 +1,32 @@
 ### Phases:
 1. Reactors (TimeWarp Locked)
-1. Breaking eggs
+1. Break the eggs
 1. Breach defenses
 1. The four eyes
 
+***
 
+### 1 - Reactors
+
+
+***
+
+### 2 - Break the eggs
+
+
+***
+
+### 3 - Breach Defenses
+
+
+***
+
+### 4 - The four eyes
+
+
+***
+
+ 
 * 4 cañones. Cada cañón dispara o cambia a laser vertical (max 2 a la vez) que accorralan al jugador. El boss se mueve continuamente de lado a lado
 * spawnea enemigos
 * Está muerto pero no
