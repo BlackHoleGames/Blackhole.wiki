@@ -1,4 +1,9 @@
-Nave gigante
+### Phases:
+1 Reactors (TimeWarp Locked)
+1 Breaking eggs
+1 Breach defenses
+1 The four eyes
+
 
 * 4 cañones. Cada cañón dispara o cambia a laser vertical (max 2 a la vez) que accorralan al jugador. El boss se mueve continuamente de lado a lado
 * spawnea enemigos
@@ -6,3 +11,13 @@ Nave gigante
 * balas de fragmentacion
 * Gelatina protectora que se regenera (hya q dispararle con los ghost unidos)
 * En la ultima fase esta distorsionado y es invulnerable. Necesitas tirar un Time Bomb para poder darle
+* 4 ojos dan vueltas al player tirando balas, cuantos mas rojos hay mas rapido van y mas rapido disparan
+     * 4 ojos = 4 disparos
+     * 3 ojos = 6 disparos
+     * 2 ojos = 8 disparos
+     * 1 ojo  = 10 disparos
+* Al ponerlos todos rojos , se tiran uno a uno contra la posicion del jugador
+* Reaparecen dando vueltas
+* Ultima fase: Si el ojo que viene despues del ojo q ha muerto da 1 vuelta completa (volviendo a llegar a las 11) se regenera el ojo muerto
+
+* Despues de matar al boss epica salida del agujero negro a toda hostia en TimeWarp
