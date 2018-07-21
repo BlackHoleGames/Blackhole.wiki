@@ -8,12 +8,20 @@
 ***
 
 ### 1 - Reactors
-ref: [Axelay (4:20)](https://www.youtube.com/watch?v=aJL9nQmAMB4) 
+The player faces the back of the boss: 
+* Four reactors spit fire in pairs, ref: [Axelay (4:20)](https://www.youtube.com/watch?v=aJL9nQmAMB4) 
+* The closed reactors cannot be hit. (The player has to fire wisely with his Time Ghosts)
+* There is a window oportunity of 1 sec between an opened reactor and a closed one (Can be Time Bombed) 
+
+_Once all reactors are destroyed the boss enters in phase 2_
 
 ***
 
 ### 2 - Break the eggs
-
+A pile of eggs are revealed. Each egg respaws over 3 seconds 10 times
+Each broken egg:
+* Spawns one light enemy that flyes towards the player 
+* Leaves acid clouds dangerous to the player
 
 ***
 
