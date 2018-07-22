@@ -2,6 +2,8 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 
 ![](https://image.ibb.co/mMhmUJ/Boss.jpg)
 
+***
+
 ### Phases:
 1. [Reactors](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#1---reactors) (TimeWarp Locked)
 1. [Nest of eggs](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#2---nest-of-eggs)
