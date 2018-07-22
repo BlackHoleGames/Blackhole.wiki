@@ -37,7 +37,7 @@ A nest of eggs are revealed:
 * Each destroyed egg respaws over 3 seconds 10 times
 
 Each broken egg:
-* Spawns one [light alien](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#types) that flyes towards the player 
+* Spawns one alien(5 HP) that flyes towards the player 
 * Leaves acid clouds dangerous to the player (flies over the Z-axis)
 * Acid clouds cannot be hit
 
