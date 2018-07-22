@@ -1,3 +1,5 @@
+![](https://image.ibb.co/mMhmUJ/Boss.jpg)
+
 Inside the black hole there is a giant armored spacecraft that we will call "Boss". The Boss has 5 phases. It appears from the bottom of the screen going up until the player can see their reactors on the top screen. Then phase 1 begins
 
 ### Phases:
@@ -6,6 +8,8 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 1. [Breach defenses](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#3---breach-defenses)
 1. [The four eyes](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#4---the-four-eyes) (TimeWarp Locked)
 1. [Escape the black hole](https://github.com/BlackHoleGames/Blackhole/wiki/Boss#5---escape-the-black-hole) (PermaTimeWarp)
+
+![](https://image.ibb.co/gogkOd/Boss_PHASES.jpg)
 
 ***
 
