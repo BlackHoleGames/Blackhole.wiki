@@ -53,6 +53,7 @@ During the phase 3 the player fights the head. There are 6 cannons, 2 weak point
 
 ![](https://image.ibb.co/jkMBeJ/Boss_Phase3.jpg)
 
+How it works:
 * 6 invulnerable cannons fire constantly to the player during the whole phase 3
 * The weak 2 points regenerates very quick
 * The player has to group his ghosts and himself in a line to damage enough a weak point
