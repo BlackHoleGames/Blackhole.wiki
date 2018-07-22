@@ -49,6 +49,10 @@ _Once all eggs are destroyed the boss enters in phase 3_
 
 ### 3 - Breach Defenses
 
+![](https://image.ibb.co/jkMBeJ/Boss_Phase3.jpg)
+
+
+![](https://image.ibb.co/naZ8Ry/Boss_Phase3info.jpg)
 
 ***
 
