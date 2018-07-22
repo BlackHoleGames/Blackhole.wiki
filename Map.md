@@ -1,8 +1,15 @@
+### Global structure
+The player will face different parts in the game
+1. Outer Space
+2. Inner Struct
+3. Inside the Black Hole
+
+
 ### Outer space: Floating prefabs
 
 ***
 
-### Inner: Tube Sections
+### Inner Struct: Tube Sections
 
 Sometimes in the game the player will enter in a section of the map within somekind of structure, dodging walls and more
 
@@ -41,3 +48,7 @@ _Can be found in Assets/Map_
 
 
 **Note:** There will be more Clean sections (variety)
+
+***
+
+### Inside the Black Hole: Multiple visual effects
