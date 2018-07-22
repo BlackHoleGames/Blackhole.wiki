@@ -21,6 +21,8 @@ The player faces the back of the boss:
 * The closed reactors cannot be hit. (The player has to fire wisely with his [Time Ghosts](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-ghosts))
 * There is a window oportunity of 1 sec between an opened reactor and a closed one (Can be [Time Bombed](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)) 
 
+![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
+
 _Once all reactors are destroyed the boss enters in phase 2_
 
 ***
