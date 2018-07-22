@@ -20,7 +20,7 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 ![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
 
 The player faces the back of the boss: 
-* The boss moves side to side rounding up the player
+* The Boss moves side to side rounding up the player
 * The closed reactors cannot be hit. (The player has to fire wisely with his [Time Ghosts](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-ghosts))
 * There is a window oportunity of 1 sec between sequence changes (Can be [Time Bombed](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)) 
 * Reactors spit fire in pairs each 5 sec, ref: [Axelay (4:20)](https://www.youtube.com/watch?v=aJL9nQmAMB4) 
