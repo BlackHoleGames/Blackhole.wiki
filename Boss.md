@@ -23,7 +23,7 @@ The player faces the back of the boss:
 * The Boss moves side to side rounding up the player, ref: [Axelay (4:20)](https://www.youtube.com/watch?v=aJL9nQmAMB4)
 * The closed reactors cannot be hit. (The player has to fire wisely with his [Time Ghosts](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-ghosts))
 * There is a window oportunity of 1 sec between sequence changes (Can be [Time Bombed](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)) 
-* Reactors spit fire in pairs each 5 sec 
+* Reactors spit fire in pairs during 5 sec (and 1 sec more closing/opening reactors)
 * Activation sequence (buckle):
 
 ![](https://image.ibb.co/hMxjid/Boss_Phase1_Sequence.jpg)
