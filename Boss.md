@@ -41,6 +41,8 @@ Each broken egg:
 * Leaves acid clouds dangerous to the player (flies over the Z-axis)
 * Acid clouds cannot be hit
 
+![](https://image.ibb.co/npW8by/Boss_Phase2.jpg)
+
 _Once all eggs are destroyed the boss enters in phase 3_
 
 ***
