@@ -49,7 +49,18 @@ _Once all eggs are destroyed the boss enters in phase 3_
 
 ### 3 - Breach Defenses
 
+During the phase 3 the player fights the head. There are 6 cannons, 2 weak points and 1 eye
+
 ![](https://image.ibb.co/jkMBeJ/Boss_Phase3.jpg)
+
+* 6 invulnerable cannons fire constantly to the player during the whole phase 3
+* The weak 2 points regenerates very quick
+* The player has to group his ghosts and himself in a line to damage enough a weak point
+* Time Bomb helps slowing down quick regeneration
+* Once destroyed a weak point, it doesn't regenerates until the eye is hit
+* Once both weak points are destroyed, the eye is revealed
+* The player **only can hit the eye using Time Warp**
+* After the eye is hit for X times, the closes and repeat all 2 times
 
 
 ![](https://image.ibb.co/naZ8Ry/Boss_Phase3info.jpg)
