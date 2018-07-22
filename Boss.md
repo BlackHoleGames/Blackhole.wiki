@@ -16,12 +16,15 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 ***
 
 ### 1 - Reactors
+
+![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
+
 The player faces the back of the boss: 
 * Four reactors spit fire in pairs each 5 sec, ref: [Axelay (4:20)](https://www.youtube.com/watch?v=aJL9nQmAMB4) 
 * The closed reactors cannot be hit. (The player has to fire wisely with his [Time Ghosts](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-ghosts))
 * There is a window oportunity of 1 sec between an opened reactor and a closed one (Can be [Time Bombed](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)) 
 
-![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
+![](https://image.ibb.co/hMxjid/Boss_Phase1_Sequence.jpg)
 
 _Once all reactors are destroyed the boss enters in phase 2_
 
