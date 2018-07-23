@@ -1,9 +1,9 @@
 ### Issues
 * **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d**
 * Los disparos cargados son demasiado rapidos y no parece afectarles la time bomb
-* Los ghosts no hacen sonido al disparar, si no es una locura
-* En principio no deberia ahcer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
-* Si mantienes el disparo cada X tiempo se oyen dos disparos super fuerte (vale, son las balas enemigas, quitar el sonido de las balas enemigas normales, solo tendrá sonido la charged)
+* Los ghosts q no hagan sonido al disparar, si no es una locura
+* En principio no deberia hacer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
+* Si mantienes el disparo cada X tiempo se oyen dos disparos super fuerte (vale, son las balas enemigas, bajar mucho el sonido de las balas enemigas normales, solo el charged se debe oir claramente) Hay q usar un sonido propio para los aliens. Y creo q se oye asi de fuerte porque se solapan dos a la vez
 * Entre transiciones del TimeWarp se jode la camara a veces
 * El pitch de la nave mas rapido (x2)
 
