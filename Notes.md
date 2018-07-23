@@ -1,18 +1,12 @@
 ### Issues
+* Los disparos cargados son demasiado rapidos y no parece afectarles la time bomb
+* Los ghosts no hacen sonido al disparar, si no es una locura
 
-* Los aliens que vuelan dando vueltas que vuelen mucho mas lentos (entre el 40-50% de lo q van ahora) (arreglado)
-
-* Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2 (arreglado)
 
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
 
-* Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales (Arreglado)
-
-* Las balas alienigenas mas grandes (alrededor de un 50-75% más) (Arreglado)
-
-* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen y la frecuencia, pos si quereis hacer pruebas y balancing)
 
 
 
@@ -25,6 +19,13 @@
 * si solo haces click en el disparo no dispara (arreglado)
 * de las naves invulnerables cuando las puedes matar la ultima no hace ruido de explosion (arreglado)
 * Las naves han de estar sincronizadas con el disparo del jugador (arreglado)
+* Los disparos apuntados de los dos grandotes a la misma velocidad que las balas normales (Arreglado)
+* Las balas alienigenas mas grandes (alrededor de un 50-75% más) (Arreglado)
+* Los aliens que vuelan dando vueltas que vuelen mucho mas lentos (entre el 40-50% de lo q van ahora) (arreglado)
+* Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2 (arreglado)
+
+* Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen y la frecuencia, pos si quereis hacer pruebas y balancing)
+
 
 ***
 
