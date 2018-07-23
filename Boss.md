@@ -95,8 +95,9 @@ _Once the eyes is killed or escaped, the player enters in phase 5_
 
 ***
 
-### 5 - Escape the black hole
+### 5 - Escape the black hole (TimeWarp permanent)
 
+The player escapes the black hole dodging some rocks in TimeWarp mode
 
 ***
  
