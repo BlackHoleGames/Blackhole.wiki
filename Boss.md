@@ -90,6 +90,7 @@ This is the last fight in the game. The player will face four eyes
     * After the eyes split out the screen and disappear, the boss is not killed (no score)
 
 * The eyes fly closer each phase
+* Time Bomb affects both eyes always
 
 _Once the eyes is killed or escaped, the player enters in phase 5_
 
