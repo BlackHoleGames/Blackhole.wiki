@@ -15,7 +15,7 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 
 ***
 
-### 1 - Reactors
+### 1 - Reactors (TimeWarp locked)
 
 ![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
 
@@ -70,7 +70,7 @@ _Once the eye is killed 3 times the boss enters in phase 4_
 
 ***
 
-### 4 - The four eyes
+### 4 - The four eyes (TimeWarp locked)
 This is the last fight in the game. The player will face four eyes
 * Repeat 2 times:
     * The eyes orbit the player rounding up him over the screen
