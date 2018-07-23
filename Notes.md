@@ -1,13 +1,13 @@
 ### Issues
-* **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d**
+* **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien)
 * Slow motion se activa al impactar en danger por segunda vez
 * Los disparos cargados **deben** afectarse x la time bomb
 * Los ghosts q no hagan sonido al disparar, si no es una locura (los ghosts no hacen sonido de disparar, no tienen audio source ni en el codigo lo hacen)
 * En principio no deberia hacer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
 * Si mantienes el disparo cada X tiempo se oyen dos disparos super fuerte (vale, son las balas enemigas, bajar mucho el sonido de las balas enemigas normales, solo el charged se debe oir claramente) Hay q usar un sonido propio para los aliens. Y creo q se oye asi de fuerte porque se solapan dos a la vez
 * Entre transiciones del TimeWarp se jode la camara a veces
-* El pitch de la nave mas rapido (x2)
-* Los enemigos q orbitan no se ven afectados por la TimeBomb
+* El pitch de la nave mas rapido (x2) (Arreglado)
+* Los enemigos q orbitan no se ven afectados por la TimeBomb (arreglado, les faltaba el tag de "Enemigo")
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
