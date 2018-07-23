@@ -1,5 +1,6 @@
 ### Issues
 * **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d**
+* Slow motion se activa al impactar en danger por segunda vez
 * Los disparos cargados **deben** afectarse x la time bomb
 * Los ghosts q no hagan sonido al disparar, si no es una locura
 * En principio no deberia hacer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
