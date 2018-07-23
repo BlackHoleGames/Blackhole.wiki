@@ -82,6 +82,9 @@ This is the last fight in the game. The player will face four eyes
     * For each eye red, they shot faster (-0,2s cd)
     * Once both eyes are inmune, they split out the screen 
     * The eyes fly towards the player very quick one by one (still inmune)
+
+![](https://image.ibb.co/f8VTBy/Boss_Phase4info.jpg)
+
 * Third time:
     * The eyes orbit the player rounding up him over the screen 
     * Each eye has 30HP (10HP the eye blinks red, 5HP the eyes turns red, 0HP dies)
