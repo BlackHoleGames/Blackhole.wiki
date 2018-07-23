@@ -95,7 +95,7 @@ This is the last fight in the game. The player will face four eyes
     * The eyes regenerates 10 times, 
     * After the eyes split out the screen and disappear, the boss is not killed (no score)
 
-**The player has to kill both eyes quickly before they regenerate**
+_**The player has to kill both eyes quickly before they regenerate**_
 
 * The eyes fly closer each phase
 * Time Bomb affects both eyes always during the surrounding phases
