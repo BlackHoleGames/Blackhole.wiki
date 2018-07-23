@@ -74,10 +74,10 @@ _Once the eye is killed 3 times the boss enters in phase 4_
 This is the last fight in the game. The player will face four eyes
 * Repeat 2 times:
     * The eyes orbit the player rounding up him over the screen
-    * Each eye has 30HP, when 0, the eye turns red (and inmmune)
+    * Each eye has 30HP, when 0, the eye turns inmmune
     * Each eye fires the player, 1s cooldwon (0,25s delay between eyes)
     * For each eye red, they shot faster (-0,2s cd)
-    * Once both eyes are red, they split out the screen (turn to normal color)
+    * Once both eyes are inmune, they split out the screen 
     * The eyes fly towards the player very quick one by one (still inmune)
 * Third time:
     * The eyes orbit the player rounding up him over the screen 
