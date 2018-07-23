@@ -81,13 +81,15 @@ This is the last fight in the game. The player will face four eyes
     * The eyes fly towards the player very quick one by one (still inmune)
 * Third time:
     * The eyes orbit the player rounding up him over the screen 
-    * Each eye has 30HP, when 0, the eye dies
+    * Each eye has 30HP (10HP the eye blinks red, 5HP the eyes turns red, 0HP dies)
     * Each eye fires the player, 1s cooldwon (0,25s delay between eyes)
     * For each eye dead, they shot faster (-0,2s cd)
     * After an eye dies, if no other eye dies in 3s, the eye regenerates  
     * Once both eyes are dead, the boss is killed
     * The eyes regenerates 10 times, 
     * After the eyes split out the screen and disappear, the boss is not killed (no score)
+
+**The player has to kill both eyes quickly before they regenerate**
 
 * The eyes fly closer each phase
 * Time Bomb affects both eyes always during the surrounding phases
