@@ -66,10 +66,32 @@ How it works:
 
 ![](https://image.ibb.co/naZ8Ry/Boss_Phase3info.jpg)
 
+_Once the eye is killed 3 times the boss enters in phase 4_
+
 ***
 
 ### 4 - The four eyes
+This is the last fight in the game. The player will face four eyes
+* Repeat 2 times:
+    * The eyes orbit the player rounding up him over the screen
+    * Each eye has 30HP, when 0, the eye turns red (and inmmune)
+    * Each fire the player, 1s cooldwon (0,25s delay between eyes)
+    * For each eye red, they shot faster (-0,2s cd)
+    * Once both eyes are red, they split out the screen (turn to normal color)
+    * The eyes fly towards the player very quick one by one (still inmune)
+* Third time:
+    * The eyes orbit the player rounding up him over the screen 
+    * Each eye has 30HP, when 0, the eye dies
+    * Each fire the player, 1s cooldwon (0,25s delay between eyes)
+    * For each eye dead, they shot faster (-0,2s cd)
+    * After an eye dies, if no other eye dies in 3s, the eye regenerates  
+    * Once both eyes are dead, the boss is killed
+    * The eyes regenerates 10 times, 
+    * After the eyes split out the screen and disappear, the boss is not killed (no score)
 
+* The eyes fly closer each phase
+
+_Once the eyes is killed or escaped, the player enters in phase 5_
 
 ***
 
