@@ -6,7 +6,7 @@
 * Si mantienes el disparo cada X tiempo se oyen dos disparos super fuerte (vale, son las balas enemigas, bajar mucho el sonido de las balas enemigas normales, solo el charged se debe oir claramente) Hay q usar un sonido propio para los aliens. Y creo q se oye asi de fuerte porque se solapan dos a la vez
 * Entre transiciones del TimeWarp se jode la camara a veces
 * El pitch de la nave mas rapido (x2)
-
+* Los enemigos q orbitan no se ven afectados por la TimeBomb
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
