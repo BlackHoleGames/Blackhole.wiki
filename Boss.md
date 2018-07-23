@@ -72,6 +72,9 @@ _Once the eye is killed 3 times the boss enters in phase 4_
 
 ### 4 - The four eyes (TimeWarp locked)
 This is the last fight in the game. The player will face four eyes
+
+![](https://image.ibb.co/h0xVPJ/Boss_Phase4.jpg)
+
 * Repeat 2 times:
     * The eyes orbit the player rounding up him over the screen
     * Each eye has 30HP, when 0, the eye turns inmmune
