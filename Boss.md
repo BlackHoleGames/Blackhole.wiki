@@ -25,6 +25,7 @@ The player faces the back of the boss:
 * There is a window oportunity of 1 sec between sequence changes (Can be [Time Bombed](https://github.com/BlackHoleGames/Blackhole/wiki/Player#time-bomb)) 
 * Reactors spit fire in pairs during 5 sec (and 1 sec more closing/opening reactors)
 * Activation sequence (buckle):
+* Time Bomb affects only the boss, NOT the reactors
 
 ![](https://image.ibb.co/hMxjid/Boss_Phase1_Sequence.jpg)
 
