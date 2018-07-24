@@ -1,8 +1,8 @@
 ### Global structure
 The player will face different parts in the game
 1. Outer Space
-2. Inner Struct
-3. Inside the Black Hole
+1. Inner Struct
+1. Inside the Black Hole
 
 
 ### Outer space: Floating prefabs
