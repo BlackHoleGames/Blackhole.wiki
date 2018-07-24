@@ -5,6 +5,9 @@
 
 ***
 
+**Wave:
+* Number of wave
+
 **Time:** 
 * Seconds added from the last enemy(start in 0:00, * = wait untill last enemy dies)
 
