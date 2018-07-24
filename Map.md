@@ -1,11 +1,20 @@
-### Waves
-![](https://image.ibb.co/gFfC68/Enemy_Comes_From.jpg)
-
-The player will face different parts in the game
-**Outer Space**
-1. 
+### Game
+1. Outer Space
 1. Inner Struct
 1. Inside the Black Hole
+
+Waves
+![](https://image.ibb.co/gFfC68/Enemy_Comes_From.jpg)
+
+***
+
+### Outer Space
+
+
+
+### Inner Struct
+
+### Inside the Black Hole
 
 
 ### Outer space: Floating prefabs
