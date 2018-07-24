@@ -19,6 +19,14 @@
 
 ![](https://image.ibb.co/k10bzT/00_Game_Wave1.jpg)
 
+**Meteors:** With 1 prefab can be infinite meteors
+* Spawns randomly far away in StartBox
+* Modify all axis scale randomly xyz(1 to 3)
+* Modify each axis scale randomly x(1 to 2), y(1 to 2), z(1 to 2)
+* Modify each rotation x(0 to 359),y(0 to 359),z(0 to 359)
+* Rotation speed (1 to 3)
+* Travel speed (10 to 15)
+* Delete when collision with EndBox
 
 
 ### Inner Struct
