@@ -17,7 +17,7 @@
 
 ### Outer Space
 
-![](https://image.ibb.co/jZSOeT/00_Game_Wave1.jpg)
+![](https://image.ibb.co/k10bzT/00_Game_Wave1.jpg)
 
 
 
