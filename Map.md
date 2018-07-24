@@ -7,7 +7,7 @@
 
 * **Wave:** Number of wave
 * **Time:** Seconds added from the last enemy(start in 0:00, * = wait untill last enemy dies)
-* **Enter/Exit:** Enemies enter/exit the screen through these points  
+* **Enter/Exit:** Enemies enter/exit the screen through these points (* = No exit) 
 ![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
 * **Enemy:** Number and type
 * **Details:** Small description
