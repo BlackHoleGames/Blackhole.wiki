@@ -10,6 +10,8 @@ Waves
 
 ### Outer Space
 
+![](https://image.ibb.co/jZSOeT/00_Game_Wave1.jpg)
+
 
 
 ### Inner Struct
