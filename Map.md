@@ -3,8 +3,7 @@
 1. Inner Struct
 1. Inside the Black Hole
 
-Waves
-![](https://image.ibb.co/gFfC68/Enemy_Comes_From.jpg)
+![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
 
 ***
 
