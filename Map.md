@@ -1,6 +1,9 @@
-### Global structure
+### Waves
+![](https://image.ibb.co/gFfC68/Enemy_Comes_From.jpg)
+
 The player will face different parts in the game
-1. Outer Space
+**Outer Space**
+1. 
 1. Inner Struct
 1. Inside the Black Hole
 
