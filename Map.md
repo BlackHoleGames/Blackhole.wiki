@@ -5,7 +5,7 @@
 
 ***
 
-Enemy Aliens enter/ecit points:
+Enemy Aliens enter/exit points:
 
 ![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
 
