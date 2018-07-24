@@ -16,6 +16,12 @@
 
 ![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
 
+**Enemy:**
+* Number and type
+
+**Details:**
+* Behaviour's description
+
 ***
 
 ### Outer Space
