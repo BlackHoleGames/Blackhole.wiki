@@ -5,7 +5,7 @@
 
 ***
 
-**Wave:
+**Wave:**
 * Number of wave
 
 **Time:** 
