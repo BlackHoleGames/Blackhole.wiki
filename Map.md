@@ -5,6 +5,7 @@
 
 ***
 
+**Time:** seconds added from the last enemy(start in 0:00, * = wait untill last enemy dies)
 Enemy Aliens enter/exit points:
 
 ![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
