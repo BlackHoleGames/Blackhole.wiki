@@ -1,5 +1,5 @@
 ### Issues
-* **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien)
+* **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien) **Sigue pasando a veces, se me han cruzado los controles**
 * Slow motion se activa al impactar en danger por segunda vez
 * Los disparos cargados **deben** afectarse x la time bomb
 * Los ghosts q no hagan sonido al disparar, si no es una locura (los ghosts no hacen sonido de disparar, no tienen audio source ni en el codigo lo hacen)
