@@ -3,6 +3,10 @@
 1. Inner Struct
 1. Inside the Black Hole
 
+***
+
+Enemy Aliens enter/ecit points:
+
 ![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
 
 ***
