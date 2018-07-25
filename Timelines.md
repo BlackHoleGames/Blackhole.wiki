@@ -12,7 +12,7 @@ This is the game speed affecting **Camera**, Waves, Enemies, Enemy Bullets, (Ast
 * Fast (x1.5)
 * Faster (x2)
 
-How it works?
+**How it works?**
 * While the player is not Hit the GTL increases
 * If the player is Hit the GTL stops during the Danger
 * If player is Hit during the Danger, Slow Motion and turns to GTL "Normal"
