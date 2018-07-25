@@ -15,14 +15,7 @@
 
 ***
 
-### Outer Space
-
-![](https://image.ibb.co/k10bzT/00_Game_Wave1.jpg)
-
-### Inner Struct
-
-### Inside the Black Hole
-
+![](https://image.ibb.co/dmf8Yo/00_Game_Waves.jpg)
 
 ### Outer space: Floating prefabs
 
