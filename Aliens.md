@@ -3,6 +3,7 @@
 * Spawn method
 * Aliens
 * Firing Types
+* Drop Items
 
 ***
 
@@ -72,6 +73,11 @@ The enemies spawn from void portals all around
     * Zenital version: Fires 12 bullets in spiral (1 each 30 degrees, 6 per second )
     * Time Warp version: Fires 6 bullets straight over the Y-axis in a closing spiral (6 per second) 
 
+***
+
+### Drop Items
+
+sada
 
 
  
