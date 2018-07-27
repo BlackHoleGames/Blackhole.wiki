@@ -87,7 +87,7 @@ The player can use this skill to create a pulse that slows every enemy or enemy 
 * In Normal(x1) and Fast(x1.5) the sphere grows from 0 to X radius in 1 sec 
 * Once reached the max radius lasts 1.5 sec
 * Enemies or bullets hit by Time Bomb slow down to x0,2 during 2s
-* Has 6s
+* Has 6s Cooldown
 
 ![](https://vignette.wikia.nocookie.net/diablo/images/f/f2/Slow_Time.png/revision/latest?cb=20081011055810)
 
