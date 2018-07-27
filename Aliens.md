@@ -77,7 +77,12 @@ The enemies spawn from void portals all around
 
 ### Drop Items
 
-sada
+Defeated enemies drop Shield charges collectable by the player
+* Recovers 10 Shield Points
+* Gives 100 Score points if Shield Bar is at max
+
+There is a Worm Hole item:
+* Multiplies GTL x4 (Increases score) during 10s
 
 
  
