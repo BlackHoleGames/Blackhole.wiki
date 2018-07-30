@@ -2,6 +2,45 @@
 
 ![](https://image.ibb.co/iAPzG8/0000Game.jpg)
 
+Space Skills 2D
+* Easy difficult
+* Skills exposition
+* Some destroyable meteors in the end
+
+Meteor Time Warp 3D
+* First Time Warp
+* Show what's coming (Meteor storm)
+* Dodging time (can destroy some meteors)
+
+Meteor Enemies 2D
+* Normal difficult
+* Skills validation
+
+Mini Boss 2D/3D
+* 2d Combat, once Boss HP is 0, Time Warp
+* Kill the mini boss in Time Warp (Time warp continues)
+
+Struct Time Warp 3D
+* Second Time Warp
+* Show what's coming (Giant struct)
+* Dodging time (CANNOT destroy anything)
+
+Struct Enemies 2D
+* Hard difficult
+* Skills challenge
+
+Boss 3D/2D/3D
+* Enter the Black Hole
+* Phase 1 (2D)
+* Phase 2 (2D/3D)
+* Phase 3 (2D)
+
+Escape 3D
+* Time Warp to escape de Black Hole
+* No dodging time, just epic
+
+
+
 ***
 
 * **Wave:** Number of wave
