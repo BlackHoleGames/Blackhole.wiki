@@ -7,7 +7,7 @@
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
 * **La camara ahora deberia ser siempre inclinada**, ahora mismo se consigue el efecto contrario, el objetivo es q la linea de disparo se mantenga vertical aunque el player este en los lados
-* Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos
+* Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?)
 
 
 
