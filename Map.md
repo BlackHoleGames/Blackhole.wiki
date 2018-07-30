@@ -32,7 +32,7 @@ _**Posible Radiation Storm (some enemies and mini boss)**_
 * Skills challenge
 
 **Boss 3D/2D/3D**
-* Enter the Black Hole
+* Enter the Black Hole (Time Warp)
 * Phase 1 (2D)
 * Phase 2 (2D/3D)
 * Phase 3 (2D)
