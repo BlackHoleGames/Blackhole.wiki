@@ -1,7 +1,6 @@
 ### Game
-1. Outer Space
-1. Inner Struct
-1. Inside the Black Hole
+
+![](https://image.ibb.co/iAPzG8/0000Game.jpg)
 
 ***
 
