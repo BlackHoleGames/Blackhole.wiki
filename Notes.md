@@ -2,15 +2,12 @@
 * **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien) **Sigue pasando a veces, se me han cruzado los controles**
 * Slow motion se activa al impactar en danger por segunda vez
 * Los disparos cargados **deben** afectarse x la time bomb
-* Los ghosts q no hagan sonido al disparar, si no es una locura (los ghosts no hacen sonido de disparar, no tienen audio source ni en el codigo lo hacen) **Pues se oyen el doble de disparos si mantienes el boton y aparece un ghost. Vale, es el player q dispara el doble de rapido cuando aparece un ghost xD** (entonces esta bien?)
+* El player dispara el doble cuando tiene ghosts
 * En principio no deberia hacer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
-* Si mantienes el disparo cada X tiempo se oyen dos disparos super fuerte (vale, son las balas enemigas, bajar mucho el sonido de las balas enemigas normales, solo el charged se debe oir claramente) Hay q usar un sonido propio para los aliens. Y creo q se oye asi de fuerte porque se solapan dos a la vez
-* Entre transiciones del TimeWarp se jode la camara a veces
-* El pitch de la nave mas rapido (x2) (Arreglado)
-* Los enemigos q orbitan no se ven afectados por la TimeBomb (arreglado, les faltaba el tag de "Enemigo")
+* Enemigo q recibe un impacto (y lo daña) se pone material rojo un frame 
 * Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
-
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
+* La camara ahora deberia ser siempre inclinada, ahora mismo se consigue el efecto contrario, el objetivo es q la linea de disparo se mantenga vertical aunque el player este en los lados
 
 
 
@@ -30,7 +27,8 @@
 * Despues del primer Time Warp, los siguientes fallan y hace un salto de camara raro y vuelve a cam2 (arreglado)
 
 * Todas las burst de balas (las q son 5 en linea recta y las apuntadas) que disparen 3 en vez de 5 que si lanzas Time Bombs se acumulan demasiado y cierran demasiados espacios (Después de esto lo mismo que ataquen mas a menudo) (Arreglado, por cierto tambien es publica la variable para el numero de disparos que hacen y la frecuencia, pos si quereis hacer pruebas y balancing)
-
+* El pitch de la nave mas rapido (x2) (Arreglado)
+* Los enemigos q orbitan no se ven afectados por la TimeBomb (arreglado, les faltaba el tag de "Enemigo")
 
 ***
 
