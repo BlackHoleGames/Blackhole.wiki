@@ -16,6 +16,8 @@
 * Normal difficult
 * Skills validation
 
+_**Posible Radiation Storm (some enemies and mini boss)**_
+
 **Mini Boss 2D/3D**
 * 2d Combat, once Boss HP is 0, Time Warp
 * Kill the mini boss in Time Warp (Time warp continues)
