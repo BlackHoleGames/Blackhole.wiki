@@ -2,13 +2,14 @@
 * Main title: [PROMETHEUS font — Created in 2011 by SpideRaYsfoNtS](http://www.fontspace.com/spideraysfonts/prometheus)
 
 ### HUD Elements:
-* Score Points
-* Time Bomb CD
+* Lifes
 * Shield Bar
-* Map Timeline
+* TimeBomb Charges
+* Score Points
+* GTL
 * GTL multiplier
 
-![](https://image.ibb.co/hTegs8/HUD.jpg)
+![](https://image.ibb.co/k6TVDz/HUD.jpg)
 
 ***
 
