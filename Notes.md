@@ -1,14 +1,9 @@
 ### Issues
 * Slow motion se activa al impactar en danger por segunda vez
 * Los disparos cargados **deben** afectarse x la time bomb
-* El player dispara el doble cuando tiene ghosts
-* En principio no deberia hacer sonido impactar a un enemigo "inmune" pero lo mejor será poner 3 sonidos (hit, inmune, weak point)
 * Enemigo q recibe un impacto (y lo daña) y se pone material rojo, que dure un poco mas, el doble o el triple que casi no se percibe
-* Los escuadrones enemigos tienen que caber en pantalla en todas las camaras 
-* El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje)
-* **La camara ahora deberia ser siempre inclinada**, ahora mismo se consigue el efecto contrario, el objetivo es q la linea de disparo se mantenga vertical aunque el player este en los lados
 * Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?)
-
+* los ghosts no se paran de mover exactamente cuando lo hace el jugador, se mueven un poquito mas
 
 
 ***
@@ -29,6 +24,8 @@
 * Los enemigos q orbitan no se ven afectados por la TimeBomb (arreglado, les faltaba el tag de "Enemigo")
 
 * **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien) **Sigue pasando a veces, se me han cruzado los controles**
+* El player dispara el doble cuando tiene ghosts (arreglado)
+* El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje) arreglado
 
 ***
 
