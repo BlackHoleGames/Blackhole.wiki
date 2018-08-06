@@ -3,6 +3,7 @@
 * Los disparos cargados **deben** afectarse x la time bomb (arreglado)
 * Enemigo q recibe un impacto (y lo daña) y se pone material rojo, que dure un poco mas, el doble o el triple que casi no se percibe (arreglado, ahora va con una variable por si quieres ajustar el tiempo que dura el material de "hit")
 * Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?) (arreglado)
+* los ghosts no se inclinan
 * los ghosts no se paran de mover exactamente cuando lo hace el jugador, se mueven un poquito mas
 
 
