@@ -1,4 +1,4 @@
-* [Game Script](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Script)
+ * [Game Flow](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Flow)
 
 * [HUD & Camera](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera)
 
