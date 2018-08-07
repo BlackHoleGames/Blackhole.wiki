@@ -1,8 +1,5 @@
 ### Issues
-* Slow motion se activa al impactar en danger por segunda vez (arreglado)
-* Los disparos cargados **deben** afectarse x la time bomb (arreglado)
-* Enemigo q recibe un impacto (y lo daña) y se pone material rojo, que dure un poco mas, el doble o el triple que casi no se percibe (arreglado, ahora va con una variable por si quieres ajustar el tiempo que dura el material de "hit")
-* Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?) (arreglado)
+
 * los ghosts no se inclinan
 * los ghosts no se paran de mover exactamente cuando lo hace el jugador, se mueven un poquito mas
 
@@ -27,6 +24,10 @@
 * **Si mantienes un movimiento de la nave al pasar a time warp se conservan los ejes de juego de 2d** (Arreglado, comprobadlo bien) **Sigue pasando a veces, se me han cruzado los controles**
 * El player dispara el doble cuando tiene ghosts (arreglado)
 * El espacio en el que se mueve el jugador durante el Time Warp debería ser mucho más reducido amén de que no se salga de la pantalla (se podrían hacer públicas esas variables? Hay variables publicas que limitan el rango máximo que el jugador se puede mover en cada eje) arreglado
+* Slow motion se activa al impactar en danger por segunda vez (arreglado)
+* Los disparos cargados **deben** afectarse x la time bomb (arreglado)
+* Enemigo q recibe un impacto (y lo daña) y se pone material rojo, que dure un poco mas, el doble o el triple que casi no se percibe (arreglado, ahora va con una variable por si quieres ajustar el tiempo que dura el material de "hit")
+* Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?) (arreglado)
 
 ***
 
