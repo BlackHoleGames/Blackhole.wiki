@@ -8,7 +8,7 @@
 
 * [Game vision](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Vision)
 * [Core gameplay](https://github.com/BlackHoleGames/Blackhole/wiki/Core-Gameplay) 
-   * [Game Script](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Script)
+   * [Game Flow](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Flow)
    * [HUD & Camera](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera)
    * [Timelines](https://github.com/BlackHoleGames/Blackhole/wiki/Timelines)
    * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
