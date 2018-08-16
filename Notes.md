@@ -4,6 +4,10 @@
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al cargar ChargedShot (0-2s), Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4)
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm
+* Las explosiones de los trozos de alien muerto escaladas a 0,5
+* q los trozos exploten en un tiempo random entre 1-2 seg (El ojo no)
+* Q las tiem bubbles salgan de los ojos 
+* q el material flick vibre el doble de rapido
 
 
 
