@@ -12,6 +12,9 @@
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s
 * Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)
+* Cambiar el prefab de explosion de enemigos por el nuevo rojo
+* Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25)
+
 
 
 
