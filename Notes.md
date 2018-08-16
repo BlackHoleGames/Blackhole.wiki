@@ -6,6 +6,7 @@
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm
 * Las explosiones de los trozos de alien muerto escaladas a 0,5
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo no)
+* La primera mitad del tiempo de los trozos es con el amterial flick, la segunda es con el Off (se quedan sin luz)
 * Q las tiem bubbles salgan de los ojos 
 * q el material flick vibre el doble de rapido
 
