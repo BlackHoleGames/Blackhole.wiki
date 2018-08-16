@@ -10,6 +10,8 @@
 * Q las tiem bubbles salgan de los ojos 
 * q el material flick vibre el doble de rapido
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
+* Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s
+* Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)
 
 
 
