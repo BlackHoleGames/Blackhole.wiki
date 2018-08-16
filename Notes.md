@@ -9,7 +9,7 @@
 * La primera mitad del tiempo de los trozos es con el amterial flick, la segunda es con el Off (se quedan sin luz)
 * Q las tiem bubbles salgan de los ojos 
 * q el material flick vibre el doble de rapido
-
+* Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
 
 
 
