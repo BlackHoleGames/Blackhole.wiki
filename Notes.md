@@ -14,6 +14,7 @@
 * Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)
 * Cambiar el prefab de explosion de enemigos por el nuevo rojo
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25)
+* Ya hay Sistema de particulas para cuando als balas del player impactan (ParticleSystems/PS_ProjectileHit)
 
 
 
