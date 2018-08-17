@@ -15,7 +15,7 @@
 * Cambiar el prefab de explosion de enemigos por el nuevo rojo (hecho)
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25)
 * Ya hay Sistema de particulas para cuando als balas del player impactan (ParticleSystems/PS_ProjectileHit) (añadido)
-
+* Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert
 
 
 
