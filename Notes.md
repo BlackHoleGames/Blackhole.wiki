@@ -1,5 +1,6 @@
 ### Issues
 
+* Activar TimeWarpEffect durante los TimeWarps
 * New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja)
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**
