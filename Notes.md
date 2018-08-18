@@ -1,7 +1,7 @@
 ### Issues
 
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla
-* Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al cargar ChargedShot (0-2s), Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**
+* Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
 * Las explosiones de los trozos de alien muerto escaladas a 0,5
