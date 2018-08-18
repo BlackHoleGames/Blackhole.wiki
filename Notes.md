@@ -4,10 +4,10 @@
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
-* Las explosiones de los trozos de alien muerto escaladas a 0,5
+* Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no)
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo no)
-* La primera mitad del tiempo de los trozos es con el amterial flick, la segunda es con el Off (se quedan sin luz)
-* Q las tiem bubbles salgan de los ojos 
+* La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)
+* Q las time bubbles salgan de los ojos 
 * q el material flick vibre el doble de rapido
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho)
