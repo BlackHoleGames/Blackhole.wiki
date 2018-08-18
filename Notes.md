@@ -1,6 +1,6 @@
 ### Issues
 
-* La luz roja de ChargedShot creceen intensity de 0 a 30 del segundo 0 al 2, luego salta a 60 y se queda ahi del 2 al 4, luego salta a 30 y baja hasta 0 de 4 a 4,5 (hecho, revisadlo porfa)
+* El ChargedShot no deberia disparar (ni empezar a disparar hasta q los aliens esten parados en pantalla)
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al cargar ChargedShot (0-2s), Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) (hecho, revisadlo porfa)
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
@@ -46,6 +46,7 @@
 * Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?) (arreglado)
 
 * Todos los destruibles rotan random antes de explotar en Z de 0 a 360 (variedad) (hecho)
+* La luz roja de ChargedShot creceen intensity de 0 a 30 del segundo 0 al 2, luego salta a 60 y se queda ahi del 2 al 4, luego salta a 30 y baja hasta 0 de 4 a 4,5 (hecho, revisadlo porfa)
 
 ***
 
