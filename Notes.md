@@ -1,5 +1,6 @@
 ### Issues
 
+* En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir
 * Activar TimeWarpEffect durante los TimeWarps
 * New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja)
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla
