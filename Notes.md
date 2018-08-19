@@ -3,12 +3,12 @@
 * TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior)
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas)
 * Activar TimeWarpEffect durante los TimeWarps (hecho)
-* New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja)
+* New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja) (hecho, se destruye cuando se termina de explotar la burbuja, que el sistema de particulas te avisa de cuando termina)
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla (hecho)
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen *
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
-* Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no)
+* Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no) (hecho, a revisar)
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo no)
 * La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)
 * q el material flick vibre el doble de rapido
