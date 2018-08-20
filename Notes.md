@@ -1,15 +1,15 @@
 ### Issues
+* Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
 * El AlienSniper tenga la vida de un armored
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira
-* TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior) (hecho)
+
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas)
-* Activar TimeWarpEffect durante los TimeWarps (hecho)
-* New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja) (hecho, se destruye cuando se termina de explotar la burbuja, que el sistema de particulas te avisa de cuando termina)
-* El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla (hecho)
-* Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen*
+* Activar TimeWarpEffect durante los TimeWarps (hecho) **A mi no me sale en ninguno de los dos**
+* El alienSniper no se debe ir sin disparar dos veces y no se debe ir a medio disparo
+* Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen* **Las orejillas del AlienSniper deberian salir de golpe, en medio segundo y esconderse igual, justo al empezar a cargar y justo despues de acabar el rayo**
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
 * Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no) (hecho, a revisar)
@@ -54,6 +54,10 @@
 
 * Todos los destruibles rotan random antes de explotar en Z de 0 a 360 (variedad) (hecho)
 * La luz roja de ChargedShot creceen intensity de 0 a 30 del segundo 0 al 2, luego salta a 60 y se queda ahi del 2 al 4, luego salta a 30 y baja hasta 0 de 4 a 4,5 (hecho, revisadlo porfa)
+
+* TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior) (hecho)
+* New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja) (hecho, se destruye cuando se termina de explotar la burbuja, que el sistema de particulas te avisa de cuando termina)
+* El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla (hecho)
 
 ***
 
