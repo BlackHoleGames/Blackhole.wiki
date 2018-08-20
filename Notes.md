@@ -14,9 +14,9 @@
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random)
-* La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)
-* q el material flick vibre el doble de rapido (hecho) **Se quedan encendidos al final, el ultimo material tiene q ser el OFF para q parezca q se han quedado sin energia y ahora mismo se queda el On**
-* Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
+* La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)(hecho Francesc)
+* q el material flick vibre el doble de rapido (hecho) **Se quedan encendidos al final, el ultimo material tiene q ser el OFF para q parezca q se han quedado sin energia y ahora mismo se queda el On** (hecho Francesc)
+* Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)(hecho Francesc)
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25)
 * Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert
