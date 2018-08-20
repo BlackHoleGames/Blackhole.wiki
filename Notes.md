@@ -1,5 +1,5 @@
 ### Issues
-
+* Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira
