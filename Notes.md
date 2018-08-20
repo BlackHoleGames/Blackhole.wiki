@@ -1,5 +1,5 @@
 ### Issues
-* Los snipers no dejan restos ni burbujas
+* Los snipers no dejan restos ni burbujas y deberian
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
 * El AlienSniper tenga la vida de un armored
