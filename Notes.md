@@ -1,4 +1,5 @@
 ### Issues
+* Los snipers no dejan restos ni burbujas
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
 * El AlienSniper tenga la vida de un armored
@@ -6,23 +7,18 @@
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira
-
-* En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas)
+* En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas) **Yo no se si se vuelven purpura porque se quedan dentro, pero me vuelven a salir y no puedo pasar de esa fase**
 * Activar TimeWarpEffect durante los TimeWarps (hecho) **A mi no me sale en ninguno de los dos**
 * El alienSniper no se debe ir sin disparar dos veces y no se debe ir a medio disparo
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen* **Las orejillas del AlienSniper deberian salir de golpe, en medio segundo y esconderse igual, justo al empezar a cargar y justo despues de acabar el rayo**
-* Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho)
-* Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho)
-* Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no) (hecho, a revisar)
-* q los trozos exploten en un tiempo random entre 1-2 seg (El ojo no)
+* Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
+* Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
+* q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random)
 * La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)
-* q el material flick vibre el doble de rapido (hecho)
+* q el material flick vibre el doble de rapido (hecho) **Se quedan encendidos al final, el ultimo material tiene q ser el OFF para q parezca q se han quedado sin energia y ahora mismo se queda el On**
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)
-* Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho)
-* Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)(hecho)
-* Cambiar el prefab de explosion de enemigos por el nuevo rojo (hecho)
+* Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25)
-* Ya hay Sistema de particulas para cuando als balas del player impactan (ParticleSystems/PS_ProjectileHit) (añadido)
 * Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert
 
 
@@ -59,6 +55,10 @@
 * TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior) (hecho)
 * New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja) (hecho, se destruye cuando se termina de explotar la burbuja, que el sistema de particulas te avisa de cuando termina)
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla (hecho)
+* Las explosiones de los trozos de alien muerto escaladas a 0,5 (El ojo no) (hecho, a revisar)
+* Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)(hecho)
+* Cambiar el prefab de explosion de enemigos por el nuevo rojo (hecho)
+* Ya hay Sistema de particulas para cuando las balas del player impactan (ParticleSystems/PS_ProjectileHit) (añadido)
 
 ***
 
