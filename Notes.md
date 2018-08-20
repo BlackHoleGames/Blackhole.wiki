@@ -6,14 +6,14 @@
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
-* Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira
+* Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira (lo he probado y no me lo hace)
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas) **Yo no se si se vuelven purpura porque se quedan dentro, pero me vuelven a salir y no puedo pasar de esa fase**
 * Activar TimeWarpEffect durante los TimeWarps (hecho) **A mi no me sale en ninguno de los dos**
 * El alienSniper no se debe ir sin disparar dos veces y no se debe ir a medio disparo
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen* **Las orejillas del AlienSniper deberian salir de golpe, en medio segundo y esconderse igual, justo al empezar a cargar y justo despues de acabar el rayo** (ok, pensaba que salian durante los 2 segundos de charge, ya esta cambiado)
-* Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
-* Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco**
-* q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random)
+* Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** (Cambiado a 0,5)
+* Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** (Cambiado a 0,5)
+* q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random) (hecho, revisad si se ajusta a lo que buscais)
 * La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)(hecho Francesc)
 * q el material flick vibre el doble de rapido (hecho) **Se quedan encendidos al final, el ultimo material tiene q ser el OFF para q parezca q se han quedado sin energia y ahora mismo se queda el On** (hecho Francesc)
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)(hecho Francesc)
