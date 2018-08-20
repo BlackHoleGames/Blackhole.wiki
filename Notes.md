@@ -4,7 +4,7 @@
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
 * El AlienSniper tenga la vida de un armored
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
-* La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
+* La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss) (hecho)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira (lo he probado y no me lo hace)
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas) **Yo no se si se vuelven purpura porque se quedan dentro, pero me vuelven a salir y no puedo pasar de esa fase**
