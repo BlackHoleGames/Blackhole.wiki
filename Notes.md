@@ -1,4 +1,5 @@
 ### Issues
+* Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
 * El AlienSniper tenga la vida de un armored
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
