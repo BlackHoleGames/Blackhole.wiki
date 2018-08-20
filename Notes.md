@@ -1,5 +1,8 @@
 ### Issues
 
+* La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss)
+* El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
+* Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira
 * TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior) (hecho)
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas)
 * Activar TimeWarpEffect durante los TimeWarps (hecho)
