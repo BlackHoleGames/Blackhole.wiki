@@ -19,7 +19,7 @@
 * Los snipers no dejan restos ni burbujas y deberian (hecho)
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba (arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
-* El AlienSniper tenga la vida de un armored
+* El AlienSniper tenga la vida de un armored (hecho francesc)
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss) (hecho)
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random)
@@ -36,7 +36,7 @@
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)(hecho Francesc)
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25) (hecho)
-* Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert
+* Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert(hecho francesc)
 
 
 
