@@ -5,6 +5,8 @@
      * xyz(0/3.7/11.15) Posicion min Z   fase reactores  
      * xyz(-4.76/3.7/16.87) Posicion max izq fase reactores 
      * xyz(4.76/3.7/16.87) Posicion max der fase reactores 
+     * xyz(0/-0.9/16.87) Posicion intermedia 1 de fase reactores a cabeza
+     * xyz(0/-0.9/-3) Posicion intermedia 2 de fase reactores a cabeza
      * xyz(0/-1.04/-28.93) Posicion inicial fase cabeza (y max en z)
      * xyz(0/-1.04/-32.29) Posicion min Z   fase cabeza
      * xyz(-3.25/-1.04/-28.93) Posicion max izq fase cabeza
