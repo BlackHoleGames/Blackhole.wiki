@@ -5,6 +5,10 @@
      * xyz(0/3.7/11.15) Posicion min Z   fase reactores  
      * xyz(-4.76/3.7/16.87) Posicion max izq fase reactores 
      * xyz(4.76/3.7/16.87) Posicion max der fase reactores 
+     * xyz(0/-1.04/-28.93) Posicion inicial fase cabeza (y max en z)
+     * xyz(0/-1.04/-32.29) Posicion min Z   fase cabeza
+     * xyz(-3.25/-1.04/-28.93) Posicion max izq fase cabeza
+     * xyz(3.25/-1.04/-28.93) Posicion max der fase cabeza
 
 * Los snipers no dejan restos ni burbujas y deberian (hecho)
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba (arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)
