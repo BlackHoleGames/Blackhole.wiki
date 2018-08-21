@@ -1,4 +1,11 @@
 ### Issues
+
+* **BOSS:**
+     * Posicion inicial fase reactores xyz(0/3.7/16.87) (y max en z)
+     * Posicion min Z   fase reactores xyz(0/3.7/11.15) 
+     * Posicion max izq fase reactores xyz(-4.76/3.7/16.87)
+     * Posicion max der fase reactores xyz(4.76/3.7/16.87)
+
 * Los snipers no dejan restos ni burbujas y deberian (hecho)
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba (arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
