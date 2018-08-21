@@ -1,5 +1,5 @@
 ### Issues
-* Nuevo Boss añadido (prefabs/newBoss/Boss_Full)
+* Nuevo Boss añadido (prefabs/BossNew/Boss_Full)
 * **BOSS:**
      * xyz(0/3.7/16.87) Posicion inicial fase reactores (y max en z)
      * xyz(0/3.7/11.15) Posicion min Z   fase reactores  
