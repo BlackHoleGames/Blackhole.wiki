@@ -1,4 +1,5 @@
 ### Issues
+* La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde)
 * Por cierto, costaria mucho q durante el Slowmo el player se moviera normal? (no es demasiado ventajoso si va tan despacio) tb le daría una invulnerable de 2s en el slowmo
 * Q La nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando
 * Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp
