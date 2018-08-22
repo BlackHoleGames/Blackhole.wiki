@@ -1,4 +1,6 @@
 ### Issues
+
+* Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp)
 * Nuevo Boss añadido (prefabs/BossNew/Boss_Full)
 * **BOSS:**
      * xyz(0/3.7/16.87) Posicion inicial fase reactores (y max en z)
