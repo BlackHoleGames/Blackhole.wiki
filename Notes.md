@@ -1,4 +1,5 @@
 ### Issues
+* Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
 * La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde)
 * Por cierto, costaria mucho q durante el Slowmo el player se moviera normal? (no es demasiado ventajoso si va tan despacio) tb le daría una invulnerable de 2s en el slowmo
 * Q La nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando
