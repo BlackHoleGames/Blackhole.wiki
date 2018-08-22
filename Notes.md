@@ -1,5 +1,6 @@
 ### Issues
 
+* Q La nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando
 * Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp
 * Nuevo Boss añadido (prefabs/BossNew/Boss_Full)
 * **BOSS:**
