@@ -1,4 +1,10 @@
 ### Issues
+* Nueva Nave player añadida:
+    * Con nuevos colliders (En el parent) optimizado (2 cajas)
+    * con version destruible (Player_Spacecraft_D)
+    * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien)
+    * Con llama de disparo (PS_PlayerShoot) activarla al disparar
+    * Los proyectiles se tienen q crear exactamente donde esta el PS_PlayerShoot
 * Las balas enemigas se crean demasiado lejos del ojo
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
 * La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde)
