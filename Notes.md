@@ -6,8 +6,8 @@
     * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo
 * Nueva Nave player añadida:
     * Con nuevos colliders (En el parent) optimizado (2 cajas)
-    * con version destruible (Player_Spacecraft_D)
-    * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien)
+    * con version destruible (Player_Spacecraft_D) (Arreglado Francesc - Box Collider deshabilitado no responde a la necesidad -> Se propone volver con un meshCollider)
+    * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien) (Hecho Francesc)
     * Con llama de disparo (PS_PlayerShoot) activarla al disparar
     * Los proyectiles se tienen q crear exactamente donde esta el PS_PlayerShoot
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON
