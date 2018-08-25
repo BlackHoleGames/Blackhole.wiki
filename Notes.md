@@ -1,4 +1,9 @@
 ### Issues
+* Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
+    * Cambiar el viejo por el nuevo
+    * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara
+    * Ajustar de donde sale el disparo como con el player, desde el origen del sistema de particulas de Shoot
+    * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo
 * Nueva Nave player añadida:
     * Con nuevos colliders (En el parent) optimizado (2 cajas)
     * con version destruible (Player_Spacecraft_D)
