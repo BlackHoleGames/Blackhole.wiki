@@ -9,7 +9,7 @@
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF
 * Las balas enemigas se crean demasiado lejos del ojo
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
-* La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde)
+* La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde) (Creo que lo he arreglado, el timer de la timebomb iba con el delta time sin escalar, asi que cuando el juego va a x1.5 o x2 al sistema de partículas le da tiempo a dispararse otra vez y por eso salían dos)
 * Por cierto, costaria mucho q durante el Slowmo el player se moviera normal? (no es demasiado ventajoso si va tan despacio) tb le daría una invulnerable de 2s en el slowmo
 * Q La nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando
 * Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp
