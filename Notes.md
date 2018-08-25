@@ -7,6 +7,7 @@
     * Los proyectiles se tienen q crear exactamente donde esta el PS_PlayerShoot
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF
+* El laser del boss no se destruye cuando se muere el boss (arreglado)
 * Las balas enemigas se crean demasiado lejos del ojo
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
 * La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde) (Creo que lo he arreglado, el timer de la timebomb iba con el delta time sin escalar, asi que cuando el juego va a x1.5 o x2 al sistema de partículas le da tiempo a dispararse otra vez y por eso salían dos)
