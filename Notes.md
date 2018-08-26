@@ -1,4 +1,5 @@
 ### Issues
+* Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
     * Cambiar el viejo por el nuevo
     * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara
