@@ -10,7 +10,7 @@
     * Con nuevos colliders (En el parent) optimizado (2 cajas)
     * con version destruible (Player_Spacecraft_D) (Arreglado Francesc - Box Collider deshabilitado no responde a la necesidad -> Se propone volver con un meshCollider)
     * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien) (Hecho Francesc)
-    * Con llama de disparo (PS_PlayerShoot) activarla al disparar
+    * Con llama de disparo (PS_PlayerShoot) activarla al disparar (Hecho Francesc)
     * Los proyectiles se tienen q crear exactamente donde esta el PS_PlayerShoot
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON (Hecho Francesc)
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF (Hecho Francesc)
