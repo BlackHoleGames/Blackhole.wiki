@@ -12,8 +12,8 @@
     * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien) (Hecho Francesc)
     * Con llama de disparo (PS_PlayerShoot) activarla al disparar
     * Los proyectiles se tienen q crear exactamente donde esta el PS_PlayerShoot
-    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON
-    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF
+    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON (Hecho Francesc)
+    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF (Hecho Francesc)
 * El laser del boss no se destruye cuando se muere el boss (arreglado)
 * Las balas enemigas se crean demasiado lejos del ojo
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
