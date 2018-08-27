@@ -1,6 +1,7 @@
 ### Issues
 * si buscas un poco hay colliders invisibles en emdio de la pantalla durante el time warp q paran las balas
 * si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher
+* Tb me ha pasado el anterior durante el miniboss y la estructura nunca ha venido hacia mi
 * Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
