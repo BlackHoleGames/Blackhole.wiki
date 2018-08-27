@@ -1,4 +1,5 @@
 ### Issues
+* Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
     * Cambiar el viejo por el nuevo
