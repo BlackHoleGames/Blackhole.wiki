@@ -45,7 +45,7 @@
 * Los weakpoints, en vez de hundirse, cuando se les quita la vida, se le pone material_OFF, si pasados 6 seg no estan los dos weakpoints muertos, empieza a parpadear (se pone en mat_Flick), si pasado 4 seg mas no estan los dos muertos, vuelve a mat_ON y hay q volverlo a matar (cambiado)
 * Las balas de los cañones mas lentas pero más a menudo, y q no disparen todos a la vez
 * El ojo del boss mira al player y dispara charged shot (escalado en 2)
-
+* Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos.
 * Los snipers no dejan restos ni burbujas y deberian (hecho)
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba (arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever
