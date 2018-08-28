@@ -3,8 +3,8 @@
     * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio)
     
 * Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota
-* si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas
-* si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher
+* si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas (he encontrado en el miniboss un collider por ahi que daba por saco, pero es el único)
+* si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher (he cambiado los stage finisher, van por posicion y no por colision, ahora es mas fácil y seguro que terminan este como este el jugador)
 * Tb me ha pasado el anterior durante el miniboss y la estructura nunca ha venido hacia mi
 * Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
