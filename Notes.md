@@ -1,6 +1,9 @@
 ### Issues
+* Nueva escena para pantalla de titulo
+    * hay q hacer rotar el objeto EarthPivot en el eje de la Y (muy despacio)
+    
 * Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota
-* si buscas un poco hay colliders invisibles en emdio de la pantalla durante el time warp q paran las balas
+* si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas
 * si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher
 * Tb me ha pasado el anterior durante el miniboss y la estructura nunca ha venido hacia mi
 * Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
