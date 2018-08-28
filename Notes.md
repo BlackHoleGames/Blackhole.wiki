@@ -6,10 +6,11 @@
 * Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
-    * Cambiar el viejo por el nuevo
-    * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara
-    * Ajustar de donde sale el disparo como con el player, desde el origen del sistema de particulas de Shoot
-    * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo
+    * Cambiar el viejo por el nuevo (hecho francesc)
+    * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara(hecho francesc)
+    * Ajustar de donde sale el disparo como con el player, desde el origen del sistema de particulas de Shoot (En revisión Francesc)
+    * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo(hecho francesc)
+    * La rotación de los enemigos se debe ajustar por código. El startRotation o derivados del multiplier incrementa la angularidad impidiendo un control exacto de la rotación (En revisión francesc)
 * Nueva Nave player añadida:
     * Con nuevos colliders (En el parent) optimizado (2 cajas)
     * con version destruible (Player_Spacecraft_D) (Arreglado Francesc - Box Collider deshabilitado no responde a la necesidad -> Se propone volver con un meshCollider)
