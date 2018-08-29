@@ -1,6 +1,6 @@
 ### Issues
 * Nueva escena para pantalla de titulo
-    * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio)
+    * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) (Hecho Francesc)
     
 * Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota
 * si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas (he encontrado en el miniboss un collider por ahi que daba por saco, pero es el único)
