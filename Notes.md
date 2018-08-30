@@ -1,4 +1,5 @@
 ### Issues
+* En los reactores la explosion aparece dos veces cuando la GTL > 1 **(arreglado)**
 * Nueva escena para pantalla de titulo
     * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) **(Hecho Francesc)**
     
@@ -42,7 +43,7 @@
      * xyz(0/-1.04/-32.29) Posicion min Z   fase cabeza
      * xyz(-3.25/-1.04/-28.93) Posicion max izq fase cabeza
      * xyz(3.25/-1.04/-28.93) Posicion max der fase cabeza
-* Al explotar los reactores se borra el "regular" y se activa el _D (con rotacion 0-360 random para variedad en Z) (done)
+* Al explotar los reactores se borra el "regular" y se activa el _D (con rotacion 0-360 random para variedad en Z) **(arreglado)**
 * Los weakpoints, en vez de hundirse, cuando se les quita la vida, se le pone material_OFF, si pasados 6 seg no estan los dos weakpoints muertos, empieza a parpadear (se pone en mat_Flick), si pasado 4 seg mas no estan los dos muertos, vuelve a mat_ON y hay q volverlo a matar **(cambiado)**
 * Las balas de los cañones mas lentas pero más a menudo, y q no disparen todos a la vez
 * El ojo del boss mira al player y dispara charged shot **(escalado en 2)**
