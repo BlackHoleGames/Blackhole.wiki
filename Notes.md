@@ -7,7 +7,7 @@
 * si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas **(he encontrado en el miniboss un collider por ahi que daba por saco, pero es el único)**
 * si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher **(he cambiado los stage finisher, van por posicion y no por colision, ahora es mas fácil y seguro que terminan este como este el jugador)**
 * Tb me ha pasado el anterior durante el miniboss y la estructura nunca ha venido hacia mi
-* Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves
+* Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves **(arreglado)**
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
     * Cambiar el viejo por el nuevo **(hecho francesc)**
@@ -50,7 +50,7 @@
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos.
 * Los snipers no dejan restos ni burbujas y deberian **(hecho)**
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba (arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)
-* Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever (done)
+* Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever **(arreglado)**
 * El AlienSniper tenga la vida de un armored **(hecho francesc)**
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss) **(hecho)**
