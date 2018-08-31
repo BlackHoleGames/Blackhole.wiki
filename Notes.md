@@ -1,7 +1,7 @@
 ### Issues
 * Recarga de las x3 timebombs **(hecho francesc)**
     -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
-* UI **(hecho francesc)**
+* UI: 
     -Modificación de la barra energía **(hecho francesc)**
     -Contador de vidas **(hecho francesc)**
 * En los reactores la explosion aparece dos veces cuando la GTL > 1 **(arreglado)**
