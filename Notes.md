@@ -36,7 +36,7 @@
 * Por cierto, costaria mucho q durante el Slowmo el player se moviera normal? (no es demasiado ventajoso si va tan despacio) tb le daría una invulnerable de 2s en el slowmo **(standby)**
 * Q La nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando **(hecho)**
 * La cámara debe temblar cuando vibra. **(In progress)**
-* Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp (se desactiva 1 segundo despues de que el timewarp haya empezado? o 1 segundo despues que el timewarp ha terminado? **Esta hecho para desaparecer 1 segundo despues de que empieze el timewarp(más el tiempo en el que gira la camara sino se desactiva y no ves nada) pero no se ve nada)**
+* Nuevo fondo de estellas (ParticleSystems/PS_TimeWarpBackground), activar en TimeWarp, desactivar 1s despues de TimeWarp (se desactiva 1 segundo despues de que el timewarp haya empezado? o 1 segundo despues que el timewarp ha terminado? **Esta hecho para desaparecer 1 segundo despues de que empieze el timewarp(más el tiempo en el que gira la camara sino se desactiva y no ves nada) pero no se ve nada)** **(arreglado)**
 * Nuevo Boss añadido (prefabs/BossNew/Boss_Full)
 * **BOSS:**
      * xyz(0/3.7/16.87) Posicion inicial fase reactores (y max en z)
@@ -50,7 +50,7 @@
      * xyz(-3.25/-1.04/-28.93) Posicion max izq fase cabeza
      * xyz(3.25/-1.04/-28.93) Posicion max der fase cabeza
 * Al explotar los reactores se borra el "regular" y se activa el _D (con rotacion 0-360 random para variedad en Z) **(arreglado)**
-* Los weakpoints, en vez de hundirse, cuando se les quita la vida, se le pone material_OFF, si pasados 6 seg no estan los dos weakpoints muertos, empieza a parpadear (se pone en mat_Flick), si pasado 4 seg mas no estan los dos muertos, vuelve a mat_ON y hay q volverlo a matar **(cambiado)**
+* Los weakpoints, en vez de hundirse, cuando se les quita la vida, se le pone material_OFF, si pasados 6 seg no estan los dos weakpoints muertos, empieza a parpadear (se pone en mat_Flick), si pasado 4 seg mas no estan los dos muertos, vuelve a mat_ON y hay q volverlo a matar **(cambiado, arreglado el flicker de los weakpoints y el parpadeo antes de volver a la vida)**
 * Las balas de los cañones mas lentas pero más a menudo, y q no disparen todos a la vez **(hecho)**
 * El ojo del boss mira al player y dispara charged shot **(escalado en 2)**
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos.
