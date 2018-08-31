@@ -1,4 +1,9 @@
 ### Issues
+* Recarga de las x3 timebombs **(hecho francesc)**
+    -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
+* UI **(hecho francesc)**
+    -Modificación de la barra energía **(hecho francesc)**
+    -Contador de vidas **(hecho francesc)**
 * En los reactores la explosion aparece dos veces cuando la GTL > 1 **(arreglado)**
 * Nueva escena para pantalla de titulo
     * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) **(Hecho Francesc)**
@@ -68,7 +73,7 @@
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)**(hecho Francesc)**
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25) **(hecho)**
-* Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert**(hecho francesc)**
+* Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert **(hecho francesc)**
 
 
 
