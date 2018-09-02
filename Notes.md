@@ -52,7 +52,7 @@
 * Al explotar los reactores se borra el "regular" y se activa el _D (con rotacion 0-360 random para variedad en Z) **(arreglado)**
 * Los weakpoints, en vez de hundirse, cuando se les quita la vida, se le pone material_OFF, si pasados 6 seg no estan los dos weakpoints muertos, empieza a parpadear (se pone en mat_Flick), si pasado 4 seg mas no estan los dos muertos, vuelve a mat_ON y hay q volverlo a matar **(cambiado, arreglado el flicker de los weakpoints y el parpadeo antes de volver a la vida)**
 * Las balas de los cañones mas lentas pero más a menudo, y q no disparen todos a la vez **(hecho)**
-* El ojo del boss mira al player y dispara charged shot **(escalado en 2)**
+* El ojo del boss mira al player y dispara charged shot **(escalado en 2)** **(hecho)**
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos.
 * Los snipers no dejan restos ni burbujas y deberian **(hecho)**
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba **(arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)**
@@ -64,7 +64,7 @@
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira **(lo he probado y no me lo hace)**
 * En el Boss cuando metes las capsulas verdes en la fase 2, una vez metidas q no vuelvan a salir (y no salen, puedes ver que se vuelven purpura y ya no se mueven si las derrotas) **Yo no se si se vuelven purpura porque se quedan dentro, pero me vuelven a salir y no puedo pasar de esa fase** **(Ok ya se porque, modifique las capsulas del boss en la escena de test no aquí)**
 * Activar TimeWarpEffect durante los TimeWarps (hecho) **A mi no me sale en ninguno de los dos** **(arreglado, antes estaba puesto el efecto, no se si se ha sobreescrito algo, pero ya esta de vuelta)**
-* El alienSniper no se debe ir sin disparar dos veces y no se debe ir a medio disparo (done)
+* El alienSniper no se debe ir sin disparar dos veces y no se debe ir a medio disparo **(done)**
 * Las AlienSniperWings (orejitas) del AlienSniper se escalan de 0,5 a 1 al iniciar ChargedShot, Se escalan a 0,5 en 0,5s al terminar el ChargedShot (segundo 4) **Las orejitas tb deberian salir de golpe al iniciarse la secuencia de disparo**  *<- no entiendo, las orejas salen* **Las orejillas del AlienSniper deberian salir de golpe, en medio segundo y esconderse igual, justo al empezar a cargar y justo despues de acabar el rayo** **(ok, pensaba que salian durante los 2 segundos de charge, ya esta cambiado)**
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** **(Cambiado a 0,5)**
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** **(Cambiado a 0,5)**
