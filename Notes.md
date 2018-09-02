@@ -1,4 +1,5 @@
 ### Issues
+* Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar.
 * Necesitamos una nueva explosión para los proyectiles que van orientados para que no se note tanto que desaparecen de sopetón, por ahora tienen la explosión de los enemigos pero las partículas de humo son enormes aun escalando la explosión.
 * Recarga de las x3 timebombs **(hecho francesc)**
     -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
