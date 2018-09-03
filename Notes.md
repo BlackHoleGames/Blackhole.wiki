@@ -32,7 +32,7 @@
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON **(Hecho Francesc)**
     * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF **(Hecho Francesc)**
 * El laser del boss no se destruye cuando se muere el boss **(arreglado)**
-* Las balas enemigas se crean demasiado lejos del ojo
+* Las balas enemigas se crean demasiado lejos del ojo **(creo que arreglado al poner el sistema de partículas)**
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
 * La TimeBomb se dispara dos veces (la q toca y otra mas donde la hiciste un seg mas tarde) **(Creo que lo he arreglado, el timer de la timebomb iba con el delta time sin escalar, asi que cuando el juego va a x1.5 o x2 al sistema de partículas se reproducía el doble de rápido y le daba tiempo a dispararse otra vez y por eso salían dos)**
 * Por cierto, costaria mucho q durante el Slowmo el player se moviera normal? (no es demasiado ventajoso si va tan despacio) tb le daría una invulnerable de 2s en el slowmo **(standby)**
@@ -60,7 +60,7 @@
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba **(arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)**
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever **(arreglado)**
 * El AlienSniper tenga la vida de un armored **(hecho francesc)**
-* Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros
+* Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros **(hecho)**
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss) **(hecho)**
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random) **(hecho)**
 * Si el jugador tarda mas de 10s en matar el ojo del miniboss durante el TimeWarp, el ojo se pira **(lo he probado y no me lo hace)**
