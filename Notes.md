@@ -1,6 +1,7 @@
 ### Issues
+* Se arregla el shake durante stage enemies **(hecho francesc)**
 * Añadir oleada de kamikazes **(hecho)**
-* Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar.
+* Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar. **(hecho francesc añadimos más tiempo de invulnerabilidad)**
 * Necesitamos una nueva explosión para los proyectiles que van orientados para que no se note tanto que desaparecen de sopetón, por ahora tienen la explosión de los enemigos pero las partículas de humo son enormes aun escalando la explosión. **(he puesto el sistema de partículas de hit)**
 * Recarga de las x3 timebombs **(hecho francesc)**
     -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
@@ -10,7 +11,7 @@
 * En los reactores la explosion aparece dos veces cuando la GTL > 1 **(arreglado)**
 * Nueva escena para pantalla de titulo
     * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) **(Hecho Francesc)**
-    
+    * Añadimos nuevas screens del planet cuando va navegando por el mapa **(Hecho Francesc)**
 * Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota **(Hecho Francesc)**
 * si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas **(he encontrado en el miniboss un collider por ahi que daba por saco, pero es el único)**
 * si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher **(he cambiado los stage finisher, van por posicion y no por colision, ahora es mas fácil y seguro que terminan este como este el jugador)**
