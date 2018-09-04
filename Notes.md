@@ -1,4 +1,14 @@
 ### Issues
+
+* Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante
+* las TimeBomb se tienen q recargar de forma independiente no una y despues otra
+* A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
+* el camera shacke es un infierno xd (demasiado bruto, demasiado rato y muchas veces enfoca otro sitio)
+* los ghost dejan de verse a veces
+
+
+***
+
 * Se arregla el shake durante stage enemies **(hecho francesc)**
 * Añadir oleada de kamikazes **(hecho)**
 * Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar. **(hecho francesc añadimos más tiempo de invulnerabilidad)**
