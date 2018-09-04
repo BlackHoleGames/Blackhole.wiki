@@ -1,5 +1,6 @@
 ### Issues
 
+* q al dejar de sacar fuego los reacotres del boss no les puedas dar, (solo al encenderse o durante)
 * el ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante
 * las TimeBomb se tienen q recargar de forma independiente no una y despues otra
