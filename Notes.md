@@ -1,5 +1,6 @@
 ### Issues
 
+* el ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante
 * las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
