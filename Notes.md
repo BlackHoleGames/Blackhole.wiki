@@ -1,12 +1,18 @@
+### Need for playtesting
+* Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto)
+* Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque)
+* Tecla para inmortalidad (el "0" por ejemplo)
+
 ### Issues
 
-* q al dejar de sacar fuego los reacotres del boss no les puedas dar, (solo al encenderse o durante)
-* el ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores
+* El Juego empieza con la camara cenital, borradla. No la usaremos nunca 
+* Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante)
+* El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante
-* las TimeBomb se tienen q recargar de forma independiente no una y despues otra
+* Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
-* el camera shacke es un infierno xd (demasiado bruto, demasiado rato y muchas veces enfoca otro sitio)
-* los ghost dejan de verse a veces
+* El camera shacke es un infierno xd (demasiado bruto, demasiado rato y muchas veces enfoca otro sitio)
+* Los ghost dejan de verse a veces
 
 
 ***
