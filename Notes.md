@@ -2,6 +2,7 @@
 * Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto)
 * Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque)
 * Tecla para inmortalidad (el "0" por ejemplo)
+* Recolocar al jugador cuando hay cambios de camara
 
 ### Issues
 
@@ -11,7 +12,7 @@
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo)
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
-* El camera shacke es un infierno xd (demasiado bruto, demasiado rato y muchas veces enfoca otro sitio)
+* El camera shacke es un infierno xd (demasiado bruto, demasiado rato y muchas veces enfoca otro sitio), que sea un player shake y q dure unos 0,3 seg no mas.
 * Los ghost dejan de verse a veces
 
 
