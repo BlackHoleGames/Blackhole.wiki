@@ -3,7 +3,7 @@
 * Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque)
 * Tecla para inmortalidad (el "0" por ejemplo)
 * Recolocar al jugador cuando hay cambios de camara
-* boton skip en el briefing
+* boton skip en el briefing (Hecho Francesc)
 
 ### Issues
 
