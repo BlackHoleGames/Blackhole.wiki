@@ -1,6 +1,6 @@
 ### Need for playtesting
 * Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto) **(lo de hacer "tocar el - otra vez" es un percal , es mas ya hay teclas para pasar entre stages que son la "L" y la "P")**
-* Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque) **(hecho, pero hay un pequeño error, no es grave pero lo solucionaré)**
+* Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque) **(hecho)**
 * Tecla para inmortalidad (el "0" por ejemplo) **(hecho)**
 * Recolocar al jugador cuando hay cambios de camara
 * boton skip en el briefing (Hecho Francesc)
