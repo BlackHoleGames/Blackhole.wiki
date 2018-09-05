@@ -49,10 +49,8 @@
 * Los disparos cargados **deben** afectarse x la time bomb (arreglado)
 * Enemigo q recibe un impacto (y lo daña) y se pone material rojo, que dure un poco mas, el doble o el triple que casi no se percibe (arreglado, ahora va con una variable por si quieres ajustar el tiempo que dura el material de "hit")
 * Las Time Bubbles que se muevan mas despacio, 1/2 o incluso menos (podrian ser ralentizables por las Time Bomb?) (arreglado)
-
 * Todos los destruibles rotan random antes de explotar en Z de 0 a 360 (variedad) (hecho)
 * La luz roja de ChargedShot creceen intensity de 0 a 30 del segundo 0 al 2, luego salta a 60 y se queda ahi del 2 al 4, luego salta a 30 y baja hasta 0 de 4 a 4,5 (hecho, revisadlo porfa)
-
 * TimeBomb final acabada, esta en prefabs/TimeBomb (Cambiar por la anterior) (hecho)
 * New TimeBubble added (prefabs/Timebubble): Al tocarla el jugador se destruye la regular y se activa la TimeBubbleCatched, destruir todo el prefab 1s despues (q le de tiempo a explotar a la burbuja) (hecho, se destruye cuando se termina de explotar la burbuja, que el sistema de particulas te avisa de cuando termina)
 * El ChargedShot no deberia disparar (ni empezar a disparar) hasta q los aliens esten parados en pantalla (hecho)
@@ -60,39 +58,14 @@
 * Ya hay bala enemiga final, sustituirla por la vieja (prefabs/EnemyProjectiles/EnemyBasicProjectile New)(hecho)
 * Cambiar el prefab de explosion de enemigos por el nuevo rojo (hecho)
 * Ya hay Sistema de particulas para cuando las balas del player impactan (ParticleSystems/PS_ProjectileHit) (añadido)
-
-* Se arregla el shake durante stage enemies **(hecho francesc)**
 * Añadir oleada de kamikazes **(hecho)**
-* Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar. **(hecho francesc añadimos más tiempo de invulnerabilidad)**
 * Necesitamos una nueva explosión para los proyectiles que van orientados para que no se note tanto que desaparecen de sopetón, por ahora tienen la explosión de los enemigos pero las partículas de humo son enormes aun escalando la explosión. **(he puesto el sistema de partículas de hit)**
-* Recarga de las x3 timebombs **(hecho francesc)**
-    -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
-* UI: 
-    -Modificación de la barra energía **(hecho francesc)**
-    -Contador de vidas **(hecho francesc)**
 * En los reactores la explosion aparece dos veces cuando la GTL > 1 **(arreglado)**
-* Nueva escena para pantalla de titulo
-    * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) **(Hecho Francesc)**
-    * Añadimos nuevas screens del planet cuando va navegando por el mapa **(Hecho Francesc)**
-* Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota **(Hecho Francesc)**
 * si buscas un poco hay colliders invisibles en medio de la pantalla durante el time warp q paran las balas **(he encontrado en el miniboss un collider por ahi que daba por saco, pero es el único)**
 * si estas muerto (a trozos) al final del meteor time warp no activas el StageFinisher **(he cambiado los stage finisher, van por posicion y no por colision, ahora es mas fácil y seguro que terminan este como este el jugador)**
 * Tb me ha pasado el anterior durante el miniboss y la estructura nunca ha venido hacia mi
 * Cuando los reactores del boss reciben impactos del jugador se tienen q poner en todo rojo como las naves **(arreglado)**
 * Nuevo prefab del proyectil enemigo con FX de impacto (PS_EnemyBasicProjectileHit) desactivado. Borrar el "regular" al impactar y activar PS_EnemyBasicProjectileHit, borrar despues de 0,5s todo el obj **(hecho)**
-* Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
-    * Cambiar el viejo por el nuevo **(hecho francesc)**
-    * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara **(hecho francesc)**
-    * Ajustar de donde sale el disparo como con el player, desde el origen del sistema de particulas de Shoot ** (En revisión Francesc)**
-    * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo **(hecho francesc)**
-    * La rotación de los enemigos se debe ajustar por código. El startRotation o derivados del multiplier incrementa la angularidad impidiendo un control exacto de la rotación **(En revisión francesc)**
-* Nueva Nave player añadida:
-    * Con nuevos colliders (En el parent) optimizado **(2 cajas)**
-    * con version destruible (Player_Spacecraft_D) **(Arreglado Francesc - Box Collider deshabilitado no responde a la necesidad -> Se propone volver con un meshCollider)**
-    * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien) **(Hecho Francesc)**
-    * Con llama de disparo (PS_PlayerShoot) activarla al disparar **(Hecho Francesc)**
-    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON **(Hecho Francesc)**
-    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF **(Hecho Francesc)**
 * El laser del boss no se destruye cuando se muere el boss **(arreglado)**
 * Las balas enemigas se crean demasiado lejos del ojo **(creo que arreglado al poner el sistema de partículas)**
 * Nueva particula para los disparos de los aliens, cada vez q dispara hay q crear una en el punto 0,0,0 del alien (Particle systems/PS_EnemyShoot) //Must scale for bigger enemies
@@ -117,7 +90,6 @@
 * Los snipers no dejan restos ni burbujas y deberian **(hecho)**
 * Al explotar los ojos de los restos de alien sale la explosion desplazada, antes no pasaba **(arreglado, la posicion del prefab explosion red estaba desplazada ahora esta en el 0,0,0)**
 * Al empezar en partes adelantadas en el manager, se deberian destruir los Los meteorStorm en parte porque si no se queda ahi forever **(arreglado)**
-* El AlienSniper tenga la vida de un armored **(hecho francesc)**
 * Poner una primera parte con algunos enemigos en el espacio antes del la tormenta de meteoros **(hecho)**
 * La estructura gigante tiene q aparecer justo cuando "muere" el cuerpo del miniboss para q al entrar en TimeWarp ya esté ahí. (La estructura no se mueve hasta q muere el miniboss) **(hecho)**
 * El ojo del miniboss q dispare el ChargedShot cada 4-6s (random) **(hecho)**
@@ -128,13 +100,42 @@
 * Al terminar Meteor TimeWarp (con delay de 0,2s) Activar 2d MeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** **(Cambiado a 0,5)**
 * Al entrar en TimeWarp miniboss (con delay de 0,2s) Borrar 2d MeteorStorm y crear EndMeteorStorm (hecho) **Q sea 0,5s q se nos ve el truco** **(Cambiado a 0,5)**
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random) **(hecho, revisad si se ajusta a lo que buscais)**
+* Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
+* Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25) **(hecho)**
+
+***
+
+### Arreglado (Buen trabajo Francesc)
+
+* Se arregla el shake durante stage enemies **(hecho francesc)**
+* Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar. **(hecho francesc añadimos más tiempo de invulnerabilidad)**
+* Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
+    * Cambiar el viejo por el nuevo **(hecho francesc)**
+    * Tiene su propio efecto de disparo (clonado del player). Q se active cuando dispara **(hecho francesc)**
+    * Ajustar de donde sale el disparo como con el player, desde el origen del sistema de particulas de Shoot ** (En revisión Francesc)**
+    * Tiene version destruible: Cuando se tienen q eliminar en vez de eso se desactiva el "regular" y se activa el _D, 1s despues se borra todo **(hecho francesc)**
+    * La rotación de los enemigos se debe ajustar por código. El startRotation o derivados del multiplier incrementa la angularidad impidiendo un control exacto de la rotación **(En revisión francesc)**
+* Recarga de las x3 timebombs **(hecho francesc)**
+    -Aparición nuevas timebombs en función de la zona: Después del Meteor//Aparición del miniboss **(hecho francesc)**
+* UI: 
+    -Modificación de la barra energía **(hecho francesc)**
+    -Contador de vidas **(hecho francesc)**
+* Nueva Nave player añadida:
+    * Con nuevos colliders (En el parent) optimizado **(2 cajas)**
+    * con version destruible (Player_Spacecraft_D) **(Arreglado Francesc - Box Collider deshabilitado no responde a la necesidad -> Se propone volver con un meshCollider)**
+    * Justo al activar la version destruible eliminar el objeto Impulso (es una esfera invisible para hacer q los trozos se muevan bien) **(Hecho Francesc)**
+    * Con llama de disparo (PS_PlayerShoot) activarla al disparar **(Hecho Francesc)**
+    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombs por el OFF y despues volverlo al ON **(Hecho Francesc)**
+    * Al tirar una bomba durante 0,2s cambiar el material del Player_Spacecraft/TimeBombsPanel por el ON y despues volverlo al OFF **(Hecho Francesc)**
+* Nueva escena para pantalla de titulo
+    * hay q hacer rotar el objeto EarthPivot en el eje local de la Y (muy despacio) **(Hecho Francesc)**
+    * Añadimos nuevas screens del planet cuando va navegando por el mapa **(Hecho Francesc)**
+* Si el jugador recibe el segundo impacto durante el alert mode y no tiene suficiente vida para sobrevivir no se entra en slow motion y el jugador explota **(Hecho Francesc)**
 * La primera mitad del tiempo de los trozos es con el material flick, la segunda es con el Off (se quedan sin luz)**(hecho Francesc)**
 * q el material flick vibre el doble de rapido (hecho) **Se quedan encendidos al final, el ultimo material tiene q ser el OFF para q parezca q se han quedado sin energia y ahora mismo se queda el On** **(hecho Francesc)**
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)**(hecho Francesc)**
-* Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
-* Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25) **(hecho)**
 * Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert **(hecho francesc)**
-
+* El AlienSniper tenga la vida de un armored **(hecho francesc)**
 
 ***
 
