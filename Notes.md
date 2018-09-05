@@ -10,7 +10,7 @@
 * Volver a hacer un prefab nuevo de la tierra
 
 
-* El Juego empieza con la camara cenital, borradla. No la usaremos nunca 
+* El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
 * Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
 * El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores **(hecho)**
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo)
