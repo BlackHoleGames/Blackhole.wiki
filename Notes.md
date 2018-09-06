@@ -6,10 +6,9 @@
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
+* Francesc, como ves poner UI shacking¿?
 * Quitar el humo de las explosiones
 * Volver a hacer un prefab nuevo de la tierra
-
-
 * El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
 * Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
 * El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores **(hecho)**
