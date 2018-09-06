@@ -4,6 +4,10 @@
 * When PLAY button is pressed the word flickers
 * When QUIT button is pressed the player has to confirm (Yes or No)
 
+Sample:
+
+![](https://image.ibb.co/duLGUe/Positions_Sample.png)
+
 ### Fonts: 
 * Title Screen Menu: Airstrike by Iconian Fonts
 * In-Game: Checkbook by Allen R. Walden
