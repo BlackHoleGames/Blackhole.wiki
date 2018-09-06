@@ -1,5 +1,11 @@
+### Title Screen Menu
+* Ref: [Gradius (NES)](https://www.youtube.com/watch?v=xKnT_XQsFyU)
+* Spacecraft cursor
+* When  button pressed the word flickers
+
 ### Fonts: 
-* Main title: [PROMETHEUS font — Created in 2011 by SpideRaYsfoNtS](http://www.fontspace.com/spideraysfonts/prometheus)
+* Title Screen Menu: Airstrike by Iconian Fonts
+* In-Game: Checkbook by Allen R. Walden
 
 ### HUD Elements:
 * Lifes
