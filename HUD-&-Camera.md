@@ -1,6 +1,6 @@
 ### Title Screen Menu
 * Ref: [Gradius (NES)](https://www.youtube.com/watch?v=xKnT_XQsFyU)
-* Spacecraft cursor
+* Spacecraft image is cursor
 * When  button pressed the word flickers
 
 ### Fonts: 
