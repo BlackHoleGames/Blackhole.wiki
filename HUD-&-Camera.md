@@ -6,7 +6,7 @@
 
 Sample:
 
-![](https://image.ibb.co/duLGUe/Positions_Sample.png)
+![](https://image.ibb.co/nzMn2z/Positions_Sample.png)
 
 ### Fonts: 
 * Title Screen Menu: Airstrike by Iconian Fonts
