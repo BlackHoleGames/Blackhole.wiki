@@ -6,6 +6,7 @@
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
+* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * Francesc, como ves poner UI shacking¿?
 * Quitar el humo de las explosiones
 * Volver a hacer un prefab nuevo de la tierra
