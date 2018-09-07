@@ -2,7 +2,7 @@
 * Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto) **(lo de hacer "tocar el - otra vez" es un percal , es mas ya hay teclas para pasar entre stages que son la "L" y la "P")**
 * Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque) **(hecho)**
 * Tecla para inmortalidad (el "0" por ejemplo) **(hecho)**
-* Recolocar al jugador cuando hay cambios de camara
+* Recolocar al jugador cuando hay cambios de camara **(hecho)**
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
@@ -10,7 +10,7 @@
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * Francesc, como ves poner UI shacking¿?
-* Quitar el humo de las explosiones
+* Quitar el humo de las explosiones **(hecho, los dos)**
 * Volver a hacer un prefab nuevo de la tierra
 * El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
 * Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
