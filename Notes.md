@@ -6,6 +6,8 @@
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
+* Los ghost disparan la mitad de veces que el jugador
+* Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * Francesc, como ves poner UI shacking¿?
 * Quitar el humo de las explosiones
