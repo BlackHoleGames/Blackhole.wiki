@@ -6,6 +6,7 @@
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
+* Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
