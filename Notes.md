@@ -6,6 +6,7 @@
 * boton skip en el briefing (Hecho Francesc)
 
 ### Issues
+* Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
 * Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
