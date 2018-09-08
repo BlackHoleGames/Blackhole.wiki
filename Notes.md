@@ -14,7 +14,7 @@
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
-* Francesc, como ves poner UI shacking¿? (Esta ya resuelto voy a subirlo más)
+* Francesc, como ves poner UI shacking¿? **(Esta resuelto he incrementado el rango de movimiento hecho)**
 * Quitar el humo de las explosiones **(hecho, los dos)**
 * Volver a hacer un prefab nuevo de la tierra
 * El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
