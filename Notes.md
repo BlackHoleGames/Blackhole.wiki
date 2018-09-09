@@ -1,10 +1,3 @@
-### Need for playtesting
-* Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto) **(lo de hacer "tocar el - otra vez" es un percal , es mas ya hay teclas para pasar entre stages que son la "L" y la "P")**
-* Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque) **(hecho)**
-* Tecla para inmortalidad (el "0" por ejemplo) **(hecho)**
-* Recolocar al jugador cuando hay cambios de camara **(hecho)**
-* boton skip en el briefing (Hecho Francesc)
-
 ### Issues
 * Poner la BlueExplosion al player (y quitar el humo)
 * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hya q subir la GTL cada 5s, y q tenga una invulnerable de 2s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
@@ -143,6 +136,15 @@
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)**(hecho Francesc)**
 * Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert **(hecho francesc)**
 * El AlienSniper tenga la vida de un armored **(hecho francesc)**
+
+***
+
+### Need for playtesting (Done)
+* Una tecla para avanzar por los puntos del juego o retroceder (el + y el - del teclado numerico por ejemplo, q si le das al - reinicies el actual y si le vuelves a dar vayas al anterior punto) **(lo de hacer "tocar el - otra vez" es un percal , es mas ya hay teclas para pasar entre stages que son la "L" y la "P")**
+* Que con el 1, y 3 se pueda elegir velocidad (y salgan los ghost o se vayan segun toque) **(hecho)**
+* Tecla para inmortalidad (el "0" por ejemplo) **(hecho)**
+* Recolocar al jugador cuando hay cambios de camara **(hecho)**
+* boton skip en el briefing (Hecho Francesc)
 
 ***
 
