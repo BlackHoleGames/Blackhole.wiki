@@ -1,4 +1,5 @@
 ### Issues
+* Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo
 * Poner la BlueExplosion al player (y quitar el humo)
 * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hya q subir la GTL cada 5s, y q tenga una invulnerable de 2s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
