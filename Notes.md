@@ -1,4 +1,5 @@
 ### Issues
+* Somos conscientes de que en los records hay 3 iniciales, se puede poenr el nombre despues de entrar en el top 5?
 * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo
 * Poner la BlueExplosion al player (y quitar el humo)
 * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hya q subir la GTL cada 5s, y q tenga una invulnerable de 2s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
