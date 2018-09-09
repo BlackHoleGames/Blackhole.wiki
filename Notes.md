@@ -7,12 +7,7 @@
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
-* Francesc, como ves poner UI shacking¿? **(Esta resuelto he incrementado el rango de movimiento hecho)**
-* Quitar el humo de las explosiones **(hecho, los dos)**
 * Volver a hacer un prefab nuevo de la tierra
-* El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
-* Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
-* El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores **(hecho)**
 * Falta una invulnerable para el player de 2 o 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo)
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
@@ -21,13 +16,9 @@
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
 
-
-
-
-
 ***
 
-### Arreglado (Grande Max)
+### Arreglado (Buen trabajo equipo de Programmers)
 * Las balas que han sido ralentizadas por la timebomb ya no pueden volver a serlo (y deberian) (arreglado)
 * Si estabas manteniendo el disparo al spawnear un ghost , este no dispara hasta q lo sueltas y le vuelves a dar (arreglado)
 * si solo haces click en el disparo no dispara (arreglado)
@@ -102,11 +93,8 @@
 * q los trozos exploten en un tiempo random entre 1-2 seg (El ojo sin random) **(hecho, revisad si se ajusta a lo que buscais)**
 * Ya hay FX para el impacto de las balas del player (ParticleSystems/PS_ProjectileHit). Only needs position (xyz). Can be deleted in 0.2s (hecho) **se podria acercar la posicion en el eje q va hacia el jugador un poco (media unidad) es q en TimeWarp al disparar a los meteoritos a veces se queda el efecto dentro y no se ve (solo en timewarp)**
 * Escalar las explosiones enemigas (Miniboss x2, Armored x1, peques y ojos x0,5, trozos, x0,25) **(hecho)**
-
-***
-
-### Arreglado (Buen trabajo Francesc)
-
+* Francesc, como ves poner UI shacking¿? **(Esta resuelto he incrementado el rango de movimiento hecho)**
+* Quitar el humo de las explosiones **(hecho, los dos)**
 * Se arregla el shake durante stage enemies **(hecho francesc)**
 * Añadir tiempo de invulnerabilidad cuando el jugador "vuelve a la vida", ya que como no te puedes mover cualquier enemigo que dispare un proyectil dirigido a ti te va a volver a matar. **(hecho francesc añadimos más tiempo de invulnerabilidad)**
 * Nuevo TimeGhost (prefabs/TimeGhost/TimeGhostFull):
@@ -136,6 +124,9 @@
 * Todos los trozos (no solo el ojo) tienen q vibrar (material flick) y luego apagarse (OFF)**(hecho Francesc)**
 * Nuevo Sistema de particulas para estado de Alerta, dura 3s como el estado, solo hay q activarlo cuando te pegan (o borrarlo si explota el player), esta dentro del manager, se llama PS_Alert **(hecho francesc)**
 * El AlienSniper tenga la vida de un armored **(hecho francesc)**
+* El Juego empieza con la camara cenital, borradla. No la usaremos nunca **(hecho)**
+* Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
+* El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores **(hecho)**
 
 ***
 
