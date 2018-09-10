@@ -4,10 +4,10 @@
     * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
     * Unos segundos (var publica) de pantalla en engro y el juego reaparece (fade to black) en la oscuridad total, en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
-* Somos conscientes de que en los records hay 3 iniciales, se puede poenr el nombre despues de entrar en el top 5?
+* Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
 * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo
 * Poner la BlueExplosion al player (y quitar el humo)
-* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hya q subir la GTL cada 5s, y q tenga una invulnerable de 2s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
+* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
 * Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
 * Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
