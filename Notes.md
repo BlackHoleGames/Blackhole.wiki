@@ -6,7 +6,7 @@
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
 * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo
-* Poner la BlueExplosion al player (y quitar el humo)
+* Poner la BlueExplosion al player (y quitar el humo) **(Hecho)**
 * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee)
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
