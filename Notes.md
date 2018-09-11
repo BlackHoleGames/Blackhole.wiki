@@ -2,7 +2,7 @@
 * Nuevo agujero negro
     * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
     * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
-    * Unos segundos (var publica) de pantalla en engro y el juego reaparece (fade to black) en la oscuridad total,**(Hecho a la espera de si es el punto exacto)** en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen 
+    * Unos segundos (var publica) de pantalla en negro y el juego reaparece (fade to black) en la oscuridad total,**(Hecho a la espera de si es el punto exacto)** en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen 
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
 
