@@ -28,7 +28,7 @@
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
 * Los ghost dejan de verse a veces
-* No habrá camera shacke, q la nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando **(work in progress)**
+* No habrá camera shacke, q la nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando **(Como en este caso no hay camera shake se hace casi impossible que los cambios no sean muy bruscos. El personaje si esta en movimiento pierde la posición y es imposible recuperar el orígen, si aún así se mueve es peor el brusco de la posición. Creo que la camera ya era un buen punto aquí esto complica exponencialmente el cálculo/bloqueo de movimiento personaje)**
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
 
