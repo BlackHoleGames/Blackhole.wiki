@@ -1,6 +1,6 @@
 ### Issues
 
-* Cuando explota el player no se elimina el sistema de particulas de alerta (pero bueno, ahora q no habra estado de alerta haré uno q no tenga bucle y ya estará arreglado) perooo, si nos matan muy seguido se destruye la nave en slow motion, eso no puede pasar, q al destruirse la nave siempre se elimine el slowmotion para q no de problemas (esto tb puede q se solucione al tener invulnerable despues de cada impacto). Se puede reproducir todo esto tirandose de cabeza y quedandote encima del primer bicho del juego si quereis verlo
+* El PS_Alert no se tiene q activar si el player muere, si no se ven las llamas del avion sin avion
 * Nuevo agujero negro
     * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
     * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
