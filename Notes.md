@@ -18,6 +18,7 @@ _* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowm
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * Volver a hacer un prefab nuevo de la tierra
+
 _* Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho se soluciona tb el tema del alert)**_
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
