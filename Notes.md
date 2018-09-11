@@ -1,6 +1,7 @@
 ### Issues
 
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
+* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * El PS_Alert no se tiene q activar si el player muere, si no se ven las llamas del avion sin avion
 * Nuevo agujero negro
     * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
@@ -19,7 +20,6 @@ _* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowm
 * Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
-* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * Volver a hacer un prefab nuevo de la tierra
 
 _* Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho se soluciona tb el tema del alert)**_
