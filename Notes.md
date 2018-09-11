@@ -12,10 +12,11 @@
 * Invulnerabilidad
     * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)**
     * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y   q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) 
-    * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo)
-**(Hecho - Notas)** 
+    * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho - Notas)** 
+
 **- La variable GTL (pública en CamSwitchable Player -> TimeManager -> "TimeToGTLIncrease" mira de hacer pruebas antes testeando para evitar modificar la escena continuamente)**
 **- Hay dos BoxColliders en CamSwitchablePlayer se deshabilitan los dos durante el proceso invulnerable**
+
 * Poner la BlueExplosion al player (y quitar el humo) **(Hecho)**
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
