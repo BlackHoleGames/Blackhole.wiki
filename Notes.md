@@ -2,7 +2,7 @@
 
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
-* El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion
+* El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
 * Nuevo agujero negro
     * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
     * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
