@@ -6,7 +6,7 @@
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
 
-_* Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo ** (Hecho) **_
+_* Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)**_
 * Poner la BlueExplosion al player (y quitar el humo) **(Hecho)**
 
 _* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) **(Hecho se soluciona tb el tema del alert falta test)**_
