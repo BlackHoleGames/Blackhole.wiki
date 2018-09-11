@@ -9,11 +9,14 @@
     * Unos segundos (var publica) de pantalla en negro y el juego reaparece (fade to black) en la oscuridad total,**(Hecho a la espera de si es el punto exacto)** en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen 
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
-
-_* Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)**_
+* Invulnerabilidad
+    * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)**
+    * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y   q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) 
+    * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo)
+**(Hecho - Notas)** 
+**- La variable GTL (pública en CamSwitchable Player -> TimeManager -> "TimeToGTLIncrease" mira de hacer pruebas antes testeando para evitar modificar la escena continuamente)**
+**- Hay dos BoxColliders en CamSwitchablePlayer se deshabilitan los dos durante el proceso invulnerable**
 * Poner la BlueExplosion al player (y quitar el humo) **(Hecho)**
-
-_* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) **(Hecho se soluciona tb el tema del alert falta test)**_
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
 * Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
@@ -21,8 +24,6 @@ _* Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowm
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Volver a hacer un prefab nuevo de la tierra
-
-_* Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho se soluciona tb el tema del alert)**_
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
 * Los ghost dejan de verse a veces
