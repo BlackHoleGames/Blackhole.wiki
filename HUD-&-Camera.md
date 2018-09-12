@@ -20,7 +20,7 @@ Sample:
 * GTL
 * GTL multiplier
 
-![](https://image.ibb.co/k6TVDz/HUD.jpg)
+![](https://image.ibb.co/nPdOpp/UIv2.png)
 
 ***
 
