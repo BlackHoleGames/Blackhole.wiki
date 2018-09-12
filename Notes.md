@@ -27,7 +27,7 @@
 **- La variable GTL (pública en CamSwitchable Player -> TimeManager -> "TimeToGTLIncrease" mira de hacer pruebas antes testeando para evitar modificar la escena continuamente)**
 **- Hay dos BoxColliders en CamSwitchablePlayer se deshabilitan los dos durante el proceso invulnerable**
 
-* Poner la BlueExplosion al player (y quitar el humo) **(Hecho) No esta hecho, no está puesta la explosion azul**
+* Poner la BlueExplosion al player (y quitar el humo) **(Hecho) No esta hecho, no está puesta la explosion azul** **Se había eliminado la linea que lo instanciaba cuando recuperamos el proyecto, ahora vuelve a estar**
 * El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
 * Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
