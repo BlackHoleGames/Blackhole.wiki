@@ -1,9 +1,10 @@
 ### Issues
-* UI:
+* UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD
     * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido) 
     * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar)
     * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm
+    * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
 * Podrian las GTL y los ghosts subir mas lento la primera vez? (cada 10s cada nivel), pasados los 20s de juego total aunque le hayan dañado al jugador q se ponga normal cada 5s
 * Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
 * Muchas veces dan al player y no salen los sistemnas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
