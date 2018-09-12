@@ -1,5 +1,5 @@
 ### Issues
-
+* Muchas veces me dan y no salen los sistemnas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert)
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
 * La explosion del player debria ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
