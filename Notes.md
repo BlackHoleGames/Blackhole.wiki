@@ -5,7 +5,7 @@
     * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar)
     * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
-* Podrian las GTL y los ghosts subir mas lento la primera vez? (cada 10s cada nivel), pasados los 20s de juego total aunque le hayan dañado al jugador q se ponga normal cada 5s
+    * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 * Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
 * Muchas veces dan al player y no salen los sistemnas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
