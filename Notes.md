@@ -10,7 +10,7 @@
     *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
 * Invulnerabilidad
-    * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)parpadea demasiado rapido, asi a ojoj 3 invisibles y 3 visibles por segundo**
+    * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)parpadea demasiado rapido, asi a ojo 3 invisibles y 3 visibles por segundo**
     * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y   q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) **(Hecho)**
     * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho - Notas)** 
 
