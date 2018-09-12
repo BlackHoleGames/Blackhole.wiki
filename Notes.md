@@ -1,5 +1,7 @@
 ### Issues
 
+* La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
+* La explosion del player debria ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
