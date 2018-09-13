@@ -13,10 +13,9 @@ This is the game speed affecting Waves, Enemies, Enemy Bullets.
 * Faster (x2)
 
 **How it works?**
-* The GTL constantly rises
-* If player is Hit during the Danger, Slow Motion and turns to GTLx1 "Normal"
-* It takes 6s from Normal to Fast
-* It takes 8s from Fast to Faster 
+* The GTL bar constantly rises
+* If player is Hit, Slow Motion and turns to GTLx1 "Normal"
+* It takes 5s to rise a level
 
 ![](https://camo.githubusercontent.com/c92cf626aa0f19acb9f8016fc37b086c4eee3ba8/68747470733a2f2f696d6167652e6962622e636f2f64444c55304a2f78317832783378342e6a7067)
 
