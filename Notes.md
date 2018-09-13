@@ -1,4 +1,5 @@
 ### Issues
+* Fran, te he dejado una tierra particular para la escena de pantalla de titulo (prefabs/Earth/EarthTitle) no es la misma que la in-Game. Coge la tierra q ya tienes y sustituye solo la mesh para no cargarte las luces ni nada
 * Vale, tengo la intuicion de q los disparos se bloquean durante el TimeWarp porque se impactan ellos mismos. El player y los fantasmas al disparar impactan sus propios colliders. Mirar por ahi, porque al pausar el juego no veo nada delante
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
