@@ -14,12 +14,7 @@ Each Squadron or Single follows the next formula:
    * Fast = x1,5
    * Faster = x3
 
-***
+* Mini-Boss points 10000
+* Boss points 50000
 
-### Boss points
-
-***
-
-### Time points
-There will be extra point for finishing fast the map
 
