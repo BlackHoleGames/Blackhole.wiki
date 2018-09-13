@@ -33,7 +33,7 @@ _Once all reactors are destroyed the boss enters in phase 2_
 
 ***
 
-### 2 - Nest of eggs
+### 2 - Nest of eggs (not implemented)
 A nest of eggs are revealed:
 * Each destroyed egg respaws over 3 seconds 10 times
 
