@@ -1,4 +1,5 @@
 ### Issues
+* Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
 * La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)**
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
