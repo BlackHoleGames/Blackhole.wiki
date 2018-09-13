@@ -15,7 +15,7 @@ Inside the black hole there is a giant armored spacecraft that we will call "Bos
 
 ***
 
-### 1 - Reactors (TimeWarp locked)
+### 1 - Reactors
 
 ![](https://image.ibb.co/dTr23d/Boss_Phase1.jpg)
 
@@ -71,42 +71,27 @@ _Once the eye is killed 3 times the boss enters in phase 4_
 
 ***
 
-### 4 - The four eyes (TimeWarp locked)
+### 4 - The four eyes
 This is the last fight in the game. The player will face four eyes
 
 ![](https://image.ibb.co/h0xVPJ/Boss_Phase4.jpg)
 
-* Repeat 2 times:
-    * The eyes orbit the player rounding up him over the screen
-    * Each eye has 30HP, when 0, the eye turns inmmune
-    * Each eye fires the player, 1s cooldwon (0,25s delay between eyes)
-    * For each eye red, they shot faster (-0,2s cd)
-    * Once both eyes are inmune, they split out the screen 
-    * The eyes fly towards the player very quick one by one (still inmune)
+
+* The eyes orbit the player rounding up him over the screen
+* Each eye has 30HP, when 0, the eye turns inmmune
+* Each eye fires the player, 1s cooldwon (0,25s delay between eyes)
+* For each eye red, they shot faster (-0,2s cd)
+* Once both eyes are inmune, they split out the screen 
+* The eyes fly towards the player very quick one by one (still inmune)
 
 ![](https://image.ibb.co/f8VTBy/Boss_Phase4info.jpg)
 
-* Third time:
-    * The eyes orbit the player rounding up him over the screen 
-    * Each eye has 30HP (10HP the eye blinks red, 5HP the eyes turns red, 0HP dies)
-    * Each eye fires the player, 1s cooldwon (0,25s delay between eyes)
-    * For each eye dead, they shot faster (-0,2s cd)
-    * After an eye dies, if no other eye dies in 3s, the eye regenerates  
-    * Once both eyes are dead, the boss is killed
-    * The eyes regenerates 10 times, 
-    * After the eyes split out the screen and disappear, the boss is not killed (no score)
-
-_**The player has to kill both eyes quickly before they regenerate**_
-
-* The eyes fly closer each phase
 * Time Bomb affects both eyes always during the surrounding phases
-
-_Once the eyes is killed or escaped, the player enters in phase 5_
 
 ***
 
-### 5 - Escape the black hole (TimeWarp permanent)
+### 5 - Lost forever 
 
-The player escapes the black hole dodging some rocks in TimeWarp mode
+End scene
 
 ***
