@@ -1,10 +1,10 @@
 ### Issues
-* Fran, te he dejado una tierra particular para la escena de pantalla de titulo (prefabs/Earth/EarthTitle) no es la misma que la in-Game. Coge la tierra q ya tienes y sustituye solo la mesh para no cargarte las luces ni nada
+* Fran, te he dejado una tierra particular para la escena de pantalla de titulo (prefabs/Earth/EarthTitle) no es la misma que la in-Game. Coge la tierra q ya tienes y sustituye solo la mesh para no cargarte las luces ni nada **(Problemas para hacer un cambio)**
 * Vale, tengo la intuicion de q los disparos se bloquean durante el TimeWarp porque se impactan ellos mismos. El player y los fantasmas al disparar impactan sus propios colliders. Mirar por ahi, porque al pausar el juego no veo nada delante
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
-* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)**
+* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)** **(Hecho)**
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
 * A veces suena el sonido de alarma (Ya no hay estado de alarma)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
