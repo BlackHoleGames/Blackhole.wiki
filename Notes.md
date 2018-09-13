@@ -1,4 +1,5 @@
 ### Issues
+* El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
 * La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)**
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
 * A veces suena el sonido de alarma (Ya no hay estado de alarma)
@@ -10,7 +11,8 @@
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 * Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
-* Muchas veces dan al player y no salen los sistemnas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
+* Muchas veces dan al player y no salen los sistemas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
+* A veces chocas con los meteoritos, no salen los sistemas de fuego azul y no se ralentiza el juego (ahora siempre q recibes un golpe entras en slowmo), tb suena la sirena de alerta (y no hay estado de alerta ya)
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
