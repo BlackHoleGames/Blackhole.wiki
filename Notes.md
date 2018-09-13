@@ -1,5 +1,5 @@
 ### Issues
-* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable *Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)*
+* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)**
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
 * A veces suena el sonido de alarma (Ya no hay estado de alarma)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
