@@ -1,4 +1,5 @@
 ### Issues
+* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable *Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)*
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
 * A veces suena el sonido de alarma (Ya no hay estado de alarma)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
@@ -11,7 +12,6 @@
 * Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
 * Muchas veces dan al player y no salen los sistemnas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
-* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
