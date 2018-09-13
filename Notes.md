@@ -1,9 +1,9 @@
 ### Issues
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
-    * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD
-    * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido) 
-    * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar)
-    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm
+    * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
+    * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Work In Progress)**
+    * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Work In Progress)**
+    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Work In Progress)**
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 * Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
@@ -35,7 +35,7 @@
 * Los ghost disparan la mitad de veces que el jugador
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
 * Volver a hacer un prefab nuevo de la tierra
-* Las TimeBomb se tienen q recargar de forma independiente no una y despues otra
+* Las TimeBomb se tienen q recargar de forma independiente no una y despues otra **(Hecho)**
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
 * Los ghost dejan de verse a veces
 * No habrá camera shacke, q la nave del player al ser impactado tiemble bruscamente durante 0,5s publica (Si le vuelven a dar durante la alerta tiembla otra vez y Slowmo), //la variable de duracion del temblor es la misma q la de vibracion del mando **(Como en este caso no hay camera shake se hace casi impossible que los cambios no sean muy bruscos. El personaje si esta en movimiento pierde la posición y es imposible recuperar el orígen, si aún así se mueve es peor el brusco de la posición. Creo que la camera ya era un buen punto aquí esto complica exponencialmente el cálculo/bloqueo de movimiento personaje)**
