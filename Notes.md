@@ -1,6 +1,6 @@
 ### Issues
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
-* A veces suena el sonido de alrma (Ya no hay estado de alarma)
+* A veces suena el sonido de alarma (Ya no hay estado de alarma)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
     * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Work In Progress)**
