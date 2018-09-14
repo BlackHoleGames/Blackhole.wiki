@@ -1,5 +1,5 @@
 ### Issues
-* Los 4 Ojos:
+* Los 4 Ojos (Prefabs/The4Eyes/The4Eyes):
    * Necesito un script pequeño q haga rotal el ojo (de los 4 ojos del final) en el eje Z negativamente (velocidad publica)
    * Estos iran alreves cuando les pegas, ellos estan siempre en mat_ON y si les das se ponen un instante en mat_OFF, y cuando ya estan vencidos se quedan en OFF, cuando se vayan de la pantalla se tienen q encarar instant en la direccion q se van y volverse a iluminar con el mat_ON
 
