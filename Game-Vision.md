@@ -1,9 +1,4 @@
-* Game Concept
-* Game Pillars
-* Game Avoids
 
-***
-  
 ### Game Concept
 
 **Spaceship Shooter** where the player dives into a black hole facing hundreds of enemies and time anomalies from Vertical scroll to third person camera
