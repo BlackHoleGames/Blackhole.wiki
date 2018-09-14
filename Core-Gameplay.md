@@ -23,8 +23,6 @@
    * [Skills](https://github.com/BlackHoleGames/Blackhole/wiki/Aliens#skills)
 
 * [Boss](https://github.com/BlackHoleGames/Blackhole/wiki/Boss)
-   * Phases
-   * Skills
 
 * [Map](https://github.com/BlackHoleGames/Blackhole/wiki/Map)
 
