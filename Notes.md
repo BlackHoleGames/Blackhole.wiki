@@ -1,10 +1,8 @@
 ### Issues
-* Fran, te he dejado una tierra particular para la escena de pantalla de titulo (prefabs/Earth/EarthTitle) no es la misma que la in-Game. Coge la tierra q ya tienes y sustituye solo la mesh para no cargarte las luces ni nada **(Problemas para hacer un cambio)**
-* Vale, tengo la intuicion de q los disparos se bloquean durante el TimeWarp porque se impactan ellos mismos. El player y los fantasmas al disparar impactan sus propios colliders. Mirar por ahi, porque al pausar el juego no veo nada delante
+
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
-* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)** **(Hecho)**
 * Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
 * A veces suena el sonido de alarma (Ya no hay estado de alarma)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
@@ -14,36 +12,14 @@
     * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Work In Progress)**
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
-* Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
-* Muchas veces dan al player y no salen los sistemas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
-* A veces chocas con los meteoritos, no salen los sistemas de fuego azul y no se ralentiza el juego (ahora siempre q recibes un golpe entras en slowmo), tb suena la sirena de alerta (y no hay estado de alerta ya)
+
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)?
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos
 * Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
 * El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
-* Nuevo agujero negro
-    * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
-    * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
-    * Unos segundos (var publica) de pantalla en negro y el juego reaparece (fade to black) en la oscuridad total,**(Hecho a la espera de si es el punto exacto)** en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen 
-    *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
-* Somos conscientes de que en los records hay 3 iniciales, se puede poner el nombre despues de entrar en el top 5?
-* Invulnerabilidad
-    * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)parpadea demasiado rapido, asi a ojo 3 invisibles y 3 visibles por segundo**
-    * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y   q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) **(Hecho)**
-    * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho - Notas)** 
-
-**- La variable GTL (pública en CamSwitchable Player -> TimeManager -> "TimeToGTLIncrease" mira de hacer pruebas antes testeando para evitar modificar la escena continuamente)**
-**- Hay dos BoxColliders en CamSwitchablePlayer se deshabilitan los dos durante el proceso invulnerable**
-
-* El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces **(esta hecho)** Si llegas con 3 Ghost te dura nada y menos, mas vida xD
-* Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
-* Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
-* Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
-* Los ghost disparan la mitad de veces que el jugador
+*  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
+* Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
-* Volver a hacer un prefab nuevo de la tierra
-* Las TimeBomb se tienen q recargar de forma independiente no una y despues otra **(Hecho)**
-* A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
 * Los ghost dejan de verse a veces
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
@@ -160,6 +136,26 @@
 * Que al dejar de sacar fuego los reactores del boss no les puedas dar, (solo al encenderse o durante) **(hecho)**
 * El ojo del boss q no te siga de primeras hasta q empiece la fase de los reactores **(hecho)**
 * Poner la BlueExplosion al player (y quitar el humo) **(Hecho) No esta hecho, no está puesta la explosion azul** **Se había eliminado la linea que lo instanciaba cuando recuperamos el proyecto, ahora vuelve a estar**
+* La fragmentacion del player deberia ser un poco mas rapida, (x2) y la recomposicion bastante mas rapida, (x3), te esperas demasiado si lo sumas a la invulnerable **Nos hemos pasado, hay q bajarla un poco (x1,5 y x2)** **(Hecho)**
+* Hay disparos q impactan al player y no le hacen nada, el primero de la primera nave siempre es ignorado
+* Muchas veces dan al player y no salen los sistemas de particulas q indican dañado, el fuego azul y la llama azul (PS_Alert). A veces tampoco parpadea.
+* A veces chocas con los meteoritos, no salen los sistemas de fuego azul y no se ralentiza el juego (ahora siempre q recibes un golpe entras en slowmo), tb suena la sirena de alerta (y no hay estado de alerta ya)
+* Nuevo agujero negro
+    * Despues de matar los enemigos, TimeWarp hacia el agujero negro (Al activar el TimeWarp activar el prefab)
+    * Al chocar con el, Fade to black(con el sonido de blackhole y durante ese sonido bajamos hasta cero la musica)
+    * Unos segundos (var publica) de pantalla en negro y el juego reaparece (fade to black) en la oscuridad total,**(Hecho a la espera de si es el punto exacto)** en camara de batalla (No Time Warp), con los filtros de distorsion de la imagen 
+* El mini-boss que tenga ya una cantidad considerable de vida, y al morir la parte de abajo q explote la parte de abajo y que solo la cabeza para el timewarp y q tb tenga una vida considerable y veamos como nos dispara un par de veces **(esta hecho)** Si llegas con 3 Ghost te dura nada y menos, mas vida xD
+    * Darle 3 segundos invulnerable al player al empezar el juego (con parpadeo) simplemente para mostrarselo **(Hecho)parpadea demasiado rapido, asi a ojo 3 invisibles y 3 visibles por segundo**
+    * Fuera el estado de alerta, lo quitamos. Volvemos a si le dan al jugador slowmotion, pero hay q subir la GTL cada 5s, y   q tenga una invulnerable de 3s cuando se acabe el slowmo (q le traviesen las balas y parpadee) **(Hecho)**
+    * Falta una invulnerable para el player de 3 segundos despues de reconstruirse durante los cuales parpadee (o sea, se desactiva y activa su render) y q no colisione con nada durante, (flickea unas 5 veces por segundo) **(Hecho - Notas)** 
+**- La variable GTL (pública en CamSwitchable Player -> TimeManager -> "TimeToGTLIncrease" mira de hacer pruebas antes testeando para evitar modificar la escena continuamente)**
+**- Hay dos BoxColliders en CamSwitchablePlayer se deshabilitan los dos durante el proceso invulnerable**
+* Script needed- He creado un empty q se llama Struct Lights, y lo he colocado mas o menos donde toca, es para que al pasar por ahi el player (no le he puesto collider) se elimine el space light (q contiene las luces normales del juego) y se active el struct light (q contiene las luces para dentro de la estructura)
+* Max, no se como se instancian los tramos de estructura interna q bucklean pero hay q quitarles el cast shadows, he intentado romper el prefab pero se sigue viendo la sombra alreves del techo
+* Los ghost disparan la mitad de veces que el jugador
+* Volver a hacer un prefab nuevo de la tierra
+* Las TimeBomb se tienen q recargar de forma independiente no una y despues otra **(Hecho)**
+* A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
 
 ***
 
