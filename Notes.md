@@ -22,7 +22,7 @@
 * El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
 *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco **(ahora baja cuando toca)**
-* Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora
+* Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora **(hecho)**
 * Los ghost dejan de verse a veces **(ahora se destruyen correctamente)**
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
