@@ -1,13 +1,7 @@
 ### Issues
-* Los 4 Ojos (Prefabs/The4Eyes/The4Eyes):
-   * Necesito un script pequeño q haga rotal el ojo (de los 4 ojos del final) en el eje Z negativamente (velocidad publica)
-   * Estos iran alreves cuando les pegas, ellos estan siempre en mat_ON y si les das se ponen un instante en mat_OFF, y cuando ya estan vencidos se quedan en OFF, cuando se vayan de la pantalla se tienen q encarar instant en la direccion q se van y volverse a iluminar con el mat_ON
 
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
-* El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
-* Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida) **(Hecho)**
-* A veces suena el sonido de alarma **(Ya no hay estado de alarma, eliminado)**
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
     * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Work In Progress)**
@@ -16,14 +10,7 @@
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 
-* La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)? **(Hecho)**
-* Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos **(girados)**
-* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player **(Hecho)**
-* El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
 *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
-* Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco **(ahora baja cuando toca)**
-* Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora **(hecho)**
-* Los ghost dejan de verse a veces **(ahora se destruyen correctamente)**
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
 
@@ -159,6 +146,19 @@
 * Volver a hacer un prefab nuevo de la tierra
 * Las TimeBomb se tienen q recargar de forma independiente no una y despues otra **(Hecho)**
 * A veces te dan y no pasa nada (sobretodo el primer tiro al empezar)
+* Los 4 Ojos (Prefabs/The4Eyes/The4Eyes):
+   * Necesito un script pequeño q haga rotal el ojo (de los 4 ojos del final) en el eje Z negativamente (velocidad publica)
+   * Estos iran alreves cuando les pegas, ellos estan siempre en mat_ON y si les das se ponen un instante en mat_OFF, y cuando ya estan vencidos se quedan en OFF, cuando se vayan de la pantalla se tienen q encarar instant en la direccion q se van y volverse a iluminar con el mat_ON
+* El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
+* Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida) **(Hecho)**
+* A veces suena el sonido de alarma **(Ya no hay estado de alarma, eliminado)**
+* La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)? **(Hecho)**
+* Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos **(girados)**
+* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player **(Hecho)**
+* El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
+* Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco **(ahora baja cuando toca)**
+* Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora **(hecho)**
+* Los ghost dejan de verse a veces **(ahora se destruyen correctamente)**
 
 ***
 
