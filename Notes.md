@@ -6,7 +6,7 @@
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * El camera shacking tiene q volver cuando le pegan al jugador, pero tiene q ser muy sutil, con numeros muy bajos
-* Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida)
+* Los charged shot no dañan al player (deberian matarlo directamente, quitarle toda la vida) **(Hecho)**
 * A veces suena el sonido de alarma **(Ya no hay estado de alarma, eliminado)**
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
@@ -18,7 +18,7 @@
 
 * La TimeBomb deberia funcionar algo diferente durante el TimeWarp, deberia durar mas (3 seg) y seria posible q ralentizara un poco menos (la mitad)? **(Hecho)**
 * Los KAMIKAZES estan del reves, no tienen ojo, eso es el propulsor, su cara son solo pinchos **(girados)**
-* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player
+* Los kamikazes tienen 2 sistemas de particulas propios, uno de cuando se disparan y otro q es un propulsor mientras bajan contra el player **(Hecho)**
 * El PS_Alert no se tiene q activar si el player muere, si no, se ven las llamas del avion sin avion **(Hecho)**
 *  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco **(ahora baja cuando toca)**
