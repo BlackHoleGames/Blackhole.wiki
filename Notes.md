@@ -6,7 +6,7 @@
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
     * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Work In Progress)**
     * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Work In Progress)**
-    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Work In Progress)**
+    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Hecho)**
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 
