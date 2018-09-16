@@ -29,7 +29,7 @@ The in game music consist in 3 stages of speed. The better the player does, the 
 
 Track 1 could work as a distorted melody ("rhythm guitar"), track 2 could work as percussion ("drums") and track 3 could be the Leitmotiv ("solo"). This way will reward the player with the complete song while he holds the stage 3.
 
-Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=ktELSSOCARg&t=233s) (1:42 to 3:52)
+Ref: ["Lost Cause" - C21FX](https://www.youtube.com/watch?v=WDf7ZANZH5M)
 
 **The music should be able to be faster with increasing stages and still sounds well**
 
