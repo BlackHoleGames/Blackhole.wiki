@@ -36,16 +36,14 @@ The enemies spawn from void portals all around
 * **Flyers:** Light, can shoot randomly
 ![](https://image.ibb.co/dmRX98/Alien_Light_Flyers.jpg)
 
+* **Snipers:** Heavy, shot a deadly charged ray 
+
 * **Armored:** Heavy, shot aimed burts
 
-* **Rolling Balls:** Heavy, continuously roll and fire, weak point: eye (Timing Time Bomb)
-![](https://image.ibb.co/fOrFU8/Alien_Heavy_Rolling.jpg)
+* **Kamikazes:** Heavy, comes from left or right slowly. If reaches the player's vertical comes down very quickly to the player. Can be killed with the ghosts before fall
 
 * **MiniBoss:** Heavy, continuously fire, weak point: eye (can only be hit during "TimeWarp) Once it has 0 HP the game enters Time Warp to let the player kills the eye. Then return to Normal gameplay
 ![](https://image.ibb.co/czXB2T/Alien_Heavy_Tower.jpg)
-
-* **Kamikazes:** Heavy, comes from left or right slowly. If reaches the player's vertical comes down very quickly to the player. Can be killed with the ghosts before fall
- 
 
 ***
 
@@ -57,7 +55,7 @@ The enemies spawn from void portals all around
 
 * **Aimed burst:** Fires 3 bullets to the player's position (1 each 0,3 sec, each bullet has his own aiming)
 
-* **Aimed charge:** Save currently player's position, after a charge (1 sec, public var,visual feedback) fires a very fast bullet to the player's saved position
+* **Aimed charged ray:** Save currently player's position, after a charge (1 sec, public var,visual feedback) fires a very fast bullet to the player's saved position
 
 ***
 
