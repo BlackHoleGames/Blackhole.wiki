@@ -1,11 +1,3 @@
- Aliens are the enemy's spaceships
-* Types
-* Spawn method
-* Aliens
-* Firing Types
-* Drop Items
-
-***
 
 ### Types
 
