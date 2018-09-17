@@ -5,6 +5,7 @@
     * A veces te baja muy poco la vida (deberia ser la mitad siempre)
     * los snipers no te matan de golpe (quiza se ha eprdido el script)
     * No salen los efectos de player impactado (PS_Alert) cuando te chocas con los meteoritos
+    * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (durante la invulnerable lo el ultimo parpadeo tiene q ser q la nave no se ve: Visibilidad de la nave: No,Yes,No,Yes,No) Tiene q acabar en no para q no hayan segundos de invulnerable q parezca q ya la has perdido y aun lo estas, se entiende?
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade to White de 3s (no tiene q ser exacto)
 * Los kamikazes no sueltan TimeBubbles
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
