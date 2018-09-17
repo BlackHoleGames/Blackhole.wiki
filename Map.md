@@ -41,21 +41,14 @@ _**Posible Radiation Storm (some enemies and mini boss)**_
 * Time Warp to escape de Black Hole
 * No dodging time, just epic
 
-
-
-***
-
-* **Wave:** Number of wave
-* **Time:** Seconds added from the last enemy(start in 0:00, * = wait untill last enemy dies)
-* **Enter/Exit:** Enemies enter/exit the screen through these points (* = No exit) 
-![](https://image.ibb.co/cBxjm8/Enemy_Comes_From.jpg)
-* **Enemy:** Number and type
-* **Details:** Small description
-* **Presentation:** Intended skills usage
-
 ***
 
 ### Outer space: Floating prefabs
+
+* Rocks
+* SchoolBus
+* Cars
+* Eiffel Tower
 
 ***
 
