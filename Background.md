@@ -12,7 +12,7 @@ The game sets the player in a cracked Earth fighting waves of alien ships. The g
 
 ### Tribute to StarCraft 2 pro girl called Scarlett
 
-![](https://pbs.twimg.com/media/DXtizUtU8AAzdcq.jpg)
+![](https://image.ibb.co/b0nrnK/Scarlett.png)
 
 
 
