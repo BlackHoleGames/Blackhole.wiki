@@ -4,8 +4,8 @@ Each kill formula:
 Type * TGLmultiplier = Total Score 
 
 * **TYPE:** 
-* if Light type: 100 points
-* if Heavy type: 500 points 
+   * if Light type: 100 points
+   * if Heavy type: 500 points 
 
 * **GTL MULTIPLIER:** 
    * Normal = x1
