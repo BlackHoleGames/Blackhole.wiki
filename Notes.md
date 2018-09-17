@@ -1,5 +1,9 @@
 ### Issues
 
+* Bugs varios:
+    * A veces te chocas con cosas invisibles en la tormenta de meteoritos
+    * A veces te baja muy poco la vida (deberia ser la mitad siempre)
+    * los snipers no te matan de golpe (quiza se ha eprdido el script)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade to White de 3s (no tiene q ser exacto)
 * Los kamikazes no sueltan TimeBubbles
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
