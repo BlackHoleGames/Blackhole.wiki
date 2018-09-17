@@ -34,7 +34,6 @@ The enemies spawn from void portals all around
 ### Aliens
 
 * **Flyers:** Light, can shoot randomly
-![](https://image.ibb.co/dmRX98/Alien_Light_Flyers.jpg)
 
 * **Snipers:** Heavy, shot a deadly charged ray 
 
@@ -43,7 +42,8 @@ The enemies spawn from void portals all around
 * **Kamikazes:** Heavy, comes from left or right slowly. If reaches the player's vertical comes down very quickly to the player. Can be killed with the ghosts before fall
 
 * **MiniBoss:** Heavy, continuously fire, weak point: eye (can only be hit during "TimeWarp) Once it has 0 HP the game enters Time Warp to let the player kills the eye. Then return to Normal gameplay
-![](https://image.ibb.co/czXB2T/Alien_Heavy_Tower.jpg)
+
+![](https://image.ibb.co/mW7GnK/Aliens.png)
 
 ***
 
