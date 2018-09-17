@@ -18,20 +18,17 @@
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
 * El miniBoss Body dispara las balas demasiado y no acabo de entender porque porque cuando tiras una timebomb todo parece ir bien pero en "normal" salen la hostia de rapido
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
-* Bugs varios:
-    * A veces te chocas con cosas invisibles en la tormenta de meteoritos
-    * A veces te baja muy poco la vida (deberia ser la mitad siempre)
-    * los snipers no te matan de golpe (quiza se ha eprdido el script)
-    * No salen los efectos de player impactado (PS_Alert) cuando te chocas con los meteoritos
-    * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas 
-    * Durante la invulnerable lo el ultimo parpadeo tiene q ser q la nave no se ve: Visibilidad de la nave: No,Yes,No,Yes,No,Yes,No. Tiene q acabar en No para q no hayan segundos de invulnerable q parezca q ya la has perdido y aun lo estas, se entiende?
-    * La UI esta descolocada: Las TimeBombs demasiado desplazadas hacia el centro y la barra de GTL deberia estar pegada al margen derecho como la de vida al izq **(Se mueven porque en la build aparecen desplazadas así se ajustan correctamente)**
-    * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe
-    * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
+* Salta muy rapido de la Intro al Meteor TimeWarp, hay q dar un par de segundos o tres despues de matar el ultimo bicho de la intro
+
+* A veces te chocas con cosas invisibles en la tormenta de meteoritos
+* Los snipers a veces no te matan de golpe
+* No salen los efectos de player impactado (PS_Alert) cuando te chocas con los meteoritos
+* Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a)
+* La UI esta descolocada: Las TimeBombs demasiado desplazadas hacia el centro y la barra de GTL deberia estar pegada al margen derecho como la de vida al izq **(Se mueven porque en la build aparecen desplazadas así se ajustan correctamente)**
+* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg)
+* Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
-* Los kamikazes deberian soltar TimeBubbles
-* Las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-* Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
+* Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
 
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
@@ -40,10 +37,10 @@
     * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
     * Quedarse en 100% si alcanza el ultimo nivel de velocidad (Faster) (esto es lo mismo q el punto anterior dicho de otra forma)
     * Quedarse en 0 mientras esta invulnerable el jugador 
-    * El aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp)
-    * El indicador de GTL no se activa como si tuviera Cooldown, simplemente se enciende
-    * Durante SlowMotion no se activa ningun multiplicador
-    * Si el jugador muere la GTL salta directo al x1
+    * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp)
+    * El indicador de GTL no se activa como si tuviera Cooldown, simplemente deberia encenderse
+    * Durante SlowMotion no se deberia estar encendido ningun multiplicador
+    * Si el jugador muere la GTL deberia saltar directo a x1
 
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
