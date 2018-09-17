@@ -8,6 +8,7 @@
 * El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble)
 * El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior)
 * En la fase de la cabeza cuando matas un punto debil antes de resucitar no vibra la luz (he visto q hay un flickering time)
+* No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
