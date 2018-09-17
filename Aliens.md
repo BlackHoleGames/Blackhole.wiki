@@ -9,18 +9,13 @@
 
 ### Types
 
-* **Light** 
-    * Group of 5 ships
-    * 1-hit life
+* **Light:** 1-hit life
   
-* **Heavy** 
-    * Hard to kill (30HP)
-    * Has a weak point (x3 damage)(eye)
+* **Heavy:** Hard to kill (30HP)
 
 ***
 
 ### Spawn method
-The enemies spawn from void portals all around
 
 * **Front:** Spawns falling from the top Y-axis
 * **Back:** Spawns risingg from the bottom Y-axis
