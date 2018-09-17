@@ -1,4 +1,5 @@
 ### Issues
+
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * He intentado ajustar los tiempos de las TimeBombs pero no encuentro sus propiedades
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
@@ -9,6 +10,7 @@
 * En la fase de la cabeza cuando matas un punto debil antes de resucitar no vibra la luz (he visto q hay un flickering time)
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
+* Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
 * El miniBoss Body dispara las balas demasiada desde la punta, apenas se ven salir y no da tiempo ni a verlas ni a esquivarlas casi, hay q acercar al centro su punto de salida
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
