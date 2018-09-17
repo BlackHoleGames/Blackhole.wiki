@@ -1,5 +1,5 @@
 ### Issues
-
+* Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * He intentado ajustar los tiempos de las TimeBombs pero no encuentro sus propiedades
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
