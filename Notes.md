@@ -1,5 +1,6 @@
 ### Issues
 
+* La musica de la titleScreen no se puede resetear cada vez q se mueve la camara o entra el replay
 * Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
