@@ -2,6 +2,7 @@
 
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
 * El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda)
+* En la fase de la cabeza cuando matas un punto debil antes de resucitar no vibra la luz (he visto q hay un flickering time)
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás
