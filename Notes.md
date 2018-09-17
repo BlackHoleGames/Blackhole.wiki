@@ -1,10 +1,9 @@
 ### Issues
 
-* El mini boss deberia tener el triple de vida en las dos partes
-* Todos los puntos del Boss (incluidos los reactores) deberian tener mas vida (asi a ojo los reactores el doble y el resto el triple)
+* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
 * El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda)
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
-* Los reactores del boss al morir deberian hacer sonido de explosion (la pequeña)
+* Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás
 * Bugs varios:
     * A veces te chocas con cosas invisibles en la tormenta de meteoritos
