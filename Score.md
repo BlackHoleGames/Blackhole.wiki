@@ -1,13 +1,11 @@
 ### Alien points
-Each Squadron or Single follows the next formula:
+Each kill formula:
 
-(TYPE + SKILL) * TGLmultiplier = Total Score 
+Type * TGLmultiplier = Total Score 
 
-
+* **TYPE:** 
 * if Light type: 100 points
-   * Killing full group +500 points
-
-* if Heavy type: 1500 points 
+* if Heavy type: 500 points 
 
 * **GTL MULTIPLIER:** 
    * Normal = x1
