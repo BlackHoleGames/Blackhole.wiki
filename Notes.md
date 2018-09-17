@@ -11,7 +11,7 @@
     * Fuera la palabra Lives, ya se entiende. Los simbolos de vida estan chafados
     * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe
     * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
-* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade to White de 3s (no tiene q ser exacto)
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Los kamikazes deberian soltar TimeBubbles
 * Las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
