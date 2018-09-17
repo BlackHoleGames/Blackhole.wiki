@@ -23,7 +23,7 @@
 
 ***
 
-### Camera 3 ref
+### Camera 2 ref
 
 ![](https://image.ibb.co/gPZmP8/0_Moodboard_Camera3.jpg)
 
