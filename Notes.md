@@ -15,10 +15,7 @@
 * Los kamikazes no sueltan TimeBubbles
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
-    * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
-    * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Hecho)**
-    * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Hecho)**
-    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Hecho)**
+
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
     * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
 
@@ -171,6 +168,11 @@
 * Al entrar en TimeWarp durante el miniboss q ya se vaya para abajo lentamente la tierra para evitar q se quede en pantalla mucho rato porque el player no mate al miniboss y de la vuelta y se nos vea el truco **(ahora baja cuando toca)**
 * Los ghost estan demasiado separados, deberian "imitar" antes al jugador, casi la mitad de lo de ahora **(hecho)**
 * Los ghost dejan de verse a veces **(ahora se destruyen correctamente)**
+
+    * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
+    * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Hecho)**
+    * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Hecho)**
+    * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Hecho)**
 
 ***
 
