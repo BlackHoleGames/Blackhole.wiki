@@ -1,5 +1,7 @@
 ### Issues
 * Si es la ultima vida no te deberias recomponer
+* Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s
+* 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * He intentado ajustar los tiempos de las TimeBombs pero no encuentro sus propiedades
@@ -14,7 +16,7 @@
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
-* El miniBoss Body dispara las balas demasiada desde la punta, apenas se ven salir y no da tiempo ni a verlas ni a esquivarlas casi, hay q acercar al centro su punto de salida
+* El miniBoss Body dispara las balas demasiado y no acabo de entender porque porque cuando tiras una timebomb todo parece ir bien pero en "normal" salen la hostia de rapido
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Bugs varios:
     * A veces te chocas con cosas invisibles en la tormenta de meteoritos
