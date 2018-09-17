@@ -10,7 +10,8 @@ The game sets the player in a cracked Earth fighting waves of alien ships. The g
 
 ![art from https://www.wallpaperup.com/member/profile/1115](https://image.ibb.co/fM2qUo/e4928ca40e1703ad00c50a752517b4e9.jpg)
 
-
+Tribute to StarCraft 2 pro girl called Scarlett
+![](https://pbs.twimg.com/media/DXtizUtU8AAzdcq.jpg)
 
 
 
