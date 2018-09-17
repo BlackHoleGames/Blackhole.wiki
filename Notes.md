@@ -17,9 +17,16 @@
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
 
     * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
-    * La barra GTL tiene q subir a la par q el contador interno de salto de GTL, Quedarse en 0 mientras esta invulnerable el jugador (el aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria)
+* GTL (Todo esto es para q el jugador sepa cada cuanto sube la velocidad):
+    * La barra GTL tiene q subir de 0% a 100% a la par q los 5s(siendo 100% a los 5s)
+    * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
+    * Quedarse en 100% si alcanza el ultimo nivel de velocidad (Faster) (esto es lo mismo q el punto anterior dicho de otra forma)
+    * Quedarse en 0 mientras esta invulnerable el jugador 
+    * El aumento de GTL deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp)
+    * El indicador de GTL no se activa como si tuviera Cooldown, simplemente se enciende
+    * Durante SlowMotion no se activa ningun multiplicador
+    * Si el jugador muere la GTL salta directo al x1
 
-*  El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
 
 
@@ -173,6 +180,8 @@
     * Que la barra de vida parpadee a ROJO si estas a 0 de vida y activar La viñeta(vignette) roja del postprocesado hasta q recuperes vida (lo suyo seria q oscilara el valor aumentado y bajando como si fuera un latido)  **(Hecho)**
     * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Hecho)**
     * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Hecho)**
+* El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
+
 
 ***
 
