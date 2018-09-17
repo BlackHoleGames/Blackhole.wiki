@@ -12,7 +12,7 @@ Type * TGLmultiplier = Total Score
    * Fast = x1,5
    * Faster = x3
 
-* **Mini-Boss:** 10000
-* **Boss:** 50000
+* **Mini-Boss:** 10000 (not affected by GTL)
+* **Boss:** 50000 (not affected by GTL)
 
 
