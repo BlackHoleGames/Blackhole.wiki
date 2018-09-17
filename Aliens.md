@@ -54,35 +54,19 @@ The enemies spawn from void portals all around
 * **Line Burst:** Fires 3 bullets straight over the Y-axis (1 each 0,3 sec)
 
 * **Aimed shot:** Fires 1 bullet to the player's position
-    * Zenital version: (X and Y axis)
-    * Time Warp version:(X and Z axis)
 
 * **Aimed burst:** Fires 3 bullets to the player's position (1 each 0,3 sec, each bullet has his own aiming)
-    * Zenital version: (X and Y axis)
-    * Time Warp version:(X and Z axis)
 
 * **Aimed charge:** Save currently player's position, after a charge (1 sec, public var,visual feedback) fires a very fast bullet to the player's saved position
-    * Zenital version: (X and Y axis)
-    * Time Warp version:(X and Z axis)
-    
-* **Random burst:** Fires 3 bullets around the player's position (1 each 0,3 sec)
-    * Zenital version: (X and Y axis)
-    * Time Warp version: (X and Z axis)
-
-* **Spiral Burst:** 
-    * Zenital version: Fires 12 bullets in spiral (1 each 30 degrees, 6 per second )
-    * Time Warp version: Fires 6 bullets straight over the Y-axis in a closing spiral (6 per second) 
 
 ***
 
 ### Drop Items
 
-Defeated enemies drop Shield charges collectable by the player
+Defeated enemies drop Time Bubbles collectable by the player
 * Recovers 10 Shield Points
 * Gives 100 Score points if Shield Bar is at max
 
-There is a Worm Hole item:
-* Multiplies GTL x4 (Increases score) during 10s
 
 
  
