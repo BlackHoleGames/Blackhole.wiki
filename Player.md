@@ -44,8 +44,8 @@ This weapon works as a machine gun
 
 * The player can spam this weapon at will
 * Has autofire with 0,2s cooldown
-* Proyectiles travels at xx speed
-* Each proyectil does 1 damage
+* Proyectiles travels at 30 speed
+* Each proyectil does 10 damage
 
 ***
 
