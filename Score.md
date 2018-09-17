@@ -12,7 +12,7 @@ Type * TGLmultiplier = Total Score
    * Fast = x1,5
    * Faster = x3
 
-* Mini-Boss points 10000
-* Boss points 50000
+* **Mini-Boss:** 10000
+* **Boss:** 50000
 
 
