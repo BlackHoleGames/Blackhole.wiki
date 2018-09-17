@@ -7,17 +7,6 @@
 
 ***
 
-### Spawn method
-
-* **Front:** Spawns falling from the top Y-axis
-* **Back:** Spawns risingg from the bottom Y-axis
-* **Left:** Spawns from the left screen 
-* **Right:** Spawns from the right screen 
-* **Top:** Spawns falling from the top Z-axis
-* **Bottom:** Spawns risingg from the bottom Z-axis
-
-***
-
 ### Aliens
 
 * **Flyers:** Light, can shoot randomly
@@ -43,6 +32,17 @@
 * **Aimed burst:** Fires 3 bullets to the player's position (1 each 0,3 sec, each bullet has his own aiming)
 
 * **Aimed charged ray:** Save currently player's position, after a charge (1 sec, public var,visual feedback) fires a very fast bullet to the player's saved position
+
+***
+
+### Spawn method
+
+* **Front:** Spawns falling from the top Y-axis
+* **Back:** Spawns risingg from the bottom Y-axis
+* **Left:** Spawns from the left screen 
+* **Right:** Spawns from the right screen 
+* **Top:** Spawns falling from the top Z-axis
+* **Bottom:** Spawns risingg from the bottom Z-axis
 
 ***
 
