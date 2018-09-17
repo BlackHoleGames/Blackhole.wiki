@@ -1,4 +1,5 @@
 ### Issues
+* Si es la ultima vida no te deberias recomponer
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * He intentado ajustar los tiempos de las TimeBombs pero no encuentro sus propiedades
