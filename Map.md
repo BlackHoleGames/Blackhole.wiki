@@ -55,8 +55,6 @@ _**Posible Radiation Storm (some enemies and mini boss)**_
 
 ***
 
-![](https://image.ibb.co/dmf8Yo/00_Game_Waves.jpg)
-
 ### Outer space: Floating prefabs
 
 ***
