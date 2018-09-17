@@ -8,7 +8,7 @@
     * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas 
     * Durante la invulnerable lo el ultimo parpadeo tiene q ser q la nave no se ve: Visibilidad de la nave: No,Yes,No,Yes,No,Yes,No. Tiene q acabar en No para q no hayan segundos de invulnerable q parezca q ya la has perdido y aun lo estas, se entiende?
     * La UI esta descolocada: Las TimeBombs demasiado desplazadas hacia el centro y la barra de GTL deberia estar pegada al margen derecho como la de vida al izq **(Se mueven porque en la build aparecen desplazadas así se ajustan correctamente)**
-    * Fuera la palabra Lives, ya se entiende. Los simbolos de vida estan chafados
+    * Fuera la palabra Lives, ya se entiende. Los simbolos de vida estan chafados **(Hecho)**
     * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe
     * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
