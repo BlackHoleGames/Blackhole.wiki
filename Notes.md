@@ -9,6 +9,7 @@
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
+* El miniBoss Body dispara las balas demasiada desde la punta, apenas se ven salir y no da tiempo ni a verlas ni a esquivarlas casi, hay q acercar al centro su punto de salida
 * Bugs varios:
     * A veces te chocas con cosas invisibles en la tormenta de meteoritos
     * A veces te baja muy poco la vida (deberia ser la mitad siempre)
