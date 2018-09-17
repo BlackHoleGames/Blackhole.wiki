@@ -1,7 +1,7 @@
 ### Issues
 
-* La musica de la titleScreen no se puede resetear cada vez q se mueve la camara o entra el replay
-* Q tarde un poco mas en eliminarse la MeteorStorm q se nos ve el truco en el cambio de TimeWarp a normal (lo miramos juntos)
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade to White de 3s (no tiene q ser exacto)
+* Los kamikazes no sueltan TimeBubbles
 * Tienes q seguir pudiendo coger las Time Bubbles aunque estes en invulnerable
 * UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
     * Poner barras verticales escalables (bien grandes) pegadas a los lados, haré una imagen en el GDD **(Hecho)**
