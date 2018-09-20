@@ -1,37 +1,67 @@
 ### Issues
+* Torre Eiffel mesh collider
+* Menos Lava Tierra
+* TimeBombs mas intensas
+* Cambiar efecto de las TimeBombs
+* Hacer nueva UI de las TimeBombs
+* Hacer saber q se pueden usar en TimeWarp
+* Bajar el Volumen de golpe durante la TimeBomb y q suba progresivamente 
+* Cambiar los sonidos durante la TimeBomb (Disparo alien, Destruccion alien y salto kamikaze)
+* La TimeBomb deberia ralentizar el buckle del tunel en la estructura
+* Enseñar permanentemente los controles durante la partida
+* No salir por detras los enemigos
+* Nuevo sistema de vida (1 golpe alerta, sube la barra y normal otra vez)
+* Cambiar el color de lasTimeBubbles
+* Las TimeBubbles solo dan puntos
+* Hacer notar porque salen los fantasmas
+* Mas intenso el aviso del chargedshot
+* Poder darle siempre a los reactores
+* Cambiarle el Material a OFF a los reactores despues de morir
+* Añadir un PS al reactor muerto
+* Ajustar la regeneracion de los puntos debiles del boss
+* Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
+* Nuevas balas enemigas (Geométricas)
+* Escribir en pantalla: Entering the Black  Hole
+* No salen Ecos durante el timewarp del miniboss
+* Los kamikazes se tienen q poner rojos al impactarles
+* Las TimeBubbles se imantan al player 
+* Durante El How to play solo pasa si le das al Start, (te lo tienes q comer 3 segundos)
+* Los restos de destruir los bicchos q se eliminen mucho mas rapido
+* El boss final se tiene q ralentizar
+* Q no pueda entrar el player en la cabeza del boss 
+* Hacer mas visibles los puntos flacos del Boss
+* Menu de pausa, controles y salir durtante el juego
+* Espaciar los momentos, hasta q no hayan ni enemigos ni balas no entrar en los TimeWarps
+* Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps
+* Poner otra musica al presentar la estructura
+* Ocultar el cursor urante todo el juego
+
+* Posibilidad de cambiar el disparo a la A
+* Posibilidad de mostrar las vidas de los bosses
+
 * Si es la ultima vida no te deberias recomponer
 * Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
-* He intentado ajustar los tiempos de las TimeBombs pero no encuentro sus propiedades
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
 * El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás
 * El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda)
 * El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble)
 * El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior)
-* En la fase de la cabeza cuando matas un punto debil antes de resucitar no vibra la luz (he visto q hay un flickering time)
 * No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
-* El miniBoss Body dispara las balas demasiado y no acabo de entender porque porque cuando tiras una timebomb todo parece ir bien pero en "normal" salen la hostia de rapido
+* Echar algo mas para atrás el miniBoss
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
-* Salta muy rapido de la Intro al Meteor TimeWarp, hay q dar un par de segundos o tres despues de matar el ultimo bicho de la intro
-
-* A veces te chocas con cosas invisibles en la tormenta de meteoritos
 * Los snipers a veces no te matan de golpe
-* No salen los efectos de player impactado (PS_Alert) cuando te chocas con los meteoritos
 * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a)
-* La UI esta descolocada: Las TimeBombs demasiado desplazadas hacia el centro y la barra de GTL deberia estar pegada al margen derecho como la de vida al izq **(Se mueven porque en la build aparecen desplazadas así se ajustan correctamente)**
 * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg)
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
-* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantallas en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-* UI [Link al GDD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements):
-
-    * Las TimeBombs se ven la mitad de pequeñas cuando se estan recargando, hacer un sonido al recargarse por completo y vibrar 2 veces (Cuando ya son grandes)
 * GTL (Todo esto es para q el jugador sepa cada cuanto sube la velocidad):
     * La barra GTL tiene q subir de 0% a 100% a la par q los 5s(siendo 100% a los 5s)
     * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
@@ -40,10 +70,7 @@
     * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp)
     * El indicador de GTL no se activa como si tuviera Cooldown, simplemente deberia encenderse
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador
-    * Si el jugador muere la GTL deberia saltar directo a x1
-
-* Si el jugador tiene vida 100% y recoge objeto se traduzca en puntuación 100 puntos y aparezca un +100 al lado de la puntuacion flotando hacia arriba (pop-up)
-
+    * Si el jugador muere la GTL deberia saltar directo a x1, la barra de GTL a 0 sin subir hasta despues de la invul
 
 ***
 
