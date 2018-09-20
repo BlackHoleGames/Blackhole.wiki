@@ -1,7 +1,7 @@
 ### Issues
 * Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
 * Menos Lava Tierra
-* TimeBombs mas intensas (noi encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del scrpit de la sphere no pasa nada, revisar)
+* TimeBombs mas intensas (no encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del scrpit de la sphere no pasa nada, revisar)
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
 * Hacer saber q se pueden usar en TimeWarp
