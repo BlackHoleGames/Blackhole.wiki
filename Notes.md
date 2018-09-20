@@ -1,5 +1,5 @@
 ### Issues
-* Torre Eiffel mesh collider
+* Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
 * Menos Lava Tierra
 * TimeBombs mas intensas
 * Cambiar efecto de las TimeBombs
