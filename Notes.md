@@ -10,7 +10,12 @@
 * La TimeBomb deberia ralentizar el buckle del tunel en la estructura
 * Enseñar permanentemente los controles durante la partida
 * No salir por detras los enemigos
-* Nuevo sistema de vida (1 golpe alerta, sube la barra y normal otra vez)
+* Nuevo sistema de vida:
+    * No se usará barra de escudos
+    * Simplemente tendras dos "toques"
+    * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
+    * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
+    * No hay ninguna forma de recuperar el escudo  
 * Cambiar el color de lasTimeBubbles
 * Las TimeBubbles solo dan puntos
 * Hacer notar porque salen los fantasmas
