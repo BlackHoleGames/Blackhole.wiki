@@ -4,6 +4,8 @@
 * TimeBombs mas intensas (no encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del scrpit de la sphere no pasa nada, revisar)
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
+* Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
+* Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
 * Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente 
 * Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze)
