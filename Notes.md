@@ -60,7 +60,7 @@
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
-* El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss
+* El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
 * Echar algo mas para atrás el miniBoss
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
