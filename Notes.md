@@ -8,10 +8,10 @@
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
 * Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente 
-* Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze)
+* Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) **(vale hecho, mirad que os parece y que retocar)**
 * La TimeBomb deberia ralentizar el buckle del tunel en la estructura
 * Enseñar permanentemente los controles durante la partida
-* No salir por detras los enemigos
+* No salir por detras los enemigos **(hecho)**
 * Nuevo sistema de vida:
     * No se usará barra de escudos
     * Simplemente tendras dos "toques"
@@ -29,7 +29,7 @@
 * Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
 * Nuevas balas enemigas (Geométricas)
 * Escribir en pantalla: Entering the Black  Hole
-* No salen Ecos durante el timewarp del miniboss
+* No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
 * Los kamikazes se tienen q poner rojos al impactarles
 * Las TimeBubbles se imantan al player 
 * Durante El How to play solo pasa si le das al Start, (te lo tienes q comer 3 segundos)
