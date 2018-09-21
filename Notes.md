@@ -23,7 +23,7 @@
 * Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
 * Poder darle siempre a los reactores **(hecho)**
-* Cambiarle el Material a OFF a los reactores despues de morir
+* Cambiarle el Material a OFF a los reactores despues de morir **(hecho)**
 * Añadir un PS al reactor muerto
 * Ajustar la regeneracion de los puntos debiles del boss
 * Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
