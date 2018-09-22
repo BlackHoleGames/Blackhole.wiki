@@ -33,7 +33,7 @@
 * Los kamikazes se tienen q poner rojos al impactarles
 * Las TimeBubbles se imantan al player 
 * Durante El How to play solo pasa si le das al Start, (te lo tienes q comer 3 segundos)
-* Los restos de destruir los bicchos q se eliminen mucho mas rapido
+* Los restos de destruir los bicchos q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
 * El boss final se tiene q ralentizar
 * Q no pueda entrar el player en la cabeza del boss 
 * Hacer mas visibles los puntos flacos del Boss
