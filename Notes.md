@@ -19,7 +19,7 @@
     * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
     * No hay ninguna forma de recuperar el escudo  
 * Cambiar el color de lasTimeBubbles
-* Las TimeBubbles solo dan puntos
+* Las TimeBubbles solo dan puntos **(hecho)**
 * Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
 * Poder darle siempre a los reactores **(hecho)**
