@@ -8,7 +8,7 @@
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
 * Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho)**
-* Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) **(vale hecho, mirad que os parece y que retocar)**
+* Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) 
 * La TimeBomb deberia ralentizar el buckle del tunel en la estructura
 * Enseñar permanentemente los controles durante la partida
 * No salir por detras los enemigos **(hecho)**
@@ -58,7 +58,7 @@
 * El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior)
 * No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar
 * No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
-* Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
+* Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye) **(he cambiado las explosiones por las explosiones gordas, ahora debería sonar más fuerte)**
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
 * Echar algo mas para atrás el miniBoss **(hecho)**
