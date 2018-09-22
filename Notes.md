@@ -30,7 +30,7 @@
 * Nuevas balas enemigas (Geométricas)
 * Escribir en pantalla: Entering the Black  Hole
 * No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
-* Los kamikazes se tienen q poner rojos al impactarles
+* Los kamikazes se tienen q poner rojos al impactarles **(hecho)**
 * Las TimeBubbles se imantan al player 
 * Durante El How to play solo pasa si le das al Start, (te lo tienes q comer 3 segundos)
 * Los restos de destruir los bicchos q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
@@ -61,7 +61,7 @@
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye)
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
-* Echar algo mas para atrás el miniBoss
+* Echar algo mas para atrás el miniBoss **(hecho)**
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
 * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a)
