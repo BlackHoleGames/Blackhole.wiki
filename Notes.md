@@ -74,7 +74,7 @@
     * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
     * Quedarse en 100% si alcanza el ultimo nivel de velocidad (Faster) (esto es lo mismo q el punto anterior dicho de otra forma)
     * Quedarse en 0 mientras esta invulnerable el jugador 
-    * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp)
+    * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp) **(hecho)**
     * El indicador de GTL no se activa como si tuviera Cooldown, simplemente deberia encenderse
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador
     * Si el jugador muere la GTL deberia saltar directo a x1, la barra de GTL a 0 sin subir hasta despues de la invul
