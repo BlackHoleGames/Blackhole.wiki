@@ -7,7 +7,7 @@
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
-* Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente 
+* Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho)**
 * Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) **(vale hecho, mirad que os parece y que retocar)**
 * La TimeBomb deberia ralentizar el buckle del tunel en la estructura
 * Enseñar permanentemente los controles durante la partida
