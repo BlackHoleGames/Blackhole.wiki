@@ -52,12 +52,12 @@
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
-* El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás
-* El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda)
-* El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble)
-* El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior)
-* No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar
-* No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia
+* El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás **(hecho)**
+* El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda) **(hecho)**
+* El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble) **(hecho)**
+* El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior) **(hecho)**
+* No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar **(hecho)**
+* No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia **(hecho)**
 * Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye) **(he cambiado las explosiones por las explosiones gordas, ahora debería sonar más fuerte)**
 * Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el)
 * El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
