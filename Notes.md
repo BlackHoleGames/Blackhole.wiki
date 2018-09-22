@@ -47,7 +47,7 @@
 * Posibilidad de mostrar las vidas de los bosses
 
 * Si es la ultima vida no te deberias recomponer
-* Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s
+* Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s **(hecho)**
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
