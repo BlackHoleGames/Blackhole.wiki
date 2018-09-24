@@ -53,14 +53,11 @@
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-* GTL (Todo esto es para q el jugador sepa cada cuanto sube la velocidad):
-    * La barra GTL tiene q subir de 0% a 100% a la par q los 5s(siendo 100% a los 5s)
-    * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
-    * Quedarse en 100% si alcanza el ultimo nivel de velocidad (Faster) (esto es lo mismo q el punto anterior dicho de otra forma)
-    * Quedarse en 0 mientras esta invulnerable el jugador 
-    * El indicador de GTL no se activa como si tuviera Cooldown, simplemente deberia encenderse
+* GTL (Todo esto es para q el jugador sepa en que velocidad está):
+    * La GTL actual tiene el icono "encendido"
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador
-    * Si el jugador muere la GTL deberia saltar directo a x1, la barra de GTL a 0 sin subir hasta despues de la invul
+    * Si el jugador muere la GTL deberia saltar directo a x1
 
 ***
 
