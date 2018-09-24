@@ -7,9 +7,9 @@
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE](https://www.youtube.com/watch?v=tH2TyS-_okE)
 * Al impactar a los 4 ojos tiene q sonar sonido de impacto
-* Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
+
 * Menos Lava Tierra
-* TimeBombs mas intensas (no encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del script de la sphere no pasa nada, revisar) **(los parametros estan dentro del script, ahora los he hecho públicos para que puedas poner los que quieras)**
+
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
@@ -50,26 +50,13 @@
 * Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps
 * Poner otra musica al presentar la estructura
 * Ocultar el cursor durante todo el juego
-
 * Posibilidad de cambiar el disparo a la A
 * Posibilidad de mostrar las vidas de los bosses
-
 * Si es la ultima vida no te deberias recomponer
-* Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s **(hecho)**
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
-* El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás **(hecho)**
-* El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda) **(hecho)**
-* El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble) **(hecho)**
-* El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior) **(hecho)**
-* No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar **(hecho)**
-* No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia **(hecho)**
-* Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye) **(he cambiado las explosiones por las explosiones gordas, ahora debería sonar más fuerte)**
-* Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el) **(hecho)**
-* El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
-* Echar algo mas para atrás el miniBoss **(hecho)**
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
 * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a)
@@ -82,7 +69,6 @@
     * Resetear la barra a 0% si sube a un nuevo nivel de GTL (menos en Faster que no hay mas por encima)
     * Quedarse en 100% si alcanza el ultimo nivel de velocidad (Faster) (esto es lo mismo q el punto anterior dicho de otra forma)
     * Quedarse en 0 mientras esta invulnerable el jugador 
-    * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp) **(hecho)**
     * El indicador de GTL no se activa como si tuviera Cooldown, simplemente deberia encenderse
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador
     * Si el jugador muere la GTL deberia saltar directo a x1, la barra de GTL a 0 sin subir hasta despues de la invul
@@ -90,6 +76,21 @@
 ***
 
 ### Arreglado (Buen trabajo equipo de Programmers)
+
+
+* Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp) **(hecho)**
+* El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás **(hecho)**
+* El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda) **(hecho)**
+* El ojo de la fase de cabeza del boss deberia disparar mas a menudo (casi el doble) **(hecho)**
+* El ojo de la fase de cabeza del boss deberia disparar durante la fase de los weak spots (pero tarda el doble que en la fase de estar solo despues de haber subido la velocidad en el punto anterior) **(hecho)**
+* No se deberia poder disparar a los puntos debiles de la cabeza del boss hasta q los cañones empiezan a disparar **(hecho)**
+* No se oye sonido de impacto al darle a los puntos debiles de la fase de cabeza del boss y deberia **(hecho)**
+* Los reactores del boss al morir deberian hacer sonido de explosion gorda (apenas se oye) **(he cambiado las explosiones por las explosiones gordas, ahora debería sonar más fuerte)**
+* Que el Boss se mueva la mitad de rapido para llegar desde que sale hasta la fase de los reactores (para verlo bien antes de pegarte con el) **(hecho)**
+* El jugador no sube GTL o no gana Ghosts durante el TimeWarp del MiniBoss **(issue repetida, esta arreglada)**
+* Echar algo mas para atrás el miniBoss **(hecho)**
+* Al explotar el player en la ultima vida bajar la música de 100% a 0% en 1s **(hecho)**
+* TimeBombs mas intensas (no encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del script de la sphere no pasa nada, revisar) **(los parametros estan dentro del script, ahora los he hecho públicos para que puedas poner los que quieras)**
 * Las balas que han sido ralentizadas por la timebomb ya no pueden volver a serlo (y deberian) (arreglado)
 * Si estabas manteniendo el disparo al spawnear un ghost , este no dispara hasta q lo sueltas y le vuelves a dar (arreglado)
 * si solo haces click en el disparo no dispara (arreglado)
@@ -238,6 +239,8 @@
     * cada vez q recibes un impacto activar la viñeta roja del postprocesado durante 0,1s (lo suyo seria q decayera lento para para suavizar) **(Hecho)**
     * Dentro del agujero negro al enfrentarse al Boss final cambiar el post procesado Normal al MagneticStorm **(Hecho)**
 * El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
+* Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
+
 
 
 ***
