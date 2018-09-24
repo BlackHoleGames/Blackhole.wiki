@@ -6,12 +6,12 @@
     * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb)
     * Si el jugador muere la GTL deberia saltar directo a x1
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
-* Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
-* A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp
-* Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. 
+* Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia **(arreglado)**
+* A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp **(Lo he probado y no me da ese error, probadlo y si sigue lo examinare otra vez)**
+* Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. **(puesto el slomo para que comprobeis si es lo que se busca, el player no esta acelerado)**
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
-* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE](https://www.youtube.com/watch?v=tH2TyS-_okE)
-* Al impactar a los 4 ojos tiene q sonar sonido de impacto
+* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado)**
+* Al impactar a los 4 ojos tiene q sonar sonido de impacto **(hecho)**
 * Menos Lava Tierra
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
@@ -48,17 +48,17 @@
 * Posibilidad de mostrar las vidas de los bosses
 * Si es la ultima vida no te deberias recomponer
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
-* Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande)
+* Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande) **(hecho)**
 * Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
-* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse
+* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho)**
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
-* Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a)
-* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg)
+* Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a) **(creo que esta arreglado, comprobadlo)**
+* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado)**
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-
+**(esta puesto pero no funciona, no se porque, estoy investigando)**
 
 ***
 
