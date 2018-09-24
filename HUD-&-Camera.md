@@ -13,14 +13,12 @@ Sample:
 * In-Game: Checkbook by Allen R. Walden
 
 ### HUD Elements:
-* Lifes
-* Shield Bar
-* TimeBomb Charges
-* Score Points
-* GTL
+* Lifes & Shields
+* TimeBomb 
 * GTL multiplier
+* Score Points
 
-![](https://image.ibb.co/nPdOpp/UIv2.png)
+![](https://image.ibb.co/jsQBMp/HUDv2.png)
 
 ***
 
