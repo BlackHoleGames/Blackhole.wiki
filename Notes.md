@@ -2,7 +2,6 @@
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
 * Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
-* El boss deberia moverse
 * A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp
 * Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. 
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
