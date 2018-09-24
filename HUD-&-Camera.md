@@ -10,7 +10,7 @@ Sample:
 
 ### Fonts: 
 * Title Screen Menu: Airstrike by Iconian Fonts
-* In-Game: (Checkbook by Allen R. Walden) old[Ferret Face by Iconian Fonts](https://www.1001freefonts.com/ferret-face.font)
+* In-Game: [Ferret Face by Iconian Fonts](https://www.1001freefonts.com/ferret-face.font) (Checkbook by Allen R. Walden) old
 
 ### HUD Elements:
 * Lifes & Shields
