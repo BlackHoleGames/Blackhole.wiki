@@ -3,6 +3,7 @@
     * La GTL actual tiene el icono "encendido"
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador
+    * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb)
     * Si el jugador muere la GTL deberia saltar directo a x1
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
 * Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
