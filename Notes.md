@@ -29,7 +29,7 @@
 * Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
 * Añadir un PS al reactor muerto
-* Ajustar la regeneracion de los puntos debiles del boss
+* Ajustar la regeneracion de los puntos debiles del boss **(hecho, esta cambiado mirad que tal)**
 * Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
 * Nuevas balas enemigas (Geométricas)
 * Escribir en pantalla: Entering the Black  Hole
