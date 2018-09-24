@@ -1,4 +1,5 @@
 ### Issues
+* A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp
 * Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. 
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE](https://www.youtube.com/watch?v=tH2TyS-_okE)
