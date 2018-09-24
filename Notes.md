@@ -7,41 +7,30 @@
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE](https://www.youtube.com/watch?v=tH2TyS-_okE)
 * Al impactar a los 4 ojos tiene q sonar sonido de impacto
-
 * Menos Lava Tierra
-
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
-* Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho)**
+* Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho) Podría durar el volumen bajado lo q dura el slowmo?**
 * Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) (Hay q intentar usar una Reverb Zone) 
-* La TimeBomb deberia ralentizar el buckle del tunel en la estructura
-* Enseñar permanentemente los controles durante la partida
-* No salir por detras los enemigos **(hecho)**
+* La TimeBomb deberia ralentizar el buckle del tunel en la estructura (a la espera del truco slowmo)
 * Nuevo sistema de vida:
     * No se usará barra de escudos
     * Simplemente tendras dos "toques"
     * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
     * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
     * No hay ninguna forma de recuperar el escudo  
-* Cambiar el color de lasTimeBubbles **(hecho)**
-* Las TimeBubbles solo dan puntos **(hecho)**
 * Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
-* Poder darle siempre a los reactores **(hecho)**
-* Cambiarle el Material a OFF a los reactores despues de morir **(hecho)**
 * Añadir un PS al reactor muerto
 * Ajustar la regeneracion de los puntos debiles del boss
 * Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
 * Nuevas balas enemigas (Geométricas)
 * Escribir en pantalla: Entering the Black  Hole
-* No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
-* Los kamikazes se tienen q poner rojos al impactarles **(hecho)**
 * Las TimeBubbles se imantan al player 
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
-* Los restos de destruir los Aliens q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
 * El boss final se tiene q ralentizar
 * Q no pueda entrar el player en la cabeza del boss 
 * Hacer mas visibles los puntos flacos del Boss
@@ -77,7 +66,14 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
-
+* Los restos de destruir los Aliens q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
+* No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
+* Los kamikazes se tienen q poner rojos al impactarles **(hecho)**
+* Poder darle siempre a los reactores **(hecho)**
+* Cambiarle el Material a OFF a los reactores despues de morir **(hecho)**
+* Cambiar el color de lasTimeBubbles **(hecho)**
+* Las TimeBubbles solo dan puntos **(hecho)**
+* No salir por detras los enemigos **(hecho)**
 * Que aumente la velocidad del juego (GTL) deberia tener un sonido q no esta implementado y ya esta el la libreria (Player_FX_LevelUp) **(hecho)**
 * El boss no se mueve durante la fase de la cabeza y deberia moverse ligeramente hacia los lados y alante y atrás **(hecho)**
 * El ojo de la fase de cabeza del boss deberia hacer ruido al darle (Hit) Y explotar al morir, (explosion gorda) **(hecho)**
