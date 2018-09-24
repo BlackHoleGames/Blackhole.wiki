@@ -1,4 +1,5 @@
 ### Issues
+* Al impactar a los 4 ojos tiene q sonar sonido de impacto
 * Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
 * Menos Lava Tierra
 * TimeBombs mas intensas (no encuentro el acceso a la velocidad a la q baja el juego y cuando cambia la duracion del script de la sphere no pasa nada, revisar) **(los parametros estan dentro del script, ahora los he hecho públicos para que puedas poner los que quieras)**
