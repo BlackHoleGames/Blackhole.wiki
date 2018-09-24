@@ -18,7 +18,7 @@ Sample:
 * GTL multiplier
 * Score Points
 
-![](https://image.ibb.co/jsQBMp/HUDv2.png)
+![](https://preview.ibb.co/hNMbMp/HUDv2.png)
 
 ***
 
