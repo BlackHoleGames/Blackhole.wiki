@@ -1,5 +1,9 @@
 ### Issues
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
+    * La GTL actual tiene el icono "encendido"
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
+    * Durante SlowMotion no se deberia estar encendido ningun multiplicador
+    * Si el jugador muere la GTL deberia saltar directo a x1
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
 * Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
 * A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp
@@ -53,11 +57,7 @@
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-* GTL (Todo esto es para q el jugador sepa en que velocidad está):
-    * La GTL actual tiene el icono "encendido"
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
-    * Durante SlowMotion no se deberia estar encendido ningun multiplicador
-    * Si el jugador muere la GTL deberia saltar directo a x1
+
 
 ***
 
