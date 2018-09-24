@@ -1,4 +1,5 @@
 ### Issues
+* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE](https://www.youtube.com/watch?v=tH2TyS-_okE)
 * Al impactar a los 4 ojos tiene q sonar sonido de impacto
 * Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
 * Menos Lava Tierra
