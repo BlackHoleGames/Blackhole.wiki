@@ -1,4 +1,5 @@
 ### Issues
+* Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
 * Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
 * El boss deberia moverse
