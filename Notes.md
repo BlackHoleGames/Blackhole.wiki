@@ -1,4 +1,7 @@
 ### Issues
+* Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
+* Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia
+* El boss deberia moverse
 * A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp
 * Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. 
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
@@ -23,7 +26,7 @@
     * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
     * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
     * No hay ninguna forma de recuperar el escudo  
-* Cambiar el color de lasTimeBubbles
+* Cambiar el color de lasTimeBubbles **(hecho)**
 * Las TimeBubbles solo dan puntos **(hecho)**
 * Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
@@ -37,8 +40,8 @@
 * No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
 * Los kamikazes se tienen q poner rojos al impactarles **(hecho)**
 * Las TimeBubbles se imantan al player 
-* Durante El How to play solo pasa si le das al Start, (te lo tienes q comer 3 segundos)
-* Los restos de destruir los bicchos q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
+* Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
+* Los restos de destruir los Aliens q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
 * El boss final se tiene q ralentizar
 * Q no pueda entrar el player en la cabeza del boss 
 * Hacer mas visibles los puntos flacos del Boss
@@ -46,7 +49,7 @@
 * Espaciar los momentos, hasta q no hayan ni enemigos ni balas no entrar en los TimeWarps
 * Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps
 * Poner otra musica al presentar la estructura
-* Ocultar el cursor urante todo el juego
+* Ocultar el cursor durante todo el juego
 
 * Posibilidad de cambiar el disparo a la A
 * Posibilidad de mostrar las vidas de los bosses
