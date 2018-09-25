@@ -22,11 +22,11 @@
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
 * Si es la ultima vida no te deberias recomponer **(Hecho)**
-* 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
+* 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total) **(Hecho)**
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player**
-* Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra) **(Work In Progress)**
-* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Work In Progress)**
+* Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra) **(Hecho)**
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho)**
 
 ***
 
