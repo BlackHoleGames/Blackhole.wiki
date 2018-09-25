@@ -42,11 +42,11 @@
 * Posibilidad de mostrar las vidas de los bosses
 * Si es la ultima vida no te deberias recomponer
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
-* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho)**
+* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player**
+* En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
-* Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a) **(creo que esta arreglado, comprobadlo)**
-* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado)**
+* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado) grande, pero podria empezar el sonido de EnterTheBlackHole a la vez que empieza a bajar? **
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
 * Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
@@ -57,7 +57,7 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
-
+* Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a) **(creo que esta arreglado, comprobadlo)**
 * Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande) **(hecho)**
 * Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps **(hecho)**
 * Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla) **(hecho)**
