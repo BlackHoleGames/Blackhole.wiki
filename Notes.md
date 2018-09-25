@@ -5,7 +5,7 @@
 * Menu de pausa, controles y salir durtante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas)
-* Ocultar el cursor durante todo el juego **(Work In Progress)**
+* Ocultar el cursor durante todo el juego **(Hecho)**
 * Menos Lava Tierra
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
