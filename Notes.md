@@ -1,4 +1,5 @@
 ### Issues
+* Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * La GTL actual tiene el icono "encendido"
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
@@ -6,12 +7,10 @@
     * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb)
     * Si el jugador muere la GTL deberia saltar directo a x1
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
-* Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia **(arreglado)**
 * A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp **(Lo he probado y no me da ese error, probadlo y si sigue lo examinare otra vez)**
 * Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. **(puesto el slomo para que comprobeis si es lo que se busca, el player no esta acelerado)**
 * Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
-* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado)**
-* Al impactar a los 4 ojos tiene q sonar sonido de impacto **(hecho)**
+* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia**
 * Menos Lava Tierra
 * Cambiar efecto de las TimeBombs
 * Hacer nueva UI de las TimeBombs
@@ -19,37 +18,29 @@
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
 * Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho) Podría durar el volumen bajado lo q dura el slowmo?**
-* Cambiar los sonidos durante la TimeBomb (y el Slowmo)(Disparo alien, Destruccion alien y salto kamikaze) (Hay q intentar usar una Reverb Zone) 
-* La TimeBomb deberia ralentizar el buckle del tunel en la estructura (a la espera del truco slowmo)
 * Nuevo sistema de vida:
     * No se usará barra de escudos
     * Simplemente tendras dos "toques"
     * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
     * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
+    * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
     * No hay ninguna forma de recuperar el escudo  
-* Hacer notar porque salen los fantasmas
 * Mas intenso el aviso del chargedshot
 * Añadir un PS al reactor muerto
-* Ajustar la regeneracion de los puntos debiles del boss **(hecho, esta cambiado mirad que tal)**
-* Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla)
 * Nuevas balas enemigas (Geométricas)
 * Escribir en pantalla: Entering the Black  Hole
 * Las TimeBubbles se imantan al player 
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
-* El boss final se tiene q ralentizar
 * Q no pueda entrar el player en la cabeza del boss 
 * Hacer mas visibles los puntos flacos del Boss
 * Menu de pausa, controles y salir durtante el juego
 * Espaciar los momentos, hasta q no hayan ni enemigos ni balas no entrar en los TimeWarps
-* Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps
 * Poner otra musica al presentar la estructura
 * Ocultar el cursor durante todo el juego
 * Posibilidad de cambiar el disparo a la A
 * Posibilidad de mostrar las vidas de los bosses
 * Si es la ultima vida no te deberias recomponer
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
-* Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande) **(hecho)**
-* Hay dos CamSwitchable Player, que utilidad tiene cada uno? 
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho)**
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * Los snipers a veces no te matan de golpe
@@ -64,6 +55,15 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
+
+
+* Alejar un 50% mas el agujero negro (Que lo he hecho el doble de grande) **(hecho)**
+* Falta el camera shacking y todo el feedback del PS_Alert cuando te chocas durante los TimeWarps **(hecho)**
+* Mas intenso el vuelo del TimeWarp (las estrellas q vienen a pantalla) **(hecho)**
+* Hacer notar porque salen los fantasmas **(hecho)**
+* Ajustar la regeneracion de los puntos debiles del boss **(hecho, esta cambiado mirad que tal)**
+* Al impactar a los 4 ojos tiene q sonar sonido de impacto **(hecho)**
+* Se le puede pegar al ojo del boss cuando está entrando en pantalla (o al menos hace ruido de impacto) y no deberia **(arreglado)**
 * Los restos de destruir los Aliens q se eliminen mucho mas rapido **(hecho, está a 1 segundo)**
 * No salen Ecos durante el timewarp del miniboss **(estaba montado para que no se incrementara la gtl en timewarp, ahora lo he cambiado para que lo haga incluso cuando estas en timewarp)**
 * Los kamikazes se tienen q poner rojos al impactarles **(hecho)**
