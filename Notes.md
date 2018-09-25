@@ -2,7 +2,7 @@
 
 **LAS MAS IMPORTANTES:**
 * Necesito meterle mano a los parametros del Slowmo (tiene q ralentizarse instantaneamente para q responda bien al input del player y durar mas), quiero tocar duracion/intensidad
-* Menu de pausa, controles y salir durtante el juego
+* Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas)
 * Ocultar el cursor durante todo el juego **(Hecho)**
