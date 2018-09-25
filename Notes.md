@@ -5,8 +5,7 @@
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas)
-* Ocultar el cursor durante todo el juego **(Hecho)**
-* Menos Lava Tierra
+
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * La GTL actual tiene el icono "encendido" **(Work In Progress)**
@@ -18,7 +17,7 @@
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp 
 * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
-* El colliDer del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
+* El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
 * Escribir en pantalla: Entering the Black  Hole **(Work In Progress)**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
@@ -57,6 +56,10 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
+
+
+* Ocultar el cursor durante todo el juego **(Hecho)**
+* Menos Lava Tierra **(hecho)**
 * Nuevo sistema de vida: (esto esta hecho no?)
     * No se usará barra de escudos
     * Simplemente tendras dos "toques"
