@@ -16,14 +16,8 @@
     * Si el jugador muere la GTL deberia saltar directo a x1
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
 * Crear un momento validacion de la Timebomb durante el juego
-* Hacer saber q se pueden usar en TimeWarp
-* Nuevo sistema de vida: (esto esta hecho no?)
-    * No se usará barra de escudos
-    * Simplemente tendras dos "toques"
-    * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
-    * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
-    * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
-    * No hay ninguna forma de recuperar el escudo 
+* Hacer saber q se pueden usar en TimeWarp 
+* Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
 * El colliDer del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
 * Escribir en pantalla: Entering the Black  Hole
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
@@ -63,7 +57,12 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
-
+* Nuevo sistema de vida: (esto esta hecho no?)
+    * No se usará barra de escudos
+    * Simplemente tendras dos "toques"
+    * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
+    * Cuando el jugador recibe un segundo impacto sin tener escudo muere (los rayos te matan directo)
+    * No hay ninguna forma de recuperar el escudo
 * Hacer nueva UI de las TimeBombs (hecho)
 * Que la TimeBomb no ralentice todo (efectos de particulas de meteoritos, la tierra, etc) nos está cascando el efecto. Me gustaría probar de ralentizar con la TimeBomb exactamente igual que si fuera un SlowMotion. **(puesto el slomo para que comprobeis si es lo que se busca, el player no esta acelerado)**
 * Hay impactos q no te hacen daño, se ve con las 2 primeras naves enemigas (pasa a lo largo de todo el juego, cuesta ver por q las balas van de 3 en 3 y te da la 2a) **(creo que esta arreglado, comprobadlo)**
