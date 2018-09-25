@@ -17,7 +17,7 @@
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp
-* Nuevo sistema de vida: (ESTO ESTA HECHO NO?)
+* Nuevo sistema de vida: (esto esta hecho no?)
     * No se usará barra de escudos
     * Simplemente tendras dos "toques"
     * Cuando el jugador recibe el primer impacto: Slowmo y pierde el escudo (cambiamos el icono de la Ui)
