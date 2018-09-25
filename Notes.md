@@ -21,7 +21,7 @@
 * Escribir en pantalla: Entering the Black  Hole **(Work In Progress)**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
-* Si es la ultima vida no te deberias recomponer **(Work In Progress)**
+* Si es la ultima vida no te deberias recomponer **(Hecho)**
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player**
