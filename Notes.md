@@ -3,31 +3,31 @@
 **LAS MAS IMPORTANTES:**
 * Necesito meterle mano a los parametros del Slowmo (tiene q ralentizarse instantaneamente para q responda bien al input del player y durar mas), quiero tocar duracion/intensidad
 * Menu de pausa, controles y salir durtante el juego
-* Escena final (mensaje y creditos)
+* Escena final (mensaje y creditos) **(Work In Progress)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas)
-* Ocultar el cursor durante todo el juego
+* Ocultar el cursor durante todo el juego **(Work In Progress)**
 * Menos Lava Tierra
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
-    * La GTL actual tiene el icono "encendido"
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado) para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)
-    * Durante SlowMotion no se deberia estar encendido ningun multiplicador
-    * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb)
-    * Si el jugador muere la GTL deberia saltar directo a x1
+    * La GTL actual tiene el icono "encendido" **(Work In Progress)**
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Work In Progress)**
+    * Durante SlowMotion no se deberia estar encendido ningun multiplicador **(Work In Progress)**
+    * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb) **(Work In Progress)**
+    * Si el jugador muere la GTL deberia saltar directo a x1 **(Work In Progress)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
 * Crear un momento validacion de la Timebomb durante el juego
 * Hacer saber q se pueden usar en TimeWarp 
 * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
 * El colliDer del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
-* Escribir en pantalla: Entering the Black  Hole
+* Escribir en pantalla: Entering the Black  Hole **(Work In Progress)**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
-* Si es la ultima vida no te deberias recomponer
+* Si es la ultima vida no te deberias recomponer **(Work In Progress)**
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total)
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player**
-* Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra)
-* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto)
+* Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra) **(Work In Progress)**
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Work In Progress)**
 
 ***
 
