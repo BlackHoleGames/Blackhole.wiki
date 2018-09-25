@@ -3,6 +3,7 @@
 **LAS MAS IMPORTANTES:**
 
 * Menu de pausa, controles y salir durtante el juego
+* Escena final (mensaje y creditos)
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen
 * Ocultar el cursor durante todo el juego
 * Menos Lava Tierra
