@@ -1,4 +1,5 @@
 ### Issues
+* El colldier del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * La GTL actual tiene el icono "encendido"
