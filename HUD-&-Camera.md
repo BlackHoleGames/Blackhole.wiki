@@ -1,6 +1,6 @@
 * [TitleScreen Menu](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#title-screen-menu)
 * [In-Game Cameras](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#ingame-cameras)
-* Pause Tutorials
+* [Pause Tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials)
 
 
 
