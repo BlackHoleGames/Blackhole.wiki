@@ -1,6 +1,9 @@
 ### Issues
 
 **LAS MAS IMPORTANTES:**
+
+* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve
+* Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
 * Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
