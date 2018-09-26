@@ -8,7 +8,7 @@
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas) **(Añadido un espaciado, es publica y se borran los proyectiles pero no saco los sistemas de particulas ya veré si puedo)**
-* Usar la fuente 
+* Usar la fuente Airstrike para las letras de las escenas (La del final esta con la descartada)
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * La GTL actual tiene el icono "encendido" **(Work In Progress)**
