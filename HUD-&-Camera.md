@@ -1,8 +1,8 @@
 ### Title Screen Menu
 * Ref: [Gradius (NES)](https://www.youtube.com/watch?v=xKnT_XQsFyU)
 * Spacecraft image is cursor
-* When PLAY button is pressed the word flickers
-* When QUIT button is pressed the player has to confirm (Yes or No)
+* When **PLAY** button is pressed the word flickers
+* When **QUIT** button is pressed the player has to confirm (Yes or No)
 
 Sample:
 
