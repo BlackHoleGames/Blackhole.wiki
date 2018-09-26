@@ -24,19 +24,15 @@ Sample:
 
 ### Camera
 * There is a Camera Shake when player is hit
-* When changing from Normal to Time Warp or around, the player **must be set to the same YZ_axis coords** (to avoid camera-changing bugs because player can not move on the Y_axis when is in faster(x2) or in the Z_axis when is in Fast(x1.5))
+* When changing from Normal to Time Warp or around, the player **must be set to the same YZ_axis coords** (to avoid camera-changing bugs because player can NOT move on the Y_axis when is TimeWarp and viceversa
 
 **Camera 1: Normal**
-* Iclined view with perspective
-* Slowly follows the player in X-axis
-* The player cannot overlap the Hud elements
+* Aerial view with perspective
 
 ![](https://image.ibb.co/hpjkU8/Camera2.jpg)
 
 **Camera 2: Time Warp**
 * Third person view from back with perspective
-* Slowly follows the player in X and Y-axis
-* The player **can** overlap the Hud elements
 
 ![](https://image.ibb.co/dWeVwo/Camera3.jpg)
 
@@ -44,6 +40,6 @@ Sample:
 
 ### Post-Processing Profiles
 
-* Normal
-* Black Hole
+* Normal (clean)
+* Black Hole (noise and distorted)
 
