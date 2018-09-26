@@ -9,7 +9,7 @@ Sample:
 ![](https://image.ibb.co/nzMn2z/Positions_Sample.png)
 
 ### Fonts: 
-* Title Screen Menu: Airstrike by Iconian Fonts
+* Title Screen Menu: [Airstrike by Iconian Fonts](https://www.1001freefonts.com/airstrike.font)
 * In-Game: [Ferret Face by Iconian Fonts](https://www.1001freefonts.com/ferret-face.font) (Checkbook by Allen R. Walden) old
 
 ### HUD Elements:
