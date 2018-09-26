@@ -26,7 +26,7 @@
 * Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
-* En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
+* En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan) **(lo acabo de comprobar y si que se ralentizan tanto con las timebombs como con el slomo al impactar)**
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player**
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho) Ya está casi pero cuando vuelve la imagen la camara sale super cerca y no se puede jugar** 
 
