@@ -1,6 +1,7 @@
 ### Issues
 
 **LAS MAS IMPORTANTES:**
+* Hacer nuevos the 4 eyes
 * Necesito meterle mano a los parametros del Slowmo (tiene q ralentizarse instantaneamente para q responda bien al input del player y durar mas), quiero tocar duracion/intensidad **(volvemos a la timebomb, retirad este punto)**
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
