@@ -4,7 +4,7 @@
 
 * Pause tutorials **(Se puede pausar el juego, botón X)**
 * New HowToPlay image
-* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve
+* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace)**
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
 * Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
