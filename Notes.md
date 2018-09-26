@@ -32,6 +32,10 @@
 
 **NO TAN IMPORTANTES (no por eso no hacerlas):**
 
+* Poner el efecto de la timebomb en el slowmo
+* Ralentizar el ps de los Ghost (solo la nave)
+* Ralentizar las burbujas
+* Ralentizar las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
 * Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
