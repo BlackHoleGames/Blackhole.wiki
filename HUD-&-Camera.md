@@ -22,7 +22,7 @@ Sample:
 
 ***
 
-### Camera
+### inGame Cameras
 * There is a Camera Shake when player is hit
 * When changing from Normal to Time Warp or around, the player **must be set to the same YZ_axis coords** (to avoid camera-changing bugs because player can NOT move on the Y_axis when is TimeWarp and viceversa
 
