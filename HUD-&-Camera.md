@@ -47,10 +47,36 @@ Sample:
 
 ### Pause Tutorials
 
+Main Weapon (blue laser) and TimeBomb are disabled when the game starts
+
 **Laser use**
 
-* Main Weapon (Blue Laser) disabled
 * The game is paused when the first enemy appears
 * Screen Message: Press RT or LeftClick to fire
 * 1 sec delay
 * Only RT or LeftClick unpause the game
+* Main weapon enabled
+
+**TimeBomb use**
+
+* Second enemy (armored) hit points set to 50000 
+* The game is paused when fires the last of 5 bullets
+* Screen Message: Press A or SpaceBar to Slow Time
+* TimeBomb UI icon blinks
+* 1 sec delay
+* Only A or SpaceBar unpause the game
+* TimeBomb
+* TimeBomb is in Cooldown
+* TimeBomb enabled 
+
+**TimeBomb during TimeWarp use**
+
+* When the Bus is on first plane the game is paused
+* Screen Message: Press A or SpaceBar to dodge easer
+* TimeBomb UI icon blinks
+* 1 sec delay
+* Only A or SpaceBar unpause the game
+* TimeBomb
+* TimeBomb is in Cooldown
+
+
