@@ -1,5 +1,5 @@
 * [TitleScreen Menu](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#title-screen-menu)
-* [in-Game Cameras](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#ingame-cameras)
+* [In-Game Cameras](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#ingame-cameras)
 * Pause Tutorials
 
 
@@ -30,7 +30,7 @@ Sample:
 
 ***
 
-### inGame Cameras
+### In-Game Cameras
 * There is a Camera Shake when player is hit
 * When changing from Normal to Time Warp or around, the player **must be set to the same YZ_axis coords** (to avoid camera-changing bugs because player can NOT move on the Y_axis when is TimeWarp and viceversa
 
