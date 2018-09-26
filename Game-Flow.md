@@ -2,6 +2,12 @@
 
 ***
 
-### TitleScreen Circuit (Classic Arcade Style)
+### TitleScreen circuit (Classic Arcade Style)
 
 ![](https://image.ibb.co/h4Fxz9/Flow_Title_Screen_Circuit.jpg)
+
+***
+
+### History circuit
+
+![](https://image.ibb.co/dBrFmp/Flow_History.jpg)
