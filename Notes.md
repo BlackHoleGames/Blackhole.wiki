@@ -2,6 +2,8 @@
 
 **LAS MAS IMPORTANTES:**
 
+* Pause tutorials
+* New HowToPlay image
 * El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
 * Hacer nuevos the 4 eyes
