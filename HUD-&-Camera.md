@@ -43,3 +43,13 @@ Sample:
 * Normal (clean)
 * Black Hole (noise and distorted)
 
+***
+
+### Pause Tutorials
+
+**1. Laser use**
+    * Main Weapon (Blue Laser) disabled
+    * The game is paused when the first enemy appears
+    * Screen Message: Press RT or LeftClick to fire
+    * 1 sec delay
+    * Only RT or LeftClick unpause the game
