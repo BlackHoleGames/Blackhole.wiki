@@ -23,7 +23,7 @@
 * Hacer saber q se pueden usar en TimeWarp 
 * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
-* Escribir en pantalla: Entering the Black  Hole **(Work In Progress)**
+* Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss 
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan)
