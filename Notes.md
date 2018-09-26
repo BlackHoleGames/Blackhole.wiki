@@ -34,6 +34,7 @@
 
 **NO TAN IMPORTANTES (no por eso no hacerlas):**
 
+* Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
 * Poner el efecto de la timebomb en el slowmo
 * Ralentizar el ps de los Ghost (solo la nave)
 * Ralentizar las burbujas
