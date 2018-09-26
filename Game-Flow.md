@@ -8,6 +8,6 @@
 
 ***
 
-### History circuit
+### History circuit (4s +4s +4s)
 
 ![](https://image.ibb.co/de4MsU/Flow_History.jpg)
