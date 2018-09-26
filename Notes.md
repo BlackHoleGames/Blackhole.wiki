@@ -2,7 +2,7 @@
 
 **LAS MAS IMPORTANTES:**
 
-* Pause tutorials
+* Pause tutorials **(Se puede pausar el juego, botón X)**
 * New HowToPlay image
 * El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
