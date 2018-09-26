@@ -13,7 +13,7 @@
 * Usar la fuente Airstrike para las letras de las escenas (La del final esta con la descartada)
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia** **(esta puesto, funciona y lo comprobé, la timebomb dura tan poco que no se aprecia)**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
-    * La GTL actual tiene el icono "encendido" **(Work In Progress)**
+    * La GTL actual tiene el icono "encendido" **(Hecho)**
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Work In Progress)**
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador **(Work In Progress)**
     * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb) **(Work In Progress)**
