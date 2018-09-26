@@ -1,3 +1,11 @@
+* TitleScreen Menu
+* inGame Cameras
+* Pause Tutorials
+
+
+
+***
+
 ### Title Screen Menu
 * Ref: [Gradius (NES)](https://www.youtube.com/watch?v=xKnT_XQsFyU)
 * Spacecraft image is cursor
@@ -8,7 +16,7 @@ Sample:
 
 ![](https://image.ibb.co/nzMn2z/Positions_Sample.png)
 
-### Fonts: 
+**Fonts:** 
 * Title Screen Menu: [Airstrike by Iconian Fonts](https://www.1001freefonts.com/airstrike.font)
 * In-Game: [Ferret Face by Iconian Fonts](https://www.1001freefonts.com/ferret-face.font)
 
@@ -36,9 +44,7 @@ Sample:
 
 ![](https://image.ibb.co/dWeVwo/Camera3.jpg)
 
-***
-
-### Post-Processing Profiles
+**Post-Processing Profiles:**
 
 * Normal (clean)
 * Black Hole (noise and distorted)
