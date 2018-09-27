@@ -31,9 +31,7 @@
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
 * Ralentizar las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
-* Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
-* Mas intenso el aviso del chargedshot
-* Añadir un PS al reactor muerto
+
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
 * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado) grande, pero podria empezar el sonido de EnterTheBlackHole a la vez que empieza a bajar? **
 
@@ -41,7 +39,8 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
-
+* Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)**(Hecho, buen trabajo Esteban, q guapo eres)**
+* Mas intenso el aviso del chargedshot **(hecho)**
 * La GTL actual tiene el icono "encendido" **(Hecho)**
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player** **(añadido el collider a la explosion)**
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho) Ya está casi pero cuando vuelve la imagen la camara sale super cerca y no se puede jugar** **(arreglado)**
