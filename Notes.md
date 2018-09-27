@@ -8,11 +8,9 @@
 * Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss)
 * El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
-* El juego hace un Slowmo despues de reconstruirse, no deberia
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * New HowToPlay image
-* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace) se puede mirar una build anterior y reajustar tal y como estaba? lo mismo deja de pasar eso**
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
 * Cuando te dan la primera vez se deberia cambiar el icono de vida con escudo por uno sin escudo
 * Hacer nuevos the 4 eyes
@@ -21,17 +19,10 @@
 * Usar la fuente Airstrike para las letras de las escenas (La del final esta con la descartada)
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al subir)(q parpadee mas rapido, lo mismo en 1s)**
-    * Si el jugador muere la GTL deberia saltar directo a x1 **(Hecho)(no va al x1 y luego no se enciende ninguno hasta q sube a x1,5)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
-* Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
 * Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
-* Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
-* Q no pueda entrar el player en la cabeza del boss (No me funcionan los collider pero se podria arreglar limitando la Z del player durante el combate con la cabeza a 14, pero luego en los 4 ojos quitar esta limitacion)
-* En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan) **(lo acabo de comprobar y si que se ralentizan tanto con las timebombs como con el slomo al impactar)**
-
-* Poner el PS de la timebomb en el slowmo
-* Las balas del player no deberian traspasar los objetos esquivables (meteoritos, torre eiffel, coches , autobus, muros y demas cosas de la estruct) creo q solo les falta el tag adecuado
+* Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos)
 
 ***
 
