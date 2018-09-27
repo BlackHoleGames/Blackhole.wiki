@@ -11,7 +11,7 @@
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * New HowToPlay image
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
-* Cuando te dan la primera vez se deberia cambiar el icono de vida con escudo por uno sin escudo
+* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo
 * Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
@@ -19,12 +19,13 @@
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
-* El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
-* Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
+* El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando) tengo una idea para hacer entre los dos
+* Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos)
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
-* Ralentizar las balas enemigas (llama, bala y chispas al petar)
+* Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
+* En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará
 
 ***
 
