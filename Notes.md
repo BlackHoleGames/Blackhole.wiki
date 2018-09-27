@@ -6,8 +6,8 @@
 * Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 * Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss)
-* El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores
-* Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
+* El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)**
+* Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse **(hecho)**
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * New HowToPlay image
@@ -20,7 +20,7 @@
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
-* El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando) tengo una idea para hacer entre los dos
+* El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando) tengo una idea para hacer entre los dos **(he ajustado un poco para que el laser quite el collider un poco antes, justo cuando no hay rayo)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos)
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
