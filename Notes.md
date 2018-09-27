@@ -23,22 +23,16 @@
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
 * Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos)
-
-***
-
-**NO TAN IMPORTANTES (no por eso no hacerlas):**
-
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
 * Ralentizar las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
-
-* Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
-* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado) grande, pero podria empezar el sonido de EnterTheBlackHole a la vez que empieza a bajar? **
 
 ***
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
+
+* La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado)**
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)**(Hecho, buen trabajo Esteban, q guapo eres)**
 * Mas intenso el aviso del chargedshot **(hecho)**
 * La GTL actual tiene el icono "encendido" **(Hecho)**
