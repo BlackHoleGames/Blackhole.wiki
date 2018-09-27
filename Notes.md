@@ -5,7 +5,7 @@
 * Ya no hay UI roja, fuera toda
 * Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
-* Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss)
+* Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss) **(hecho)**
 * El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)**
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse **(hecho)**
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
