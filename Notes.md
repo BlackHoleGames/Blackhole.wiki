@@ -3,7 +3,7 @@
 **LAS MAS IMPORTANTES:**
 
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
-* Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los pause tutorials: 
+* Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * New HowToPlay image
 * El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace)**
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
