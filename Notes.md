@@ -1,10 +1,10 @@
 ### Issues
 
 **LAS MAS IMPORTANTES:**
-* **COMPROBAD LAS COSAS Q ME SALEN DEMASIADAS COSAS TARADAS NO VAYA A SER MI ORDENA Q YA HASTA DUDO**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
 * Se me ve el canvas mas pequeño q mi pantalla
+* El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
 * El juego hace un Slowmo despues de reconstruirse, no deberia
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
