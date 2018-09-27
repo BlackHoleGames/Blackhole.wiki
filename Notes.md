@@ -5,7 +5,6 @@
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
 * Se me ve el canvas mas pequeño q mi pantalla
-* Muchas veces se buggea la TimeBomb y no la puedes disparar mas durante la partida
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
 * El juego hace un Slowmo despues de reconstruirse, no deberia
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
@@ -13,6 +12,7 @@
 * New HowToPlay image
 * El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace) se puede mirar una build anterior y reajustar tal y como estaba? lo mismo deja de pasar eso**
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
+* Cuando te dan la primera vez se deberia cambiar el icono de vida con escudo por uno sin escudo
 * Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
@@ -31,7 +31,7 @@
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan) **(lo acabo de comprobar y si que se ralentizan tanto con las timebombs como con el slomo al impactar)**
 
 * Poner el PS de la timebomb en el slowmo
-* Las balas del player no deberian traspasar los objetos esquivables (meteoritos, torre eiffel, caoches , autobus, muros y demas cosas de la estruct) creo q solo les falta el tag adecuado
+* Las balas del player no deberian traspasar los objetos esquivables (meteoritos, torre eiffel, coches , autobus, muros y demas cosas de la estruct) creo q solo les falta el tag adecuado
 
 ***
 
@@ -41,24 +41,10 @@
 * Ralentizar las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
-* Hacer nuevo PS para los choques con los meteoritos (o miscellaneous)
-* A veces tirando una TimeBomb solo se sube el volumen (sin bajarse y se queda subido), deberia bajar y quedar siempre igual despues de la TimeBomb, ha pasado durante el 1er TimeWarp **(Lo he probado y no me da ese error, probadlo y si sigue lo examinare otra vez)**
-* Pregunta del millón: En caso de poner Slowmo en la TimeBomb podriamos acelerar el movimiento, bajar el coolddown del disparo del player y que las balas vayan mas rápido para contrarestar su ralentizacion durante el Slowmo? (no hacer esto)
-* Cambiar efecto de las TimeBombs
-* Bajar el Volumen de golpe durante la TimeBomb (y el Slowmo)y q suba progresivamente **(hecho) Podría durar el volumen bajado lo q dura el slowmo?**
 * Mas intenso el aviso del chargedshot
 * Añadir un PS al reactor muerto
-* Nuevas balas enemigas (Geométricas)
-* Las TimeBubbles se imantan al player 
-* Hacer mas visibles los puntos flacos del Boss
-* Poner otra musica al presentar la estructura
-* Posibilidad de cambiar el disparo a la A
-* Posibilidad de mostrar las vidas de los bosses
 * Los Ghosts no deberian dañar con el contacto a los aliens (esto hace q los kamikazes no lleguen bien contra el jugador)
-* Los snipers a veces no te matan de golpe
 * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado) grande, pero podria empezar el sonido de EnterTheBlackHole a la vez que empieza a bajar? **
-* Deberian estar las viñetas rojas del postpo cuando te dan, suavizadas. Y las q "laten" durante la alerta (a 0 de vida)
-**(esta puesto pero no funciona, no se porque, estoy investigando)**
 
 ***
 
