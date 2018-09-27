@@ -2,6 +2,7 @@
 
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * YA NO HAY SLOWMO, lo cambiamos por una TimeBomb de emergencia, q se dispara sola y le pisa el CD a la del jugador, Si mueres (fragmentacion) no salta la TimeBomb de emergencia
+* Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida
 * El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 * Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss)
