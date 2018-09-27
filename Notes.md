@@ -17,10 +17,8 @@
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
 * Usar la fuente Airstrike para las letras de las escenas (La del final esta con la descartada)
-
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
-    * La GTL actual tiene el icono "encendido" **(Hecho)**
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al subir)**
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al subir)(q parpadee mas rapido, lo mismo en 1s)**
     * Durante SlowMotion no se deberia estar encendido ningun multiplicador **(Hecho)(luego no vuelve al x1 y se queda asi)** 
     * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb) **(Work In Progress)**
     * Si el jugador muere la GTL deberia saltar directo a x1 **(Hecho)(no va al x1 y luego no se enciende ninguno hasta q sube a x1,5)**
@@ -31,17 +29,15 @@
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
 * Q no pueda entrar el player en la cabeza del boss (No me funcionan los collider pero se podria arreglar limitando la Z del player durante el combate con la cabeza a 14, pero luego en los 4 ojos quitar esta limitacion)
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan) **(lo acabo de comprobar y si que se ralentizan tanto con las timebombs como con el slomo al impactar)**
-* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player** **(añadido el collider a la explosion)**
-* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho) Ya está casi pero cuando vuelve la imagen la camara sale super cerca y no se puede jugar** **(arreglado)**
+
+* Poner el PS de la timebomb en el slowmo
+* Las balas del player no deberian traspasar los objetos esquivables (meteoritos, torre eiffel, caoches , autobus, muros y demas cosas de la estruct) creo q solo les falta el tag adecuado
 
 ***
 
 **NO TAN IMPORTANTES (no por eso no hacerlas):**
 
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
-* Poner el efecto de la timebomb en el slowmo
-* Ralentizar el ps de los Ghost (solo la nave)
-* Ralentizar las burbujas
 * Ralentizar las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)
@@ -69,7 +65,9 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
-
+* La GTL actual tiene el icono "encendido" **(Hecho)**
+* Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player** **(añadido el collider a la explosion)**
+* El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho) Ya está casi pero cuando vuelve la imagen la camara sale super cerca y no se puede jugar** **(arreglado)**
 * Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia** **(esta puesto, funciona y lo comprobé, la timebomb dura tan poco que no se aprecia)**
 * Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas) **(Añadido un espaciado, es publica y se borran los proyectiles, instancio los PS_hit ahora)**
 * Si es la ultima vida no te deberias recomponer **(Hecho)**
