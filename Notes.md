@@ -1,6 +1,5 @@
 ### Issues
 
-**LAS MAS IMPORTANTES:**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * YA NO HAY SLOWMO, lo cambiamos por una TimeBomb de emergencia, q se dispara sola y le pisa el CD a la del jugador, Si mueres (fragmentacion) no salta la TimeBomb de emergencia
 * El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
