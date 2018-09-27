@@ -4,6 +4,7 @@
 * **COMPROBAD LAS COSAS Q ME SALEN DEMASIADAS COSAS TARADAS NO VAYA A SER MI ORDENA Q YA HASTA DUDO**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
+* Se me ve el canvas mas pequeño q mi pantalla
 * Muchas veces se buggea la TimeBomb y no la puedes disparar mas durante la partida
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
 * El juego hace un Slowmo despues de reconstruirse, no deberia
