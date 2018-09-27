@@ -1,32 +1,34 @@
 ### Issues
 
 **LAS MAS IMPORTANTES:**
-
+* **COMPROBAD LAS COSAS Q ME SALEN DEMASIADAS COSAS TARADAS NO VAYA A SER MI ORDENA Q YA HASTA DUDO**
+* Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb
+* El reverb esta siempre activo, no funciona, lo quitamos y cambiamos el sonido de las explosiones y del disparo de los aliens/player y ya (haré versiones)
+* Muchas veces se buggea la TimeBomb y no la puedes disparar mas durante la partida
+* Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse
+* El juego hace un Slowmo despues de reconstruirse, no deberia
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * New HowToPlay image
-* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace)**
+* El slowmo no funciona como antes, ralentiza demasiado y el avion no se ve **(El slomo es ajustable, lo de la nave no se porque lo hace) se puede mirar una build anterior y reajustar tal y como estaba? lo mismo deja de pasar eso**
 * Te tienen que dar 3 veces para matarte cuando tendrian que ser 2
 * Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress)**
-* Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas) **(Añadido un espaciado, es publica y se borran los proyectiles, instancio los PS_hit ahora)**
 * Usar la fuente Airstrike para las letras de las escenas (La del final esta con la descartada)
-* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia** **(esta puesto, funciona y lo comprobé, la timebomb dura tan poco que no se aprecia)**
+
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * La GTL actual tiene el icono "encendido" **(Hecho)**
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Hecho)**
-    * Durante SlowMotion no se deberia estar encendido ningun multiplicador **(Hecho)**
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador entra en slowmo)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al subir)**
+    * Durante SlowMotion no se deberia estar encendido ningun multiplicador **(Hecho)(luego no vuelve al x1 y se queda asi)** 
     * Q se dispare el Slowmotion deberia setear la bomba a "gastada" y empezar a recargarse cuando se recupere la velocidad x1 (Como si se hubiera disparado una TimeBomb) **(Work In Progress)**
-    * Si el jugador muere la GTL deberia saltar directo a x1 **(Hecho)**
+    * Si el jugador muere la GTL deberia saltar directo a x1 **(Hecho)(no va al x1 y luego no se enciende ninguno hasta q sube a x1,5)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras
-* Crear un momento validacion de la Timebomb durante el juego
-* Hacer saber q se pueden usar en TimeWarp 
 * Cuando el jugador recibe cualkier tipo de impacto la TimeBomb entra en cooldown (se supone q se gasta una de emergencia al recibir un impacto)
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando)
-* Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje**
+* Escribir en pantalla: Entering the Black  Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
 * Durante El How to play solo pasa si le das al Start, (Y el Start desactivado durante los 1eros 3 segundos)
-* Q no pueda entrar el player en la cabeza del boss 
+* Q no pueda entrar el player en la cabeza del boss (No me funcionan los collider pero se podria arreglar limitando la Z del player durante el combate con la cabeza a 14, pero luego en los 4 ojos quitar esta limitacion)
 * En la fase de los 4 ojos no parece funcionar el slowmo (las balas no se ralentizan) **(lo acabo de comprobar y si que se ralentizan tanto con las timebombs como con el slomo al impactar)**
 * Los 4 ojos no se tiran a por ti, se tiran al centro de la pantalla, si te apartas de ahi pasan de largo sin peligro alguno, deberian guardar la posicion del jugador justo antes de tirarse cada uno y obligarle a moverse **(hecho) Esto no funciona como se esperaba, si explotan hay q ponerles una collider de esfera del tamaño de la explosion porque si no es imposible q den al player** **(añadido el collider a la explosion)**
 * El fade to black del agujero negro tiene q ser desde q empieza al sonido hasta 2s antes de cambiar de camara que se quedará la pantalla en negro, y 1 segundos despues un fade from Black de 3s (no tiene q ser exacto) **(Hecho) Ya está casi pero cuando vuelve la imagen la camara sale super cerca y no se puede jugar** **(arreglado)**
@@ -65,6 +67,10 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
+
+
+* Audio Reverb Zone, he añadido una zona de reverb que hay q activar cuando se usa la TimeBomb pero no se que pasa que no está afectando al sonido, le podeis echar un un ojo: [https://www.youtube.com/watch?v=tH2TyS-_okE] https://www.youtube.com/watch?v=tH2TyS-_okE) **(arreglado) si? yo no oigo ninguna diferencia** **(esta puesto, funciona y lo comprobé, la timebomb dura tan poco que no se aprecia)**
+* Espaciar los momentos, hasta q no hayan enemigos no entrar en TimeWarp y destruir todas las balas enemigas que aun vuelen (destruir significa hacer explotar con su sistema de chispas) **(Añadido un espaciado, es publica y se borran los proyectiles, instancio los PS_hit ahora)**
 * Si es la ultima vida no te deberias recomponer **(Hecho)**
 * 2s despues de explotar el player en la ultima vida fade to black de 100% a 0% en 2s (4s total) **(Hecho)**
 * Camera shacke y vibracion del mando durante todo el sonido entrando en el agujero negro hasta q cambia de camara (q estara toda la pantalla negra) **(Hecho)**
