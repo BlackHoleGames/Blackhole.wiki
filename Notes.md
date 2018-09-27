@@ -3,7 +3,7 @@
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 * YA NO HAY SLOWMO, lo cambiamos por una TimeBomb de emergencia, q se dispara sola y le pisa el CD a la del jugador, Si mueres (fragmentacion) no salta la TimeBomb de emergencia
 * Ya no hay UI roja, fuera toda
-* Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida
+* Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida **(Hecho)**
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 * Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss) **(hecho)**
 * El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)**
@@ -23,7 +23,7 @@
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando) tengo una idea para hacer entre los dos **(he ajustado un poco para que el laser quite el collider un poco antes, justo cuando no hay rayo)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos)
-* Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir
+* Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir **(hecho)**
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
 * En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará
