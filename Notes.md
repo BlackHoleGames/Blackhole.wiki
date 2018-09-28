@@ -1,11 +1,12 @@
 ### Issues
 
+* Se salta la fase de los reactores del Boss sin jugarla
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
-* YA NO HAY SLOWMO, lo cambiamos por una TimeBomb de emergencia, q se dispara sola y le pisa el CD a la del jugador, Si mueres (fragmentacion) no salta la TimeBomb de emergencia **(Puesta la timebomb de emergencia)**
+
 * Ya no hay UI roja, fuera toda
-* Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida **(Hecho)**
+
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
-* Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss) **(hecho)**
+
 * El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)**
 * Todos los ojos de los 4 ojos se guardan la misma posicion, deberian guardar la q les tocaria segun el delay al lanzarse **(hecho)**
 * De repente ahora al morir el player y fragmentarse se ve la nave parpadeando a la vez
@@ -34,6 +35,9 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
+* Chocar con el boss deberia matarte directo (ya he puesto todos sus colliders, estan dentro del boss) **(hecho)**
+* Las balas q dispara el miniboss (body) viajan superlentas , apenas se mueven un metro en toda su vida **(Hecho)**
+* YA NO HAY SLOWMO, lo cambiamos por una TimeBomb de emergencia, q se dispara sola y le pisa el CD a la del jugador, Si mueres (fragmentacion) no salta la TimeBomb de emergencia **(Puesta la timebomb de emergencia)**
 * La musica cuando se entra en el agujero negro q se baje poco a poco no q se pare de golpe (de 100% a 0% en 2seg) **(arreglado)**
 * Al boss final cuando disparas por su "cuerpo" o a los reactores ya muertos las balas deberian impactar (y salir las chispas) aunque no hagan daño, lo mismo con los meteoritos (durante el 1er TimeWarp las balas traspasan los meteortitos y deberian impactar) (nota: impactar algo a lo q no haces daño no deberia hacer sonido, solo las chispas)**(Hecho, buen trabajo Esteban, q guapo eres)**
 * Mas intenso el aviso del chargedshot **(hecho)**
