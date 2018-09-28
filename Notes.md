@@ -13,12 +13,12 @@
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 
 * **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2** **(Hecho)**
-* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo**(Work In Progress)**
+* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo **(Work In Progress)**
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas
 * Usar la fuente Airstrike para las letras de las escenas 
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)****(Work In Progress)**
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)** **(Work In Progress)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando)
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
