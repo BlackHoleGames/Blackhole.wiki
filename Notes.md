@@ -1,5 +1,7 @@
 ### Issues
 
+* Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
+    * Le falta un script al Body(como el de la tierra) para que rote en Z
 * Se salta la fase de los reactores del Boss sin jugarla
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
@@ -13,7 +15,6 @@
 
 * **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2**
 * Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo**(Work In Progress)**
-* Hacer nuevos the 4 eyes
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)**
 * Usar la fuente Airstrike para las letras de las escenas 
@@ -31,7 +32,7 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
-
+* Hacer nuevos the 4 eyes **(hecho)**
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir **(hecho)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras **(Hecho)**
 * El collider del charged shot (al menos el del boss final) tiene q desaparecer un poco antes porque te mata cuando ya no hay rayo (porque aun hay particulas fuera de pantalla volando) tengo una idea para hacer entre los dos **(he ajustado un poco para que el laser quite el collider un poco antes, justo cuando no hay rayo)**
