@@ -65,7 +65,7 @@ Main Weapon (blue laser) and TimeBomb are disabled when the game starts
 
 **TimeBomb use**
 
-* Second 
+* Second enemy (armored) hit points set to 50000 
 * The game is paused when fires the last of 5 bullets
 * Screen Message: Press A or SpaceBar to Slow Time
 * TimeBomb UI icon blinks
