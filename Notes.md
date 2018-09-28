@@ -2,7 +2,6 @@
 
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
     * Le falta un script al Body(como el de la tierra) para que rote en Z
-* Se salta la fase de los reactores del Boss sin jugarla
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Ya no hay UI roja, fuera toda **(Work In Progress)**
@@ -31,7 +30,7 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
-
+* Se salta la fase de los reactores del Boss sin jugarla **(hecho)**
 * Hacer nuevos the 4 eyes **(hecho)**
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir **(hecho)**
 * Solo tendras una TimeBomb con Cooldown (fuera cargas) Cooldown por determinar poner a 6s mientras **(Hecho)**
