@@ -12,7 +12,7 @@
 
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 
-* **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2**
+* **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2** **(Hecho)**
 * Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo**(Work In Progress)**
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas
