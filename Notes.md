@@ -4,7 +4,7 @@
     * Le falta un script al Body(como el de la tierra) para que rote en Z
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
-* Ya no hay UI roja, fuera toda **(Work In Progress)**
+* Ya no hay UI roja, fuera toda **(Hecho)**
 
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 **(Work In Progress)**
