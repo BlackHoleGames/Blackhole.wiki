@@ -22,7 +22,7 @@
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando)
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
-* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras
+* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho)**
 * En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará
 * El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole)
 
