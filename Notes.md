@@ -7,7 +7,7 @@
 * Ya no hay UI roja, fuera toda **(Hecho)** yo sigo viendo q parpadea con colores negros y rojos
 
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
-**(Work In Progress)**
+**(Hecho)**
 
 
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
