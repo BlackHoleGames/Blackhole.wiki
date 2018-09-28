@@ -8,7 +8,7 @@
 
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 **(Work In Progress)**
-* El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)** no puedo comprobarlo hasta q se arregle el salto de los reactores
+
 
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 
@@ -30,6 +30,9 @@
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
+
+
+* El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)** no puedo comprobarlo hasta q se arregle el salto de los reactores
 * Se salta la fase de los reactores del Boss sin jugarla **(hecho)**
 * Hacer nuevos the 4 eyes **(hecho)**
 * Al explotar el player (fragmentacion) los Ghost desaparecen de golpe y deberian desaparecer con su PS de morir **(hecho)**
