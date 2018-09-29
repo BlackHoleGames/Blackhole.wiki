@@ -1,28 +1,19 @@
 ### Issues
 
+* La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL
+* La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
     * Le falta un script al Body(como el de la tierra) para que rote en Z **(Hecho - Añadido en el Prefab)**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
-* Ya no hay UI roja, fuera toda **(Hecho)** yo sigo viendo q parpadea con colores negros y rojos (Descargar últimos cambios)
-
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
-**(Hecho)**
-
-
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
-
-* **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2** **(Hecho)**
-* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo **(Hecho)**
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas **La càmara con el avión está done**
-* Usar la fuente Airstrike para las letras de las escenas **(Hecho)**
-* Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
-    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)** **(Hecho)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando)
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
-* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho)** a mi no se me ralentiza nada durante la batalla dentro de la estructura
+* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** 
 * En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará
 * El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole)
 
@@ -31,7 +22,12 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
-
+* Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
+    * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)** **(Hecho)**
+* Usar la fuente Airstrike para las letras de las escenas **(Hecho)**
+* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo **(Hecho)**
+* **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2** **(Hecho)**
+* Ya no hay UI roja, fuera toda **(Hecho)**
 * El boss deberia ralentizarse (su movimiento) con el uso de las TimeBombs para esquivar mejor los reactores **(hecho)** no puedo comprobarlo hasta q se arregle el salto de los reactores
 * Se salta la fase de los reactores del Boss sin jugarla **(hecho)**
 * Hacer nuevos the 4 eyes **(hecho)**
