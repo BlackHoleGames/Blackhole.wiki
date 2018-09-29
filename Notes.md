@@ -1,6 +1,6 @@
 ### Issues
 
-* Añadida la alarma en BH **(Hecho)**
+* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Blackhocalypse
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
@@ -26,6 +26,8 @@
 
 
 
+
+* Añadida la alarma en BH **(Hecho)**
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas) **(hecho)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles **(Need to review)**
