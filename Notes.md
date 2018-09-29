@@ -1,7 +1,7 @@
 ### Issues
 
 
-* La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña y centrada en la parte de abajo, deberia caber toda la frase en una linea. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb
+* La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña y centrada en la parte de abajo, deberia caber toda la frase en una linea. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo
 * El ojo del boss de la cabeza no se pone rojo al impactarle
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
 * Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
