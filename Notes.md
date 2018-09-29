@@ -2,7 +2,7 @@
 
 
 * La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña (la mitad) y centrada en la parte de abajo, deberia caber toda la frase en una linea si es posible. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo
-* El ojo del boss de la cabeza no se pone rojo al impactarle
+* El ojo del boss de la cabeza no se pone rojo al impactarle **(hecho)**
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
 * Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
 * El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro
