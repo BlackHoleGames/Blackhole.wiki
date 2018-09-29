@@ -1,5 +1,6 @@
 ### Issues
 
+* La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
 * Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
 * Desactivar los colliders del Boss_Head mientras esta entrando en pantalla, q me ha matado al pasar para arriba antes de luchar
 * El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro
