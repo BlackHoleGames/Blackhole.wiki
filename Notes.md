@@ -3,7 +3,6 @@
 * El ojo del boss de la cabeza no se pone rojo al impactarle
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
 * Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
-* Desactivar los colliders del Boss_Head mientras esta entrando en pantalla, q me ha matado al pasar para arriba antes de luchar
 * El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro
 * La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL
 * La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas
@@ -26,6 +25,8 @@
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
+
+* Desactivar los colliders del Boss_Head mientras esta entrando en pantalla, q me ha matado al pasar para arriba antes de luchar **(hecho)**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)** **(Hecho)**
 * Usar la fuente Airstrike para las letras de las escenas **(Hecho)**
