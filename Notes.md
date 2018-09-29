@@ -4,8 +4,9 @@
 * Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
-* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
-* Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records...
+* Inactividad en el menu seleccionable **(Hecho)**
+* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Hecho)**
+* Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
