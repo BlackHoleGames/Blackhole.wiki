@@ -1,7 +1,7 @@
 ### Issues
 
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
-    * Le falta un script al Body(como el de la tierra) para que rote en Z (Añadido en el Prefab)
+    * Le falta un script al Body(como el de la tierra) para que rote en Z **(Hecho - Añadido en el Prefab)**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Ya no hay UI roja, fuera toda **(Hecho)** yo sigo viendo q parpadea con colores negros y rojos (Descargar últimos cambios)
