@@ -23,7 +23,7 @@
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** 
 * En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará
 * El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole)
-* El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
+* El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles **(Need to review)**
 
 
 ***
