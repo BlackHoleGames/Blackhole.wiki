@@ -3,31 +3,21 @@
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
 * Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records...
 
-
-
-* La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña (la mitad) y centrada en la parte de abajo, deberia caber toda la frase en una linea si es posible. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo **(Hecho)**
-* El ojo del boss de la cabeza no se pone rojo al impactarle **(hecho)**
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
-* Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal" **(arreglado)**
-* El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro **(Hecho)**
-* La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL **(arreglado)**
-* La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas **(arreglado)**
+
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas **La càmara con el avión está done**
-* Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando)
 
 ### Secundario
 
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** 
-* En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará **(hecho, creo)**
-* El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole) **(hecho, pero comprobadlo)**
-* El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles **(Need to review)**
+
 
 
 ***
@@ -36,6 +26,16 @@
 
 
 
+* Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
+* El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles **(Need to review)**
+* El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole) **(hecho, pero comprobadlo)**
+* En vez subir y bajar valores de volumen de la musica con la TimeBomb, podrias setearlos asi a lo mejor no pasa o si pasa no se notará **(hecho, creo)**
+* Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal" **(arreglado)**
+* El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro **(Hecho)**
+* La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL **(arreglado)**
+* La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas **(arreglado)**
+* La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña (la mitad) y centrada en la parte de abajo, deberia caber toda la frase en una linea si es posible. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo **(Hecho)**
+* El ojo del boss de la cabeza no se pone rojo al impactarle **(hecho)**
 * Desactivar los colliders del Boss_Head mientras esta entrando en pantalla, q me ha matado al pasar para arriba antes de luchar **(hecho)**
 * Nuevo [HUD](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#hud-elements) simplificado (hacerlo juntos)
     * Al subir la GTL se deberia apagar el actual y el siguiente parpadea 4 veces en 2s (encendido,apagado,encendido,apagado)  para quedarse encendido despues (este proceso se debe interrumpir si el jugador recibe un impacto)**(Hecho) (parpadea permanentemente y solo deberia hacerlo al entrar en un nuevo estado)(q parpadee mas rapido, lo mismo en 1s)** **(Hecho)**
