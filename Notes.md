@@ -4,7 +4,7 @@
     * Le falta un script al Body(como el de la tierra) para que rote en Z
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
-* Ya no hay UI roja, fuera toda **(Hecho)** yo sigo viendo q parpadea con colores negros y rojos
+* Ya no hay UI roja, fuera toda **(Hecho)** yo sigo viendo q parpadea con colores negros y rojos (Descargar últimos cambios)
 
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
 **(Hecho)**
@@ -13,7 +13,7 @@
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 
 * **Te tienen que dar 3 veces para matarte cuando tendrian que ser 2** **(Hecho)**
-* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo **(Work In Progress)**
+* Cuando te dan la primera vez se deberia cambiar el icono de vida(UI) con escudo por uno sin escudo **(Hecho)**
 * Menu de pausa, controles y salir durante el juego
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas **La càmara con el avión está done**
 * Usar la fuente Airstrike para las letras de las escenas **(Work In Progress)**
