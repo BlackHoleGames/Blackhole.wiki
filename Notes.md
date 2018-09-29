@@ -4,10 +4,10 @@
 * La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña (la mitad) y centrada en la parte de abajo, deberia caber toda la frase en una linea si es posible. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo **(Hecho)**
 * El ojo del boss de la cabeza no se pone rojo al impactarle **(hecho)**
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
-* Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
+* Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal" **(arreglado)**
 * El cambio de camara durante el "Entering the Black Hole" no deberia verse, deberia ocurrir mientras esta la pantalla en negro **(Hecho)**
-* La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL
-* La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas
+* La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL **(arreglado)**
+* La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas **(arreglado)**
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
