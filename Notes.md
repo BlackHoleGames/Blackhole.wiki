@@ -1,6 +1,6 @@
 ### Issues
 
-* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Blackhocalypse
+* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
