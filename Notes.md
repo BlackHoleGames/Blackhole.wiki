@@ -1,5 +1,6 @@
 ### Issues
 
+* El ojo del boss de la cabeza no se pone rojo al impactarle
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
 * Los meteoritos te matan de 1 hostia (seguramente por ahcer q el boss te mate de 1 hostia) y deberian hacer daño "normal"
 * Desactivar los colliders del Boss_Head mientras esta entrando en pantalla, q me ha matado al pasar para arriba antes de luchar
@@ -7,7 +8,6 @@
 * La GTL no vuelve bien, me han matado y pone x1 pero esta en x2 y no me salen fantasmas ni avanza la GTL
 * La GTL salta directamente al ultimo estado y solo te da un fantasma, deberia pasar por los 3 estados e ir dando 1 y luego 2 fantasmas
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
-    * Le falta un script al Body(como el de la tierra) para que rote en Z **(Hecho - Añadido en el Prefab)**
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles
