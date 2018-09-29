@@ -1,7 +1,8 @@
 ### Issues
 
+
 * En la pantalla de Play Game el titulo esta demasiado arriba
-* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse
+* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
 * Inactividad en el menu seleccionable **(Hecho)**
