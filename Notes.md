@@ -1,4 +1,8 @@
 ### Issues
+* Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. 
+* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
+* Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records...
+
 
 
 * La "intro" (historia en 3 partes) deberia tener la fuente mas pequeña (la mitad) y centrada en la parte de abajo, deberia caber toda la frase en una linea si es posible. Los tiempos son demasiado cortos, no da tiempo a leer, doblarlos y la transicion (fade to black) mas suave, el doble de larga tb. Tb deberia tener la musica del titulo **(Hecho)**
