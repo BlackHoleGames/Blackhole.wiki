@@ -4,9 +4,6 @@
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. 
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records
 * Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records...
-
-* La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas)
-
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
@@ -28,6 +25,7 @@
 
 
 
+* La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas) **(hecho)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
 * El fade to black no encaja en mi pantalla, no lo tapa todo me quedan 2 margenes visibles **(Need to review)**
 * El reverb zone, lo usaremos a partir de ahora asi: El Reverb Zone (Normal) estará siempre activo, Si usamos TimeBomb se cambiará por Reverb Zone (TimeBomb), y dentro del agujero negro en vez del normal usaremos Reverb Zone (BlackHole) **(hecho, pero comprobadlo)**
