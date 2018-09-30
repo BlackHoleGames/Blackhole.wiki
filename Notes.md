@@ -1,18 +1,18 @@
 ### Issues
 
-
-* En la pantalla de Play Game el titulo esta demasiado arriba
+* Se detecta que hay multiimpacto (Si vais rollo suicida se puede perder 2 vidas de golpe). 
+* En la pantalla de Play Game el titulo esta demasiado arriba **(Hecho)**
 * Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito **(Hecho)**
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
 * Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
 * Inactividad en el menu seleccionable **(Hecho)**
-* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Hecho)**
+* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Falta testear)**
 * Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
-* Menu de pausa, controles y salir durante el juego
+* Menu de pausa, controles y salir durante el juego **(Se ha creado Prefab QUITConfirm)**
 * Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas **La càmara con el avión está done**
 * Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando) **(Hecho)**
 
