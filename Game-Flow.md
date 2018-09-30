@@ -12,11 +12,13 @@
 
 ![](https://image.ibb.co/de4MsU/Flow_History.jpg)
 
-### End Game Message
+### End Game Scene
 
-Music: Ninja Gaiden - Vow of Revenge Orchestrated (Composed by More Yamasan, orchestrated by 
+* **Music:** Ninja Gaiden - Vow of Revenge Orchestrated (Composed by More Yamasan, orchestrated by 
 Adric Braithwaite) 
 
-Finally, you have avenged billions of human deaths ...
-Unfortunately, nothing can escape a black hole... not even light...
-You fade to black proud that the earth has a future
+* **End message:**
+    * Finally, you have avenged billions of human deaths ...
+    * Unfortunately, nothing can escape a black hole... 
+         * not even light...
+    * You fade to black proud that the earth has a future
