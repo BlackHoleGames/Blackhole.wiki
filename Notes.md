@@ -22,11 +22,11 @@
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** 
 
 ### Leaderboards: 
-* Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) 
-* Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás.
+* Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) Estos casos deben superar a las puntuaciones marcadas más abajo.
+* Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás una letra.
 * Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
 * Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
-* El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
+* El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: _**C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat**_ os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
 Actual:
 MPM,2000000
 EMI,1000000
