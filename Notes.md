@@ -13,8 +13,7 @@
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 * Menu de pausa, controles y salir durante el juego **(Se ha creado Prefab QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse)**
-* Escena final (mensaje y creditos) **(Work In Progress - Alguna sugerencia?)** Yo haré el mensaje y la camara es la del avion q viene al frente, si faltan camaras es para otras escenas **La càmara con el avión está done**
-* Durante El How to play solo continuas si le das al Start, (Y el Start desactivado durante los 1eros 2 segundos, tras los cuales sale abajo mid press start parpadeando) **(Hecho)**
+* Escena final (mensaje y creditos) **(Work In Progress) **(Hecho)**
 
 ### Secundario
 
