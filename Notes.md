@@ -1,6 +1,6 @@
 ### Issues
 
-* Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss).
+* Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
 * En la pantalla de Play Game el titulo esta demasiado arriba **(Hecho)**
 * Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito **(Hecho)**
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
