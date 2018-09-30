@@ -12,7 +12,7 @@
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
-* Menu de pausa, controles y salir durante el juego **(Se ha creado Prefab QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse)**
+* Menu de pausa, controles y salir durante el juego **(Se ha creado Prefab QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los controles lo hablamos))**
 * Escena final (mensaje y creditos) **(Work In Progress) **(Hecho)**
 
 ### Secundario
