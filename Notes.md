@@ -1,16 +1,16 @@
 ### Issues
-* Leaderboards **(Hecho)**: 
-    +Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) 
-    +Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás.
-    +Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
-    +Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
-    +El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
+* Leaderboards: 
+* Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) 
+* Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás.
+* Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
+* Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
+* El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
 Actual:
 MPM,2000000
 EMI,1000000
 FPA,500000
 AM3,250000 
-* Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe). 
+* Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss).
 * En la pantalla de Play Game el titulo esta demasiado arriba **(Hecho)**
 * Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito **(Hecho)**
 * Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
