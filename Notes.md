@@ -8,7 +8,7 @@
 * Inactividad en el menu seleccionable **(Hecho)**
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Falta testear)**
 * Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
-* Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1
+* Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1 
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
