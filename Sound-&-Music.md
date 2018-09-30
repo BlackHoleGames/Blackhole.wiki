@@ -1,5 +1,5 @@
-* **Title Music:**
-* **Battle Music:**
+* **Title Music:** unknown source
+* **Battle Music:** unknown source
 * **Boss Music:** Free sample from Absolute Space & Sci-Fi Vol.1 by Voltz Supreme
 * **End Music:** Ninja Gaiden - Vow of Revenge Orchestrated (Composed by More Yamasan, orchestrated by 
 Adric Braithwaite) 
