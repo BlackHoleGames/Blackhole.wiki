@@ -53,6 +53,9 @@ Sample:
 
 ### Pause Tutorials
 
+When the player has to learn a skill, the game is paused and a message appears explaining how to use that skill
+
+
 Main Weapon (blue laser) and TimeBomb are disabled when the game starts
 
 **Laser use**
