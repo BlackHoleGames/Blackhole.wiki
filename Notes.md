@@ -1,14 +1,9 @@
 ### Issues
 
 * Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
-* En la pantalla de Play Game el titulo esta demasiado arriba **(Hecho)**
-* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito **(Hecho)**
-* Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
-* Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
-* Inactividad en el menu seleccionable **(Hecho)**
+
 * La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Falta testear)**
-* Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
-* Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1 **(hecho)**
+
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
@@ -16,6 +11,15 @@
 * Escena final (mensaje y creditos) **(Work In Progress) **(Hecho)**
 
 ### Secundario
+
+* Poner AGL (primero) y JIN en las puntuaciones por defecto
+* Las 2 primeras puntuaciones por defecto son mas bajas q la tercera
+* Bajar las frases de hitoria y el press start del titulo 
+* Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
+* Iconos chafados
+* Las fuentes e iconos se ven mal (quiza es mi ordena)
+* La musica se para cuando entran los leader boards
+* Entering the BlackHole con fuente antigua, deberia ser la nueva
 
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** 
@@ -37,8 +41,13 @@ AM3,250000
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
-
-
+* Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
+* Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1 **(hecho)**
+* En la pantalla de Play Game el titulo esta demasiado arriba **(Hecho)**
+* Si dejas pasar la historia luego cuando sale la tierra no sale el titulo: Black Hocalypse y no circuita con leaderboards, tampoco si estas en play game y no le das a nada durante 15s vuelve al circuito **(Hecho)**
+* Se puede tirar una TimeBomb al empezar a jugar mientras aun se esta recargando la TimeBomb y no deberia, pero no toqueis esto q cuando la desactivemos para el pause tutorial seguramente se arregle, pero q conste
+* Quitar q se muestre el press start durante la historia (pero q si se le pueda dar), y bajar el texto de la historia abajo. **(Hecho)**
+* Inactividad en el menu seleccionable **(Hecho)**
 * Añadida la alarma en BH **(Hecho)**
 * La iluminacion de la tierra en las escenas ha variado y faltan luces (lo mismo estan desactivadas) **(hecho)**
 * Escribir en pantalla: Entering the Black Hole **(Hecho) - Me falta saber hasta cuando debe aparecer este mensaje (deberia salir un poco antes, 2s, y parpadear 3 veces)****(Work In Progress)**
