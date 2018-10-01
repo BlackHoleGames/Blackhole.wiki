@@ -1,4 +1,4 @@
-Welcome to the Black Hocalypse wiki!
+Welcome to the Black Hocalypse
 
 * [Game vision](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Vision)
 * [Core gameplay](https://github.com/BlackHoleGames/Blackhole/wiki/Core-Gameplay) 
