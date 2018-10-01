@@ -5,6 +5,8 @@
 
 * Los 4 ojos ultimos no da puntos
 * Al matar los 4 ojos no empieza la escena final
+* Al matarme no me lleva a la escena de Game Over se queda en negro para siempre
+
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
 
 * La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia dar las opciones Resume o Quit (no confirmar directo)
@@ -25,6 +27,7 @@ QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los cont
 
 ### Secundario
 
+* Habria q deshabilitar la pausa justo cuando pierdes la ultima vida
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Poner AGL (primero) y JIN en las puntuaciones por defecto
 * Las 2 primeras puntuaciones por defecto son mas bajas q la tercera
