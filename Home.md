@@ -1,4 +1,4 @@
-Welcome to the Clementine wiki!
+Welcome to the Black Hocalypse wiki!
 
 * [Game vision](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Vision)
 * [Core gameplay](https://github.com/BlackHoleGames/Blackhole/wiki/Core-Gameplay) 
