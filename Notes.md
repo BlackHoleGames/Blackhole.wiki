@@ -22,6 +22,7 @@
 
 ### Secundario
 
+* El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Poner AGL (primero) y JIN en las puntuaciones por defecto
 * Las 2 primeras puntuaciones por defecto son mas bajas q la tercera
 * Bajar las frases de hitoria y el press start del titulo 
