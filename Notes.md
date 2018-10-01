@@ -2,7 +2,11 @@
 
 * El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando)
 
-* Cuando vuelves de la pausa no puedes moverte nunca mas ni disparar
+* Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar
+
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia dar las opciones Resume o Quit (no confirmar directo)
+
+
 
 * Los 4 ojos ultimos no da puntos
 * Al matar los 4 ojos no empieza la escena final
@@ -10,7 +14,7 @@
 
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
 
-* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia dar las opciones Resume o Quit (no confirmar directo)
+
 * El Resume para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
 
 * Quitar las opciones del titulo
