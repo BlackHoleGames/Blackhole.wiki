@@ -5,7 +5,7 @@
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido 
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando)
+* El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando) **(Hecho - Sale del juego y vuelve a history)**
 
 * Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)
 
