@@ -5,10 +5,11 @@
 * Al matar los 4 ojos no empieza la escena final
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost
 
-* La pausa inGame deberia hacerse con el EsC o el Start del Pad
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia dar las opciones Resume o Quit (no confirmar directo)
 * El Resume para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
 
 * Quitar las opciones del titulo
+* La musica se para cuando entran los leader boards
 
 * Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
 
@@ -17,7 +18,7 @@
 * Si lo jugais un poco vereis q se buggea a saco la UI y la TimeBomb (Creo q pasa siempre despues de recibir un impacto)
 **(Work In Progress)**
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
-* Menu de pausa, controles y salir durante el juego **(Se ha creado Prefab QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los controles lo hablamos))**
+QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los controles lo hablamos))**
 * Escena final (mensaje y creditos) **(Work In Progress) **(Hecho)**
 
 ### Secundario
@@ -25,11 +26,11 @@
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Poner AGL (primero) y JIN en las puntuaciones por defecto
 * Las 2 primeras puntuaciones por defecto son mas bajas q la tercera
-* Bajar las frases de hitoria y el press start del titulo 
+* Bajar las frases de historia y el press start del titulo 
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
 * Iconos chafados
-* Las fuentes e iconos se ven mal (quiza es mi ordena)
-* La musica se para cuando entran los leader boards
+* Las fuentes e iconos se ven mal (quiza es por no ser una build)
+
 * Entering the BlackHole con fuente antigua, deberia ser la nueva
 
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
