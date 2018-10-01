@@ -1,5 +1,5 @@
 ### Issues
-
+* Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido 
 * Si Spammeas el Start se oye sin parar durante el titulo
