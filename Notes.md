@@ -19,7 +19,6 @@
 
 * Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
 
-* La historia pasa dos veces seguidas, deberia ser una, la primera y luego los records **(Falta testear)**
 
 * Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
 QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los controles lo hablamos))**
@@ -27,7 +26,7 @@ QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los cont
 
 ### Secundario
 
-* La Shistoria si no tocas nada pasa dos veces seguidas, deberia ir primero el leaderboards ya que la historia la "pasamos" manualmente despues del logo
+* La Historia si no tocas nada pasa dos veces seguidas, deberia ir primero el leaderboards ya que la historia la "pasamos" manualmente despues del logo
 * Habria q deshabilitar la pausa justo cuando pierdes la ultima vida
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Poner AGL (primero) y JIN en las puntuaciones por defecto
