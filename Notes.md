@@ -1,5 +1,8 @@
 ### Issues
 
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad
+* El Resume para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
+
 * Quitar las opciones del titulo
 
 * Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
