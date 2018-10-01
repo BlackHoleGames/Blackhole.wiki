@@ -15,7 +15,7 @@
 
 * Los 4 ojos ultimos no da puntos
 * Al matar los 4 ojos no empieza la escena final
-* Al matarme no me lleva a la escena de Game Over se queda en negro para siempre
+* Al matarme la escena de Game Over no se ve, se queda en negro para siempre
 
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
 
