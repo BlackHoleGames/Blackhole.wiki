@@ -34,14 +34,14 @@ QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los cont
 * La Historia si no tocas nada pasa dos veces seguidas, deberia ir primero el leaderboards ya que la historia la "pasamos" manualmente despues del logo
 * Habria q deshabilitar la pausa justo cuando pierdes la ultima vida
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
-* Poner AGL (primero) y JIN en las puntuaciones por defecto
-* Las 2 primeras puntuaciones por defecto son mas bajas q la tercera
+* Poner AGL (primero) y JIN en las puntuaciones por defecto **(Hecho)**
+* Las 2 primeras puntuaciones por defecto son mas bajas q la tercera **(Hecho)**
 * Bajar las frases de historia y el press start del titulo 
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
 * Iconos chafados
 * Las fuentes e iconos se ven mal (quiza es por no ser una build)
 
-* Entering the BlackHole con fuente antigua, deberia ser la nueva
+* Entering the BlackHole con fuente antigua, deberia ser la nueva **(Hecho)**
 
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
