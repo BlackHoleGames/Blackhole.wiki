@@ -1,7 +1,7 @@
 ### Issues
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar
-* Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando
+* Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando **(se tiran ahora de cara al player y rotan pero no se aprecia por lo rapido que van)**
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
@@ -13,8 +13,8 @@
 
 * El No para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
 **(Hecho - Hay un problema con parar y salir pulsando el A: Activa automaticamente la timeBomb)**
-* Los 4 ojos ultimos no da puntos
-* Al matar los 4 ojos no empieza la escena final
+* Los 4 ojos ultimos no da puntos **(hecho)**
+* Al matar los 4 ojos no empieza la escena final **(hecho)**
 * Al matarme la escena de Game Over no se ve, se queda en negro para siempre **(Hecho)**
 
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
