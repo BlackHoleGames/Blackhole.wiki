@@ -1,5 +1,8 @@
 ### Issues
 
+
+* Los 4 ojos ultimos no da puntos
+* Al matar los 4 ojos no empieza la escena final
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost
 
 * La pausa inGame deberia hacerse con el EsC o el Start del Pad
