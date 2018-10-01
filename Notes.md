@@ -4,18 +4,15 @@
 
 * Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)
 
-* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia dar las opciones Resume o Quit (no confirmar directo)
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia preguntar: Exit game? y estar el scroll encima del NO por si solo esta haciendo una pausa no vaya a salir sin querer
 
-
+* El No para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
 
 * Los 4 ojos ultimos no da puntos
 * Al matar los 4 ojos no empieza la escena final
 * Al matarme no me lleva a la escena de Game Over se queda en negro para siempre
 
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
-
-
-* El Resume para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
 
 * Quitar las opciones del titulo
 * La musica se para cuando entran los leader boards
