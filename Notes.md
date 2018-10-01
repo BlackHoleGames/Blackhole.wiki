@@ -9,10 +9,10 @@
 
 * Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)**(Hecho)**
 
-* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia preguntar: Exit game? y estar el scroll encima del NO por si solo esta haciendo una pausa no vaya a salir sin querer
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia preguntar: Exit game? y estar el scroll encima del NO por si solo esta haciendo una pausa no vaya a salir sin querer **(Hecho)**
 
 * El No para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
-
+**(Hecho - Hay un problema con parar y salir pulsando el A: Activa automaticamente la timeBomb)**
 * Los 4 ojos ultimos no da puntos
 * Al matar los 4 ojos no empieza la escena final
 * Al matarme la escena de Game Over no se ve, se queda en negro para siempre **(Hecho)**
