@@ -19,8 +19,8 @@
 
 * No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda
 
-* Quitar las opciones del titulo
-* La musica se para cuando entran los leader boards
+* Quitar las opciones del titulo **(Hecho)**
+* La musica se para cuando entran los leader boards **(Hecho)**
 
 * Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
 
