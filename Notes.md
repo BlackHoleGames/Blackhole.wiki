@@ -3,7 +3,7 @@
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar
 * Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando
 
-* Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido 
+* Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
 * El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando) **(Hecho - Sale del juego y vuelve a history)**
 
