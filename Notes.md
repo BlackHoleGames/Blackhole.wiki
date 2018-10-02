@@ -7,7 +7,7 @@
 * Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, **Prioridad absoluta**
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
-* Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas
+* Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas **(Hecho)**
 * El aumento de las GTL deberia afectar al PS_TimeWarpEffect
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre **(Debes borrar el archivo)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
