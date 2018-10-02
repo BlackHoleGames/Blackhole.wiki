@@ -14,9 +14,10 @@
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
 * Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si
 * Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP
-* Si vuelves de la Pausa la GTL no sube nunca mas, **Prioridad Absoluta**
+* Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
 * La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
-* La UI está chafada, no puede ser que se vea toda la UI así
+* La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
+* Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar.
 
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
