@@ -12,6 +12,7 @@
 * El aumento de las GTL deberia afectar al PS_TimeWarpEffect
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
+* Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si
 
 
 
