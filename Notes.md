@@ -1,11 +1,22 @@
 ### Issues
 
+**Playtesting 2 Octubre:**
+* Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso
+* Al morir la ultima tampoco deberia recargarse la TimeBomb
+* Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla)
+* Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
+* Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
+* Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas
+* El boss estaba seteado en la phase 4 y me han llevado directo a los 4 ojos
+* El aumento de las GTL deberia afectar al PS_TimeWarpEffect
+
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
 * Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando **(se tiran ahora de cara al player y rotan pero no se aprecia por lo rapido que van)**
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
 * El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando) **(Hecho - Sale del juego y vuelve a history)**
+
 
 * Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)**(Hecho)**
 
