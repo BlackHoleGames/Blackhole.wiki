@@ -11,8 +11,8 @@
 * El aumento de las GTL deberia afectar al PS_TimeWarpEffect
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre **(Debes borrar el archivo)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
-* Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si
-* Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP
+* Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si **(Hecho)**
+* Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP **(Hecho)**
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
 * La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
 * La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
