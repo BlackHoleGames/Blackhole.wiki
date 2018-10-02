@@ -4,7 +4,7 @@
 * Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso
 * Al morir la ultima tampoco deberia recargarse la TimeBomb
 * Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla)
-* Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, Prioridad absoluta
+* Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, **Prioridad absoluta**
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
 * Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas
@@ -13,7 +13,9 @@
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
 * Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si
-
+* Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP
+* Si vuelves de la Pausa la GTL no sube nunca mas, **Prioridad Absoluta**
+* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
 
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
