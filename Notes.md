@@ -10,6 +10,9 @@
 * El boss estaba seteado en la phase 4 y me han llevado directo a los 4 ojos
 * El aumento de las GTL deberia afectar al PS_TimeWarpEffect
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre
+* Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
+
+
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
 * Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando **(se tiran ahora de cara al player y rotan pero no se aprecia por lo rapido que van)**
