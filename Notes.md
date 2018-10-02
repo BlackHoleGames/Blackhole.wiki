@@ -1,8 +1,8 @@
 ### Issues
 
 **Playtesting 2 Octubre:**
-* Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso
-* Al morir la ultima tampoco deberia recargarse la TimeBomb
+* Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso **(Hecho)**
+* Al morir la ultima tampoco deberia recargarse la TimeBomb **(Hecho)**
 * Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla) **(El restore time no estaba haciendo nada y jodía la gtl, ahora debería hacerlo bien)**
 * Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, **Prioridad absoluta**
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
