@@ -23,7 +23,7 @@
 * El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo
-
+* Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps
 
 ***
 
