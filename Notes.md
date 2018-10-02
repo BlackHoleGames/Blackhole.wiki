@@ -8,7 +8,6 @@
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
 * Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas
-* El boss estaba seteado en la phase 4 y me han llevado directo a los 4 ojos **(Hecho)**
 * El aumento de las GTL deberia afectar al PS_TimeWarpEffect
 * Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre **(Debes borrar el archivo)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
@@ -47,7 +46,7 @@
 
 ### Arreglado 
 
-
+* El boss estaba seteado en la phase 4 y me han llevado directo a los 4 ojos **(Hecho)**
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
 * Poner AGL (primero) y JIN en las puntuaciones por defecto **(Hecho)**
 * Las 2 primeras puntuaciones por defecto son mas bajas q la tercera **(Hecho)**
