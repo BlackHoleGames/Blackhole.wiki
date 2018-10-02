@@ -21,6 +21,8 @@
 * Tb me ha pasado que tenia solo un ghost y estaba en GTLx3
 * Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto
 * El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
+* El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart
+* Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo
 
 
 ***
