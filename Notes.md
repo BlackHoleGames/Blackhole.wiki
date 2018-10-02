@@ -45,7 +45,7 @@
 
 ***
 
-### Arreglado (Buen trabajo equipo de Programmers)
+### Arreglado 
 
 
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
