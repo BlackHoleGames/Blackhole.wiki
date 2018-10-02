@@ -3,7 +3,7 @@
 **Playtesting 2 Octubre:**
 * Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso
 * Al morir la ultima tampoco deberia recargarse la TimeBomb
-* Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla)
+* Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla) **(El restore time no estaba haciendo nada y jodía la gtl, ahora debería hacerlo bien)**
 * Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, **Prioridad absoluta**
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
@@ -16,9 +16,9 @@
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
 * La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
 * La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
-* Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar.
+* Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar. **(Me ha pasado una sola vez, y he intentado de muchas maneras intentar reproducirlo pero lo ha hecho bien todo el rato)**
 * Tb me ha pasado que tenia solo un ghost y estaba en GTLx3
-* Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto
+* Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto **(El stop timewarp seteaba a 1 la escala de tiempo pero no tocaba nada mas y eso jodia la gtl)**
 * El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo
