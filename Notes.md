@@ -18,6 +18,8 @@
 * La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
 * La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
 * Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar.
+* Tb me ha pasado que tenia solo un ghost y estaba en GTLx3
+* Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto
 
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
