@@ -4,6 +4,7 @@
 * Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso
 * Al morir la ultima tampoco deberia recargarse la TimeBomb
 * Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla)
+* Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, Prioridad absoluta
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
 * Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas
