@@ -16,6 +16,7 @@
 * Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP
 * Si vuelves de la Pausa la GTL no sube nunca mas, **Prioridad Absoluta**
 * La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
+* La UI está chafada, no puede ser que se vea toda la UI así
 
 
 * Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
