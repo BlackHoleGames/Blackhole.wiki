@@ -29,7 +29,7 @@
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* Habria q deshabilitar la pausa justo cuando pierdes la ultima vida
+* Habria q deshabilitar la pausa justo cuando pierdes la ultima vida **(hecho)**
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
