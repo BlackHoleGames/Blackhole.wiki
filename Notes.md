@@ -34,7 +34,7 @@
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
-
+**(Hecho - deberia aparecer)**
 
 ### Leaderboards: 
 * Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) Estos casos deben superar a las puntuaciones marcadas más abajo.
