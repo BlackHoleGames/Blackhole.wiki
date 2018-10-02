@@ -20,54 +20,19 @@
 * Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar.
 * Tb me ha pasado que tenia solo un ghost y estaba en GTLx3
 * Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto
+* El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
 
 
-* Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
-* Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando **(se tiran ahora de cara al player y rotan pero no se aprecia por lo rapido que van)**
+***
+
 
 * Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando) **(Hecho - Sale del juego y vuelve a history)**
-
-
-* Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)**(Hecho)**
-
-* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia preguntar: Exit game? y estar el scroll encima del NO por si solo esta haciendo una pausa no vaya a salir sin querer **(Hecho)**
-
-* El No para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
-**(Hecho - Hay un problema con parar y salir pulsando el A: Activa automaticamente la timeBomb)**
-* Los 4 ojos ultimos no da puntos **(hecho)**
-* Al matar los 4 ojos no empieza la escena final **(hecho)**
-* Al matarme la escena de Game Over no se ve, se queda en negro para siempre **(Hecho)**
-
-* No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda **(Creo que esta arreglado, testead)**
-
-* Quitar las opciones del titulo **(Hecho)**
-* La musica se para cuando entran los leader boards **(Hecho)**
-
-* Se detecta que hay multi-impacto (Si vais rollo suicida se puede perder 2 vidas de golpe - Visto en mini boss). **(Pero con proyectiles normales o con proyectil + laser se pierden las dos vidas?)**
-
-
-* Pause tutorials **(Se puede pausar el juego, botón X) GRANDEEE** ahora solo hay q hacer los [pause tutorials](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera#pause-tutorials) 
-QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los controles lo hablamos))**
-
-
-### Secundario
-
-* La Historia si no tocas nada pasa dos veces seguidas, deberia ir primero el leaderboards ya que la historia la "pasamos" manualmente despues del logo
 * Habria q deshabilitar la pausa justo cuando pierdes la ultima vida
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
-* Poner AGL (primero) y JIN en las puntuaciones por defecto **(Hecho)**
-* Las 2 primeras puntuaciones por defecto son mas bajas q la tercera **(Hecho)**
-* Bajar las frases de historia y el press start del titulo 
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
-* Iconos chafados
-* Las fuentes e iconos se ven mal (quiza es por no ser una build)
-
-* Entering the BlackHole con fuente antigua, deberia ser la nueva **(Hecho)**
-
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
-* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
+
 
 ### Leaderboards: 
 * Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) Estos casos deben superar a las puntuaciones marcadas más abajo.
@@ -75,17 +40,29 @@ QUITConfirm,Tutorial_LaserShoot,_TimerBombTimeWarp y TimeBombUse (Hecho-Los cont
 * Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
 * Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
 * El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: _**C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat**_ os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
-Actual:
-MPM,2000000
-EMI,1000000
-FPA,500000
-AM3,250000 
 
 ***
 
 ### Arreglado (Buen trabajo equipo de Programmers)
 
 
+* La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
+* Poner AGL (primero) y JIN en las puntuaciones por defecto **(Hecho)**
+* Las 2 primeras puntuaciones por defecto son mas bajas q la tercera **(Hecho)**
+* El No para volver al juego desde la pausa deberia poderse apretar con el Esc, el Start(Pad), Intro y A(Pad)
+**(Hecho - Hay un problema con parar y salir pulsando el A: Activa automaticamente la timeBomb)**
+* Los 4 ojos ultimos no da puntos **(hecho)**
+* Al matar los 4 ojos no empieza la escena final **(hecho)**
+* Al matarme la escena de Game Over no se ve, se queda en negro para siempre **(Hecho)**
+* La pausa inGame deberia hacerse con el EsC o el Start del Pad y deberia preguntar: Exit game? y estar el scroll encima del NO por si solo esta haciendo una pausa no vaya a salir sin querer **(Hecho)**
+* Cuando vuelves de la pausa muchas veces pasa que no puedes moverte nunca mas ni disparar (me ha saltado una alerta de missing gameobject QuitConfirm)**(Hecho)**
+* Quitar las opciones del titulo **(Hecho)**
+* La musica se para cuando entran los leader boards **(Hecho)**
+* Entering the BlackHole con fuente antigua, deberia ser la nueva **(Hecho)**
+* No conserva las GTL cuando va pasando por TimeWarps, y a veces no suben, y a veces tienes 2 ghost y esta en x1, se ve cuando matas al miniboss y entras en timewarp estructura va a x1 aunq ponga x2 y lleves 2 ghost. Tb he observado q me han matado estando en x1,5 y al renacer tenia un ghost y x2 y ya no me salian mas ghost porque no habia mas niveles de GTL. Yb estoy jugando ahora sin ghost pone x1 pero estoy a velocidad x2 realmente y asi se queda **(Creo que esta arreglado, testead)**
+* El confirm del pause actua rarisimo, a veces no te deja mover el scroll, me ha sacado del juego con el si y con el no, y me deja moverme y jugar mientras hace fade to black (deberia salir directo si aceptas nada de fade to black ni seguir jugando) **(Hecho - Sale del juego y vuelve a history)**
+* Despues de la invulnerable darle al jugador la TimeBomb lista para usar **(Hecho - Que hacemos en caso de que este medio recargando la bomba? Ahora mismo salta a 100% de golpe)** tiene q poder volverla a usar, asi q si ya se resetea del todo bien esta
+* Los 4 eyes se tiran de culo cuando se quieren suicidar y se deberian tirar mirando al player y seguir rotando **(se tiran ahora de cara al player y rotan pero no se aprecia por lo rapido que van)**
 * Escena final (mensaje y creditos) **(Work In Progress) **(Hecho)**
 * Quitamos la escena de video y asi nos ahorramos mucho peso de video y grabarlo (no voy a actualizar el circuito del gdd), pero quedara asi: logo, historia, title, records, title, historia, title, records... **(Hecho)**
 * Implementar la version final del ojo de los 4 eyes ubicado en /Prefabs/The4Eyes/The4Eye_Finalv1 **(hecho)**
