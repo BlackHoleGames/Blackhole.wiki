@@ -2,7 +2,7 @@
 
 **Playtesting 3 Octubre:**
 
-* Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
+* Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)**
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
