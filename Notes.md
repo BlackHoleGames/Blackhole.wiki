@@ -1,51 +1,43 @@
 ### Issues
 
-**Playtesting 2 Octubre:**
-* Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso **(Hecho)**
-* Al morir la ultima tampoco deberia recargarse la TimeBomb **(Hecho)**
-* Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla) **(El restore time no estaba haciendo nada y jodía la gtl, ahora debería hacerlo bien)**
-* Si la GTL se buggea de cualquier forma perdemos toda la gracia del juego, **Prioridad absoluta**
+**Playtesting 3 Octubre:**
+
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
-* Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas **(Hecho)**
-* El aumento de las GTL deberia afectar al PS_TimeWarpEffect
-* Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre **(Debes borrar el archivo)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
-* Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si **(Hecho)**
-* Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP **(Hecho)**
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
-* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes
+* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes y mas a menudo
 * La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
-* Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar. **(Me ha pasado una sola vez, y he intentado de muchas maneras intentar reproducirlo pero lo ha hecho bien todo el rato)**
-* Tb me ha pasado que tenia solo un ghost y estaba en GTLx3
-* Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto **(El stop timewarp seteaba a 1 la escala de tiempo pero no tocaba nada mas y eso jodia la gtl)**
 * El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo
 * Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
-
-***
-
-
-* Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* Habria q deshabilitar la pausa justo cuando pierdes la ultima vida **(hecho)**
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
-* Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
-**(Hecho - deberia aparecer)**
 
-### Leaderboards: 
-* Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) Estos casos deben superar a las puntuaciones marcadas más abajo.
-* Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás una letra.
-* Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
-* Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
-* El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: _**C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat**_ os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
+
+
 
 ***
 
 ### Arreglado 
 
+
+
+* Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto **(El stop timewarp seteaba a 1 la escala de tiempo pero no tocaba nada mas y eso jodia la gtl)**
+* Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
+**(Hecho - deberia aparecer)**
+* Habria q deshabilitar la pausa justo cuando pierdes la ultima vida **(hecho)**
+* Al guardar mi nombre por entrar en la puntuacion, solo me ha dejado poner dos letras, ademas de q el reloj iba muy rapido **(Hecho - Problemas con restoreTimer falta saber como finalizaste el juego)**
+* Durante la fase de batalla de los meteoritos me han dejado de salir enemigos y se ha quedado el juego para siempre volando ahi sin avanzar. **(Me ha pasado una sola vez, y he intentado de muchas maneras intentar reproducirlo pero lo ha hecho bien todo el rato)**
+* Durante la pausa, si scrolleas al YES no se oye nada y hacia el NO si **(Hecho)**
+* Si vuelves de la pausa con el boton "A" se lanza la TimeBomb sin querer siempre que la tienes UP **(Hecho)**
+* Hay records muy raros por defecto (parecen los de prueba, estan todos en 200XXX) y no puedo sueprarlo y ver si funciona lo del nombre **(Debes borrar el archivo)**
+* Si no tocas nada al arrancar el juego la historia pasa dos veces seguidas **(Hecho)**
+* Cuando te impactan el icono de la bomba se tendria q resetear porque se está recargando y de repente la puedes usar despues de la invulnerable, es muy lioso **(Hecho)**
+* Al morir la ultima tampoco deberia recargarse la TimeBomb **(Hecho)**
+* Me he pasado media partida en GTLx1 no subia (especialmente durante los TimeWarps pero tampoco en la batalla) **(El restore time no estaba haciendo nada y jodía la gtl, ahora debería hacerlo bien)**
 * El boss estaba seteado en la phase 4 y me han llevado directo a los 4 ojos **(Hecho)**
 * La TimeBomb deberia ralentizar las estructuras del buckle de estructuras **(hecho) Por mas q lo pruebo no se ralentiza las paredes de la parte de batalla dentro de la estructura (buckle)** **(arreglado)**
 * Poner AGL (primero) y JIN en las puntuaciones por defecto **(Hecho)**
@@ -302,7 +294,12 @@
 * El boss aparece por debajo al cabo de unos segundos (Batalla Final) y activamos la musica del boss
 * Torre Eiffel mesh collider **(Hecho, no puede ser convexo)**
 
-
+Leaderboards: (hecho)
+* Se puede entrar en modo InputScore si: Personaje pierde todas las vidas o finaliza el juego (Préviamente entra en escenas End o bién, GameOver para dar feedback) Estos casos deben superar a las puntuaciones marcadas más abajo.
+* Con mando boton A confirmar letra si finaliza las x3 letras automáticamente aparece showscore. Botón B tira para atrás una letra.
+* Teclado solo deja confirmar, mañana pongo backspace para tirar atrás.
+* Para setear las scores. Se crea un archivo automático si pasa por escenas de inicio.
+* El archivo a modificar o eliminar para setear scores se encuentra en %appdata% tirar una folder atrás quedaría más o menos de la siguiente manera: _**C:\Users\Administrator\AppData\LocalLow\DefaultCompany\Blackhole\score.dat**_ os recomiendo abrir archivo con notepad++ por los saltos de línea especiales. (Lo comento porque actualmente estan muy elevadas y es difícil superar esas puntuaciones)
 
 ***
 
