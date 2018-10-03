@@ -14,7 +14,7 @@
 * Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
 * El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta **(hecho)**
-* Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
+* Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando **(Hecho)**
 
 
 
