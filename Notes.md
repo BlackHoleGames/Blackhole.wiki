@@ -4,16 +4,16 @@
 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande)
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das
-* Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego
+* Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Prioridad Absoluta**
-* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes y mas a menudo
+* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes y mas a menudo **(he hecho que dispare mas a menudo)**
 * La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo)
 * El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo
 * Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta
+* El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta **(hecho)**
 * Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando
 
 
