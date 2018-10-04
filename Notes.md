@@ -6,7 +6,6 @@
 * A veces tb desaparece de la UI y no la tienes (creo q es al activarse el tutorial de TimeWarp)
 * No tienes TimeBomb preparada para usar al terminar la invulnerabilidad y deberia, antes si estaba pero ya no
 * Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian
-* (solo el tutorial del R1)Lo de no poder disparar hasta el tutorial de disparo no funciona pero -> Si el jugador dispara con el R1 antes del tutorial de disparo, q no salga este tutorial, será un tutorial inteligente q no te pausa la partida si el jugador ya sabe disparar (los demas tutoriales SIEMPRE aparecen) 
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
 * Reducir un poco el radio de explosion de los 4 ojos cuando se tiran a por ti (Para q solo te den si te quedas quieto)
