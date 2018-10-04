@@ -4,17 +4,12 @@
 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)**
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das **(Hecho)**
-* Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
-* Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Parece irreproducible este error ahora - Prioridad Absoluta**
-* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes y mas a menudo **(he hecho que dispare mas a menudo)**
-* La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo) **(Hecho)**
-* El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia **(Hecho)**
+
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart **(Hecho)**
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo **(Hecho)**
-* Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
+
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-* El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta **(Hecho)**
-* Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando **(Hecho)**
+
 
 
 
@@ -25,6 +20,14 @@
 
 
 
+* Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
+* Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
+* Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Parece irreproducible este error ahora - Prioridad Absoluta**
+* La cabeza del miniboss se empana demasiado cuando se queda sola para dispararte, deberia hacerlo mucho antes y mas a menudo **(he hecho que dispare mas a menudo)**
+* La UI está chafada, no puede ser que se vea toda la UI así (Tb esta demasiado abajo) **(Hecho)**
+* El reloj de la TimeBomb cuando se recarga empieza a llenarse la circumferencia pero de repente antes de llenarse ya se pone llena de golpe y deberia hacer toda la circumferencia **(Hecho)**
+* El icono de la TimeBomb no deberia estar hasta que empieza el pause tutorial de esta **(Hecho)**
+* Al icono de la timebomb (clock) le falta el ciculo negro pequeño por delante cuando se recarga para q se vea como una linea curva q se va llenando **(Hecho)**
 * Al entrar en el agujero negro parece q se resetea la GTL, no deberia resetearse nunca si no es por un impacto **(El stop timewarp seteaba a 1 la escala de tiempo pero no tocaba nada mas y eso jodia la gtl)**
 * Ralentizar con la TimeBomb los PS de las balas enemigas (llama, bala y chispas al petar)
 **(Hecho - deberia aparecer)**
