@@ -10,6 +10,8 @@
 * Setear los scores por defecto, para entrar mínimo (por determinar)
 * El cuerpo del miniBoss tiene q dar 0 pts, la cabeza del miniBoss 5000pts. El boss nave gigante al morir su ojo central de arriba 10000 y los 4 ojos (cuando mueren todos) darte 10000 pts
 
+* Desabilitar el ESC cuando estas en el pause tutorial 1, porque si no te quedas jugando con el tutorial en pantalla y sin disparar toda la partida
+
 
 
 ***
