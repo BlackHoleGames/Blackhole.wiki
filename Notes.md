@@ -16,7 +16,7 @@
 * La escena final q no se pueda quitar con el Start, te la tienes q comer entera
 
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-
+* Setear los puntos por defecto, para entrar mínimo (por determinar)
 
 ***
 
