@@ -10,14 +10,9 @@
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
 * Reducir el radio de explosion de los 4 ojos cuando se tiran a por ti, es casi imposible esquivarlos
 * Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos no las 4 a la vez si no es demasiado dificil)
-
-
-
+* Las frases del final van a mil por hora, hay q retrasar el inicio de la cancion, alargar el fade to black al acabar de matar los 4 ojos y no quitarle los inputs al player, me he quedado inclinado sin poder hacer nada durante el fade to black, los creditos tienen q empezar cuando empiezan los tambores de la cancion, el dedicated to y los 3 abuelos no van con las letras hacia arriba , salen en el centro con un fade despues de q se hayan perdido los ultimos creditos por arriba, despues se van con un fade to black poco antes de terminar la cancion.
 
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
-
-
-
 
 
 ***
