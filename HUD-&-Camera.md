@@ -82,7 +82,7 @@ Main Weapon (blue laser) and TimeBomb are disabled when the game starts
 **TimeBomb during TimeWarp use**
 
 * When the Bus is on first plane the game is paused
-* Screen Message: Press A or SpaceBar to dodge easer
+* Screen Message: Press A or SpaceBar to dodge easier
 * TimeBomb UI icon blinks
 * 1 sec delay
 * Only A or SpaceBar unpause the game
