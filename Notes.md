@@ -8,9 +8,9 @@
 * Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
-* Reducir un poco el radio de explosion de los 4 ojos cuando se tiran a por ti (Para q solo te den si te quedas quieto)
-* Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos, no las 4 a la vez si no es demasiado dificil)
-* Mola mucho como entran los 4 ojos pero q no les puedas dar hasta q empiecen a disparan (o q no hagn ruido de impacto)
+* Reducir un poco el radio de explosion de los 4 ojos cuando se tiran a por ti (Para q solo te den si te quedas quieto) **(hecho)**
+* Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos, no las 4 a la vez si no es demasiado dificil) **(hecho)**
+* Mola mucho como entran los 4 ojos pero q no les puedas dar hasta q empiecen a disparan (o q no hagn ruido de impacto) **(hecho)**
 * Las frases del final van a mil por hora, si esta la gtlx3 aqui sique hay q setearla a x1 y q no suba.Las letras son demasiado grandes. Hay q retrasar el inicio de la cancion, alargar el fade to black al acabar de matar los 4 ojos y no quitarle los inputs al player, me he quedado inclinado sin poder hacer nada durante el fade to black, los creditos tienen q empezar cuando empiezan los tambores de la cancion, el dedicated to y los 3 abuelos no van con las letras hacia arriba , salen en el centro con un fade despues de q se hayan perdido los ultimos creditos por arriba, despues se van con un fade to black poco antes de terminar la cancion.
 * La escena final q no se pueda quitar con el Start, te la tienes q comer entera
 
