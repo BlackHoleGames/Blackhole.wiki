@@ -2,8 +2,8 @@
 
 **Playtesting 4 Octubre:**
 
-* La TimeBomb entra en cooldown sin apretarle al subir una GTL, 
-* A veces tb desaparece de la UI y no la tienes (creo q es al activarse el tutorial de TimeWarp)
+* La TimeBomb entra en cooldown sin apretarle al subir una GTL, **PRIORIDAD ABSOLUTA**
+* A veces tb desaparece de la UI y no la puedes usar en toda la partida (creo q es al activarse el tutorial de TimeWarp) **PRIORIDAD ABSOLUTA**
 * No tienes TimeBomb preparada para usar al terminar la invulnerabilidad y deberia, antes si estaba pero ya no
 * Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian **PRIORIDAD ABSOLUTA**
 * Las frases de los tutoriales deberian estar en una linea 
