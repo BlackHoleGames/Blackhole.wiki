@@ -1,16 +1,19 @@
 ### Issues
 
-**Playtesting 3 Octubre:**
+**Playtesting 4 Octubre:**
 
 * La TimeBomb entra en cooldown sin apretarle al subir una GTL, 
 * A veces tb desaparece de la UI y no la tienes (creo q es al activarse el tutorial de TimeWarp)
 * No tienes TimeBomb preparada para usar al volver de la invulnerable y deberia, antes si estaba pero ya no
-* Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian 
+* Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian
+* (solo el tutorial del R1)Lo de no poder disparar hasta el tutorial de disparo no funciona pero -> Si el jugador dispara con el R1 antes del tutorial de disparo, q no salga este tutorial, será un tutorial inteligente q no te pausa la partida si el jugador ya sabe disparar (los demas tutoriales SIEMPRE aparecen) 
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
-* Reducir el radio de explosion de los 4 ojos cuando se tiran a por ti, es casi imposible esquivarlos
-* Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos no las 4 a la vez si no es demasiado dificil)
-* Las frases del final van a mil por hora, si esta la gtlx3 aqui sique hay q setearla a x1 y q no suba. Hay q retrasar el inicio de la cancion, alargar el fade to black al acabar de matar los 4 ojos y no quitarle los inputs al player, me he quedado inclinado sin poder hacer nada durante el fade to black, los creditos tienen q empezar cuando empiezan los tambores de la cancion, el dedicated to y los 3 abuelos no van con las letras hacia arriba , salen en el centro con un fade despues de q se hayan perdido los ultimos creditos por arriba, despues se van con un fade to black poco antes de terminar la cancion.
+* Reducir un poco el radio de explosion de los 4 ojos cuando se tiran a por ti (Para q solo te den si te quedas quieto)
+* Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos, no las 4 a la vez si no es demasiado dificil)
+* Mola mucho como entran los 4 ojos pero q no les puedas dar hasta q empiecen a disparan (o q no hagn ruido de impacto)
+* Las frases del final van a mil por hora, si esta la gtlx3 aqui sique hay q setearla a x1 y q no suba.Las letras son demasiado grandes. Hay q retrasar el inicio de la cancion, alargar el fade to black al acabar de matar los 4 ojos y no quitarle los inputs al player, me he quedado inclinado sin poder hacer nada durante el fade to black, los creditos tienen q empezar cuando empiezan los tambores de la cancion, el dedicated to y los 3 abuelos no van con las letras hacia arriba , salen en el centro con un fade despues de q se hayan perdido los ultimos creditos por arriba, despues se van con un fade to black poco antes de terminar la cancion.
+* La escena final q no se pueda quitar con el Start, te la tienes q comer entera
 
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
 
