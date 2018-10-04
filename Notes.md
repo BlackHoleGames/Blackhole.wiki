@@ -5,7 +5,7 @@
 * La TimeBomb entra en cooldown sin apretarle al subir una GTL, 
 * A veces tb desaparece de la UI y no la tienes (creo q es al activarse el tutorial de TimeWarp)
 * No tienes TimeBomb preparada para usar al terminar la invulnerabilidad y deberia, antes si estaba pero ya no
-* Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian
+* Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian **PRIOIRDAD ABSOLUTA**
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
 * Las frases del final van a mil por hora, si esta la gtlx3 aqui sique hay q setearla a x1 y q no suba.Las letras son demasiado grandes. Hay q retrasar el inicio de la cancion, alargar el fade to black al acabar de matar los 4 ojos y no quitarle los inputs al player, me he quedado inclinado sin poder hacer nada durante el fade to black, los creditos tienen q empezar cuando empiezan los tambores de la cancion, el dedicated to y los 3 abuelos no van con las letras hacia arriba , salen en el centro con un fade despues de q se hayan perdido los ultimos creditos por arriba, despues se van con un fade to black poco antes de terminar la cancion.
