@@ -2,16 +2,16 @@
 
 **Playtesting 3 Octubre:**
 
-
-* Bastantes veces la TimeBomb entra en cooldown sin apretarle, sobretodo al subir una GTL, A veces tb desaparece de la UI y no la tienes
-* No tienes TimeBomb al volver de la invulnerable y deberia, antes si estaba pero ya no
+* La TimeBomb entra en cooldown sin apretarle al subir una GTL, A veces tb desaparece de la UI y no la tienes
+* No tienes TimeBomb preparada para usar al volver de la invulnerable y deberia, antes si estaba pero ya no
 * Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian 
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
+* Reducir el radio de explosion de los 4 ojos cuando se tiran a por ti, es casi imposible esquivarlos
+* Que los 4 ojos no disparen a la vez, q disparen cada 4 seg con un retraso de un seg cada uno (o sea, q vaya saliendo una bala por segundo a por ti de ellos no las 4 a la vez si no es demasiado dificil)
 
 
-* El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart **(Hecho)**
-* Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo **(Hecho)**
+
 
 * Si Spammeas el Start se oye sin parar **(Work In Progress)**
 
@@ -24,7 +24,8 @@
 ### Arreglado 
 
 
-
+* El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart **(Hecho)**
+* Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo **(Hecho)**
 * Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das **(Hecho)**
 * Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
