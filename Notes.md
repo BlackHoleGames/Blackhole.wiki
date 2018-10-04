@@ -2,8 +2,13 @@
 
 **Playtesting 3 Octubre:**
 
-* Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)**
-* Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das **(Hecho)**
+
+* Bastantes veces la TimeBomb entra en cooldown sin apretarle, sobretodo al subir una GTL, A veces tb desaparece de la UI y no la tienes
+* No tienes TimeBomb al volver de la invulnerable y deberia, antes si estaba pero ya no
+* Los tutoriales no aparecen si le das previamente al boton del tutorial y deberian 
+* Las frases de los tutoriales deberian estar en una linea 
+* Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
+
 
 * El Esc tb deberia hacer saltar de las escenas de historia y leaderboard como el PressStart **(Hecho)**
 * Quitar el PressStart de la escena de GAMEOVER y bajar las letras abajo **(Hecho)**
@@ -20,6 +25,7 @@
 
 
 
+* Despues de morir en la pantalla de records le das al start y no se cambia la escena pero se oye todas las veces q le das **(Hecho)**
 * Podria afectar la GTL a los PS_TimeWarpEffect_Global y PS_TimeWarpEffect_Center? tienen simulation speed 1, y deberian ir a 1,5 y 2 con GTLx1,5 y GTLx2, Tb deberian ralentizarse si usas la TimeBomb, es importante porque es el efecto de velocidad durante los TimeWarps **(se acelera, pero no se ralentiza)**
 * Los pause Tutorials son imprescindibles para q el jugador q no ha jugado nunca sepa como va el juego **(Estan hechos)**
 * Si vuelves de la Pausa la GTL no sube nunca mas en toda la partida, **Parece irreproducible este error ahora - Prioridad Absoluta**
