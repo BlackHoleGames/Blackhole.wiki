@@ -1,6 +1,16 @@
 ### Issues
 
-**Playtesting 4 Octubre:**
+**Playtesting 5 Octubre:**
+
+* Setear los scores por defecto a 80,000 70,000 60,000 55000 y 50000
+* Quitar todos los comandos para hacer "trampas" q teniamos para hacer playtesting (invulnerable, setear GTL pasar de pantalla y todo lo q haya)
+* Mirar un pequeño bug q nos maancha el proyecto porque ya casi no tenemos ni uno q es q se queda a veces alguna Timebuble flotando en medio de la pantalla porque le afecta la Timebomb para siempre y si justo entras en TimeWarp se queda ahi como un grano
+
+***
+
+### Arreglado 
+
+
 
 * La TimeBomb entra en cooldown sin apretarle al subir una GTL, **PRIORIDAD ABSOLUTA**
 * A veces tb desaparece de la UI y no la puedes usar en toda la partida (creo q es al activarse el tutorial de TimeWarp) **PRIORIDAD ABSOLUTA**
@@ -10,13 +20,6 @@
 * Setear los scores por defecto, para entrar mínimo (por determinar)
 * El cuerpo del miniBoss tiene q dar 0 pts, la cabeza del miniBoss 5000pts. El boss nave gigante al morir su ojo central de arriba 10000 y los 4 ojos (cuando mueren todos) darte 10000 pts **(hecho)**
 * Desabilitar el ESC cuando estas en el pause tutorial 1, porque si no te quedas jugando con el tutorial en pantalla y sin disparar toda la partida **(hecho, testeadlo)**
-
-
-
-***
-
-### Arreglado 
-
 
 * Las frases de los tutoriales deberian estar en una linea 
 * Hay q colocar bien las letras de las escenas (se ha quitado opciones pero se ha dejado el hueco ahi, la historia esta muy alta, el PressTart del Briefing es muy grande) **(Hecho)** ajustar entre los dos
