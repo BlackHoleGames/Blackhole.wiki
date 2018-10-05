@@ -3,9 +3,9 @@
 **Playtesting 5 Octubre:**
 
 * Setear los scores por defecto a 80,000 70,000 60,000 55000 y 50000
-* Quitar todos los comandos para hacer "trampas" q teniamos para hacer playtesting (invulnerable, setear GTL pasar de pantalla y todo lo q haya)
-* Mirar un pequeño bug q nos maancha el proyecto porque ya casi no tenemos ni uno q es q se queda a veces alguna Timebuble flotando en medio de la pantalla porque le afecta la Timebomb para siempre y si justo entras en TimeWarp se queda ahi como un grano
-* Fran, la musica no encaja en los creditos posiblemente por el aspect ratio, hay q encajarla como ayer pero con la build
+* Quitar todos los comandos para hacer "trampas" q teniamos para hacer playtesting (invulnerable, setear GTL pasar de pantalla y todo lo q haya) **(hecho)**
+* Mirar un pequeño bug q nos maancha el proyecto porque ya casi no tenemos ni uno q es q se queda a veces alguna Timebuble flotando en medio de la pantalla porque le afecta la Timebomb para siempre y si justo entras en TimeWarp se queda ahi como un grano **(hecho)**
+* Fran, la musica no encaja en los creditos posiblemente por el aspect ratio, hay q encajarla como ayer pero con la build 
 
 ***
 
