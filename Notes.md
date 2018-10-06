@@ -2,8 +2,8 @@
 
 **Playtesting 5 Octubre:**
 
-* Setear los scores por defecto a 80,000 70,000 60,000 55000 y 50000
-* poner 3 segundos mas de cooldown a la TimeBomb porque ahora se recarga mientras está invulnerable (si tiene 6 que sean 9)
+* Setear los scores por defecto a 80,000 70,000 60,000 55000 y 50000 **(Hecho)**
+* poner 3 segundos mas de cooldown a la TimeBomb porque ahora se recarga mientras está invulnerable (si tiene 6 que sean 9) **(Hecho)**
 
 ***
 
