@@ -10,5 +10,5 @@ Welcome to Black Hocalypse
 
 ***
 
-![](https://www.youtube.com/watch?v=N6S8SVt-mhs&t=)
+[Link to full Gameplay Video](https://www.youtube.com/watch?v=N6S8SVt-mhs&t=)
 
