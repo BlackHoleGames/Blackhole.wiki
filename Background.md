@@ -4,7 +4,7 @@ _The human craving for knowledge opened a black hole from which emerged an alien
 
 *** 
 
-The game sets the player in a cracked Earth fighting waves of alien ships. The goal is to reach the Black Hole and back in time to safe the humanity. As the player kills the game goes faster, but the player can use his powers to slow it down or be faster. 
+The game sets the player in a cracked Earth fighting waves of alien ships. The goal is to reach the Black Hole and close it to safe the humanity. As the player kills the game goes faster, but the player can use his powers to slow it down. 
 
 ### Scarlett
 
